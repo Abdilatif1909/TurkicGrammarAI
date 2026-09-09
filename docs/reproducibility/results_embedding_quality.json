@@ -1,40 +1,40 @@
 {
   "benchmark_rows": 205894,
-  "mean_negative_similarity": 0.6657195606260882,
-  "mean_positive_similarity": 0.9048797163573477,
+  "mean_negative_similarity": 0.6582103058594037,
+  "mean_positive_similarity": 0.9013599694306105,
   "negative_pairs": 102947,
   "negative_similarity_pairs": 102947,
   "positive_pairs": 102947,
   "positive_similarity_pairs": 102947,
-  "separation_margin": 0.23916015573125948,
+  "separation_margin": 0.24314966357120682,
   "similarity_evaluated_pairs": 205894,
   "similarity_skipped_pairs": 0,
   "topk": {
     "top_10_accuracy": {
-      "hits": 10602,
+      "hits": 10458,
       "n": 102947,
-      "value": 0.1029850311325245,
+      "value": 0.10158625312053775,
       "wilson_95_ci": {
-        "high": 0.10485651149444403,
-        "low": 0.10114317882672366
+        "high": 0.10344657195418833,
+        "low": 0.09975566672968314
       }
     },
     "top_1_accuracy": {
-      "hits": 939,
+      "hits": 935,
       "n": 102947,
-      "value": 0.009121198286496936,
+      "value": 0.009082343341719526,
       "wilson_95_ci": {
-        "high": 0.009720526932068,
-        "low": 0.008558502478035582
+        "high": 0.009680447237740798,
+        "low": 0.008520875182437888
       }
     },
     "top_5_accuracy": {
-      "hits": 4737,
+      "hits": 4713,
       "n": 102947,
-      "value": 0.046013968352647476,
+      "value": 0.04578083868398302,
       "wilson_95_ci": {
-        "high": 0.047310840572020056,
-        "low": 0.04475097577177093
+        "high": 0.04707462974010785,
+        "low": 0.044520944664133776
       }
     }
   },

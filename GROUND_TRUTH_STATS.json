@@ -1,0 +1,954 @@
+{
+  "benchmarks": {
+    "embedding_quality": {
+      "answer_types": {},
+      "count": 205894,
+      "distinct_metadata_ids": 147,
+      "labels": {
+        "negative": 102947,
+        "positive": 102947
+      },
+      "leakage_risk": "high",
+      "mitigation_observed": "Pairs are cross-language and include random negative controls; there is no independent held-out source or metadata split.",
+      "primary_items": 205894,
+      "primary_items_present_in_training_lexicon": 205894,
+      "reason": "Positive labels use cognate/lineage group IDs that also appear as FastText training tokens; pair endpoints come from the training lexicon.",
+      "rows_with_metadata_id": 102947,
+      "rows_with_metadata_id_present_as_training_tag": 102947,
+      "same_source_metadata_as_training": true,
+      "secondary_or_supporting_items": 205894,
+      "secondary_or_supporting_items_present_in_training_lexicon": 205894,
+      "sources": {
+        "cognate": 50597,
+        "lineage": 52350,
+        "random": 102947
+      },
+      "unit": "pairs"
+    },
+    "qa": {
+      "answer_types": {
+        "lemma_lookup": 7,
+        "lineage_descendant_languages": 43,
+        "shared_cognate_languages": 147
+      },
+      "count": 197,
+      "distinct_metadata_ids": 190,
+      "labels": {},
+      "leakage_risk": "high",
+      "mitigation_observed": "Multiple question templates are present; there is no independent held-out source or metadata split, and oracle lookup is a consistency check only.",
+      "primary_items": 0,
+      "primary_items_present_in_training_lexicon": 0,
+      "reason": "Expected answers and supporting entries are derived from the same cognate, lineage, and lexicon metadata used to construct the training corpus.",
+      "rows_with_metadata_id": 196,
+      "rows_with_metadata_id_present_as_training_tag": 196,
+      "same_source_metadata_as_training": true,
+      "secondary_or_supporting_items": 7619,
+      "secondary_or_supporting_items_present_in_training_lexicon": 7619,
+      "sources": {},
+      "unit": "questions"
+    },
+    "rag_retrieval": {
+      "answer_types": {},
+      "count": 43,
+      "distinct_metadata_ids": 86,
+      "labels": {},
+      "leakage_risk": "high",
+      "mitigation_observed": "The benchmark carries cross-language relevant items and the evaluator has a cross-language mode; there is no independent held-out source or metadata split.",
+      "primary_items": 43,
+      "primary_items_present_in_training_lexicon": 43,
+      "reason": "Relevance is built from cognate/lineage metadata whose IDs also appear as FastText training tokens, and all forms come from the training lexicon.",
+      "rows_with_metadata_id": 43,
+      "rows_with_metadata_id_present_as_training_tag": 43,
+      "same_source_metadata_as_training": true,
+      "secondary_or_supporting_items": 2198,
+      "secondary_or_supporting_items_present_in_training_lexicon": 2198,
+      "sources": {
+        "lineage+cognate+morphology": 43
+      },
+      "unit": "queries"
+    },
+    "semantic_search": {
+      "answer_types": {},
+      "count": 147,
+      "distinct_metadata_ids": 147,
+      "labels": {},
+      "leakage_risk": "high",
+      "mitigation_observed": "The exact query item is excluded from its relevant list and cross-language targets exist; there is no independent held-out source or metadata split.",
+      "primary_items": 147,
+      "primary_items_present_in_training_lexicon": 147,
+      "reason": "Relevance is defined by cognate group IDs that also appear as FastText training tokens, and query/relevant forms come from the training lexicon.",
+      "rows_with_metadata_id": 147,
+      "rows_with_metadata_id_present_as_training_tag": 147,
+      "same_source_metadata_as_training": true,
+      "secondary_or_supporting_items": 5227,
+      "secondary_or_supporting_items_present_in_training_lexicon": 5227,
+      "sources": {
+        "cognate": 147
+      },
+      "unit": "queries"
+    }
+  },
+  "canonical_language_codes": [
+    "uz",
+    "tr",
+    "az",
+    "kk",
+    "ky",
+    "tk",
+    "otk"
+  ],
+  "cognates": {
+    "distinct_group_ids_attached_to_records": 147,
+    "distinct_groups": 147,
+    "records_with_cognate_id": 5374,
+    "records_with_cognate_id_per_language": {
+      "az": 696,
+      "kk": 1022,
+      "ky": 1101,
+      "otk": 405,
+      "tk": 564,
+      "tr": 577,
+      "uz": 1009
+    }
+  },
+  "evaluations": {
+    "embedding_quality": {
+      "benchmark_rows": 205894,
+      "mean_negative_similarity": 0.6582103058594037,
+      "mean_positive_similarity": 0.9013599694306105,
+      "negative_pairs": 102947,
+      "negative_similarity_pairs": 102947,
+      "positive_pairs": 102947,
+      "positive_similarity_pairs": 102947,
+      "separation_margin": 0.24314966357120682,
+      "similarity_evaluated_pairs": 205894,
+      "similarity_skipped_pairs": 0,
+      "topk": {
+        "top_10_accuracy": {
+          "hits": 10458,
+          "n": 102947,
+          "value": 0.10158625312053775,
+          "wilson_95_ci": {
+            "high": 0.10344657195418833,
+            "low": 0.09975566672968314
+          }
+        },
+        "top_1_accuracy": {
+          "hits": 935,
+          "n": 102947,
+          "value": 0.009082343341719526,
+          "wilson_95_ci": {
+            "high": 0.009680447237740798,
+            "low": 0.008520875182437888
+          }
+        },
+        "top_5_accuracy": {
+          "hits": 4713,
+          "n": 102947,
+          "value": 0.04578083868398302,
+          "wilson_95_ci": {
+            "high": 0.04707462974010785,
+            "low": 0.044520944664133776
+          }
+        }
+      },
+      "topk_evaluated_positive_pairs": 102947,
+      "topk_methodology": "For each positive pair, check whether form_b appears among the top-K nearest in-vocabulary neighbors of form_a; self-neighbor is excluded.",
+      "topk_skipped_positive_pairs": 0
+    },
+    "leakage_diagnosis": {
+      "diagnosis": {
+        "final_recommended_model_metric": "surface_pos_model.embedding_only_cross_language for RAG; surface_pos_model.embedding_only for QA",
+        "qa_template_lookup_tautology_confirmed": true,
+        "rag_oracle_tautology_confirmed": true,
+        "tag_tokens_can_ease_metadata_derived_retrieval": true
+      },
+      "surface_pos_model": {
+        "qa": {
+          "embedding_only": {
+            "answer_accuracy": {
+              "hits": 22,
+              "n": 190,
+              "value": 0.11578947368421053,
+              "wilson_95_ci": {
+                "high": 0.16908659640339346,
+                "low": 0.07772055781302264
+              }
+            },
+            "benchmark_questions": 197,
+            "by_answer_type": {
+              "lineage_descendant_languages": {
+                "answer_accuracy": 0.06976744186046512,
+                "answer_hits": 3,
+                "n": 43,
+                "source_accuracy": 0.8372093023255814,
+                "source_hits": 36
+              },
+              "shared_cognate_languages": {
+                "answer_accuracy": 0.1292517006802721,
+                "answer_hits": 19,
+                "n": 147,
+                "source_accuracy": 0.8027210884353742,
+                "source_hits": 118
+              }
+            },
+            "evaluated_questions": 190,
+            "methodology": "Embedding QA mode parses the question only to extract the query form, retrieves top-10 vector neighbors, and derives answer languages from retrieved entries. Lemma lookup questions are skipped because embeddings alone cannot produce exact lemmas without direct database lookup.",
+            "mode": "embedding_only",
+            "questions": 190,
+            "skipped_questions": 7,
+            "source_accuracy": {
+              "hits": 154,
+              "n": 190,
+              "value": 0.8105263157894737,
+              "wilson_95_ci": {
+                "high": 0.8598820502657925,
+                "low": 0.7488628524908028
+              }
+            }
+          }
+        },
+        "rag": {
+          "embedding_only": {
+            "evaluated_queries": 43,
+            "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears.",
+            "metrics": {
+              "mrr": {
+                "n": 43,
+                "value": 0.8391472868217054
+              },
+              "recall_at_1": {
+                "hits": 35,
+                "n": 43,
+                "value": 0.813953488372093,
+                "wilson_95_ci": {
+                  "high": 0.9025824857100377,
+                  "low": 0.6738299634272562
+                }
+              },
+              "recall_at_10": {
+                "hits": 38,
+                "n": 43,
+                "value": 0.8837209302325582,
+                "wilson_95_ci": {
+                  "high": 0.9492957226019584,
+                  "low": 0.7552083818991787
+                }
+              },
+              "recall_at_5": {
+                "hits": 38,
+                "n": 43,
+                "value": 0.8837209302325582,
+                "wilson_95_ci": {
+                  "high": 0.9492957226019584,
+                  "low": 0.7552083818991787
+                }
+              }
+            },
+            "mode": "embedding_only",
+            "queries": 43,
+            "skipped_queries": 0
+          },
+          "embedding_only_cross_language": {
+            "evaluated_queries": 43,
+            "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears. Same-language relevant entries are excluded.",
+            "metrics": {
+              "mrr": {
+                "n": 43,
+                "value": 0.4693798449612403
+              },
+              "recall_at_1": {
+                "hits": 16,
+                "n": 43,
+                "value": 0.37209302325581395,
+                "wilson_95_ci": {
+                  "high": 0.5214019084031153,
+                  "low": 0.2437633900965057
+                }
+              },
+              "recall_at_10": {
+                "hits": 27,
+                "n": 43,
+                "value": 0.627906976744186,
+                "wilson_95_ci": {
+                  "high": 0.7562366099034944,
+                  "low": 0.4785980915968847
+                }
+              },
+              "recall_at_5": {
+                "hits": 25,
+                "n": 43,
+                "value": 0.5813953488372093,
+                "wilson_95_ci": {
+                  "high": 0.716154490721508,
+                  "low": 0.43328577386964223
+                }
+              }
+            },
+            "mode": "embedding_only_cross_language",
+            "queries": 43,
+            "skipped_queries": 0
+          }
+        },
+        "training": {
+          "bucket": 50000,
+          "corpus_lines": 7844,
+          "corpus_path": "data/processed/fasttext_surface_pos_corpus.txt",
+          "epochs": 20,
+          "finished_at_utc": "2026-09-09T05:23:25.918777+00:00",
+          "min_count": 1,
+          "model_path": "models/turkic_fasttext_surface_pos.model",
+          "started_at_utc": "2026-09-09T05:23:24.712093+00:00",
+          "training_time_seconds": 1.2069357000291348,
+          "vector_path": "models/turkic_fasttext_surface_pos.vec",
+          "vector_size": 300,
+          "vocabulary_size": 7196,
+          "window": 5,
+          "workers": 12
+        }
+      },
+      "tagged_model": {
+        "qa": {
+          "embedding_only": {
+            "answer_accuracy": {
+              "hits": 57,
+              "n": 190,
+              "value": 0.3,
+              "wilson_95_ci": {
+                "high": 0.3685962419124513,
+                "low": 0.2393307698714366
+              }
+            },
+            "benchmark_questions": 197,
+            "by_answer_type": {
+              "lineage_descendant_languages": {
+                "answer_accuracy": 0.20930232558139536,
+                "answer_hits": 9,
+                "n": 43,
+                "source_accuracy": 1.0,
+                "source_hits": 43
+              },
+              "shared_cognate_languages": {
+                "answer_accuracy": 0.32653061224489793,
+                "answer_hits": 48,
+                "n": 147,
+                "source_accuracy": 0.9251700680272109,
+                "source_hits": 136
+              }
+            },
+            "evaluated_questions": 190,
+            "methodology": "Embedding QA mode parses the question only to extract the query form, retrieves top-10 vector neighbors, and derives answer languages from retrieved entries. Lemma lookup questions are skipped because embeddings alone cannot produce exact lemmas without direct database lookup.",
+            "mode": "embedding_only",
+            "questions": 190,
+            "skipped_questions": 7,
+            "source_accuracy": {
+              "hits": 179,
+              "n": 190,
+              "value": 0.9421052631578948,
+              "wilson_95_ci": {
+                "high": 0.9673683639608608,
+                "low": 0.8993192942010715
+              }
+            }
+          }
+        },
+        "rag": {
+          "embedding_only": {
+            "evaluated_queries": 43,
+            "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears.",
+            "metrics": {
+              "mrr": {
+                "n": 43,
+                "value": 1.0
+              },
+              "recall_at_1": {
+                "hits": 43,
+                "n": 43,
+                "value": 1.0,
+                "wilson_95_ci": {
+                  "high": 1.0,
+                  "low": 0.9179901967742088
+                }
+              },
+              "recall_at_10": {
+                "hits": 43,
+                "n": 43,
+                "value": 1.0,
+                "wilson_95_ci": {
+                  "high": 1.0,
+                  "low": 0.9179901967742088
+                }
+              },
+              "recall_at_5": {
+                "hits": 43,
+                "n": 43,
+                "value": 1.0,
+                "wilson_95_ci": {
+                  "high": 1.0,
+                  "low": 0.9179901967742088
+                }
+              }
+            },
+            "mode": "embedding_only",
+            "queries": 43,
+            "skipped_queries": 0
+          },
+          "embedding_only_cross_language": {
+            "evaluated_queries": 43,
+            "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears. Same-language relevant entries are excluded.",
+            "metrics": {
+              "mrr": {
+                "n": 43,
+                "value": 0.7217054263565891
+              },
+              "recall_at_1": {
+                "hits": 26,
+                "n": 43,
+                "value": 0.6046511627906976,
+                "wilson_95_ci": {
+                  "high": 0.7363468524170255,
+                  "low": 0.45579063062873904
+                }
+              },
+              "recall_at_10": {
+                "hits": 40,
+                "n": 43,
+                "value": 0.9302325581395349,
+                "wilson_95_ci": {
+                  "high": 0.9759884104227855,
+                  "low": 0.8139101309875801
+                }
+              },
+              "recall_at_5": {
+                "hits": 38,
+                "n": 43,
+                "value": 0.8837209302325582,
+                "wilson_95_ci": {
+                  "high": 0.9492957226019584,
+                  "low": 0.7552083818991787
+                }
+              }
+            },
+            "mode": "embedding_only_cross_language",
+            "queries": 43,
+            "skipped_queries": 0
+          }
+        }
+      }
+    },
+    "qa": {
+      "embedding_only": {
+        "answer_accuracy": {
+          "hits": 57,
+          "n": 190,
+          "value": 0.3,
+          "wilson_95_ci": {
+            "high": 0.3685962419124513,
+            "low": 0.2393307698714366
+          }
+        },
+        "benchmark_questions": 197,
+        "by_answer_type": {
+          "lineage_descendant_languages": {
+            "answer_accuracy": 0.20930232558139536,
+            "answer_hits": 9,
+            "n": 43,
+            "source_accuracy": 1.0,
+            "source_hits": 43
+          },
+          "shared_cognate_languages": {
+            "answer_accuracy": 0.32653061224489793,
+            "answer_hits": 48,
+            "n": 147,
+            "source_accuracy": 0.9251700680272109,
+            "source_hits": 136
+          }
+        },
+        "evaluated_questions": 190,
+        "methodology": "Embedding QA mode parses the question only to extract the query form, retrieves top-10 vector neighbors, and derives answer languages from retrieved entries. Lemma lookup questions are skipped because embeddings alone cannot produce exact lemmas without direct database lookup.",
+        "mode": "embedding_only",
+        "questions": 190,
+        "skipped_questions": 7,
+        "source_accuracy": {
+          "hits": 179,
+          "n": 190,
+          "value": 0.9421052631578948,
+          "wilson_95_ci": {
+            "high": 0.9673683639608608,
+            "low": 0.8993192942010715
+          }
+        }
+      },
+      "oracle_template_lookup": {
+        "answer_accuracy": {
+          "hits": 197,
+          "n": 197,
+          "value": 1.0,
+          "wilson_95_ci": {
+            "high": 1.0,
+            "low": 0.9808731780616886
+          }
+        },
+        "benchmark_questions": 197,
+        "by_answer_type": {
+          "lemma_lookup": {
+            "answer_accuracy": 1.0,
+            "answer_hits": 7,
+            "n": 7,
+            "source_accuracy": 1.0,
+            "source_hits": 7
+          },
+          "lineage_descendant_languages": {
+            "answer_accuracy": 1.0,
+            "answer_hits": 43,
+            "n": 43,
+            "source_accuracy": 1.0,
+            "source_hits": 43
+          },
+          "shared_cognate_languages": {
+            "answer_accuracy": 1.0,
+            "answer_hits": 147,
+            "n": 147,
+            "source_accuracy": 1.0,
+            "source_hits": 147
+          }
+        },
+        "evaluated_questions": 197,
+        "methodology": "Template lookup mode parses each generated question and directly retrieves the matching lexicon/cognate/lineage source. This is database lookup consistency, not model generalization.",
+        "mode": "oracle_template_lookup",
+        "questions": 197,
+        "skipped_questions": 0,
+        "source_accuracy": {
+          "hits": 197,
+          "n": 197,
+          "value": 1.0,
+          "wilson_95_ci": {
+            "high": 1.0,
+            "low": 0.9808731780616886
+          }
+        }
+      }
+    },
+    "rag_retrieval": {
+      "embedding_only": {
+        "evaluated_queries": 43,
+        "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears.",
+        "metrics": {
+          "mrr": {
+            "n": 43,
+            "value": 1.0
+          },
+          "recall_at_1": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          },
+          "recall_at_10": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          },
+          "recall_at_5": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          }
+        },
+        "mode": "embedding_only",
+        "queries": 43,
+        "skipped_queries": 0
+      },
+      "embedding_only_cross_language": {
+        "evaluated_queries": 43,
+        "methodology": "Recall@K is query-level binary recall over top-K nearest neighbors. MRR is the mean reciprocal rank of the first relevant item within top 10, or 0 if none appears. Same-language relevant entries are excluded.",
+        "metrics": {
+          "mrr": {
+            "n": 43,
+            "value": 0.7217054263565891
+          },
+          "recall_at_1": {
+            "hits": 26,
+            "n": 43,
+            "value": 0.6046511627906976,
+            "wilson_95_ci": {
+              "high": 0.7363468524170255,
+              "low": 0.45579063062873904
+            }
+          },
+          "recall_at_10": {
+            "hits": 40,
+            "n": 43,
+            "value": 0.9302325581395349,
+            "wilson_95_ci": {
+              "high": 0.9759884104227855,
+              "low": 0.8139101309875801
+            }
+          },
+          "recall_at_5": {
+            "hits": 38,
+            "n": 43,
+            "value": 0.8837209302325582,
+            "wilson_95_ci": {
+              "high": 0.9492957226019584,
+              "low": 0.7552083818991787
+            }
+          }
+        },
+        "mode": "embedding_only_cross_language",
+        "queries": 43,
+        "skipped_queries": 0
+      },
+      "oracle_metadata": {
+        "evaluated_queries": 43,
+        "methodology": "Oracle mode directly accepts the benchmark's metadata-derived relevant set as retrievable. It measures internal metadata pipeline consistency, not model generalization.",
+        "metrics": {
+          "mrr": {
+            "n": 43,
+            "value": 1.0
+          },
+          "recall_at_1": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          },
+          "recall_at_10": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          },
+          "recall_at_5": {
+            "hits": 43,
+            "n": 43,
+            "value": 1.0,
+            "wilson_95_ci": {
+              "high": 1.0,
+              "low": 0.9179901967742088
+            }
+          }
+        },
+        "mode": "oracle_metadata",
+        "queries": 43,
+        "skipped_queries": 0
+      }
+    },
+    "semantic_search": {
+      "evaluated_queries": 147,
+      "methodology": "Recall@K is query-level binary recall: 1 if at least one relevant form appears in the top-K nearest neighbors, else 0; averaged over evaluated queries.",
+      "metrics": {
+        "recall_at_1": {
+          "hits": 128,
+          "n": 147,
+          "value": 0.8707482993197279,
+          "wilson_95_ci": {
+            "high": 0.9156694816531585,
+            "low": 0.8069435244274095
+          }
+        },
+        "recall_at_10": {
+          "hits": 136,
+          "n": 147,
+          "value": 0.9251700680272109,
+          "wilson_95_ci": {
+            "high": 0.957704995217267,
+            "low": 0.8709796447833845
+          }
+        },
+        "recall_at_5": {
+          "hits": 134,
+          "n": 147,
+          "value": 0.9115646258503401,
+          "wilson_95_ci": {
+            "high": 0.9475898896627964,
+            "low": 0.8545768418578342
+          }
+        }
+      },
+      "queries": 147,
+      "skipped_queries": 0
+    }
+  },
+  "fasttext": {
+    "corpus_path": "data/processed/fasttext_corpus.txt",
+    "distinct_corpus_tokens": 7394,
+    "final_vocabulary_size": 7394,
+    "training_configuration": {
+      "architecture": "gensim.models.FastText skip-gram",
+      "epochs": 20,
+      "gensim_version": "4.4.0",
+      "min_count": 1,
+      "seed": 42,
+      "vector_size": 300,
+      "window": 5,
+      "workers": 12
+    },
+    "training_corpus_records": 7844,
+    "training_finished_at_utc": "2026-09-09T05:22:49.004535+00:00",
+    "training_started_at_utc": "2026-09-09T05:22:42.011779+00:00",
+    "training_time_seconds": 6.994377699971665,
+    "vector_dimensions": 300,
+    "vocabulary_artifact_path": "models/turkic_fasttext.vec"
+  },
+  "full_rebuild_executed": true,
+  "generated_at_utc": "2026-09-09T05:23:40.388574+00:00",
+  "git_commit": "d2e2eade07822b1169c21749cd1588913f26cca6",
+  "historical_lineage": {
+    "distinct_group_ids_attached_to_records": 43,
+    "distinct_groups_total": 43,
+    "groups_by_type": {
+      "old_turkic_attested": 43,
+      "reconstructed_or_other": 0
+    },
+    "records_with_historical_lineage_metadata": 2552,
+    "records_with_lineage_id": 2238,
+    "records_with_metadata_but_no_lineage_id": 314
+  },
+  "inputs": [
+    {
+      "bytes": 36947008,
+      "path": "data/benchmarks/embedding_quality_benchmark.jsonl",
+      "records": 205894,
+      "sha256": "22e758e01ca608e762c14690115659245e9710ad022deaedf7891baa208160d2"
+    },
+    {
+      "bytes": 507012,
+      "path": "data/benchmarks/qa_benchmark.jsonl",
+      "records": 197,
+      "sha256": "2d069a9b0c1dda0c9ac8ccb8f8824e41ebb5157e528dc34307ff70f2360f366d"
+    },
+    {
+      "bytes": 185355,
+      "path": "data/benchmarks/rag_retrieval_benchmark.jsonl",
+      "records": 43,
+      "sha256": "ded6c916dca7a7fb09b2022eaa6b4400ef97c355c906b02cdff04ef3d10a5d04"
+    },
+    {
+      "bytes": 338837,
+      "path": "data/benchmarks/semantic_search_benchmark.jsonl",
+      "records": 147,
+      "sha256": "eca2926948720b45daad1478877d2f36a5a725ac167bedb8a61fb2bd4cde3bc6"
+    },
+    {
+      "bytes": 411084,
+      "path": "data/processed/cognate_groups.jsonl",
+      "records": 147,
+      "sha256": "0727c3b8f2070755aa3dc796af376834595f825962065d7aa9450cfb07e5f303"
+    },
+    {
+      "bytes": 390743,
+      "path": "data/processed/fasttext_corpus.txt",
+      "records": 7844,
+      "sha256": "b456feaffd73e5e4379e69cb99198bffbacd1c6e6e4e83e2b0f9881655dcf4f2"
+    },
+    {
+      "bytes": 5116983,
+      "path": "data/processed/lexicon_master_full.jsonl",
+      "records": 7844,
+      "sha256": "6fbae7db37470cbe32fc5a3ff72b4514ebfeff027e8ada8e16085a2c948a7290"
+    },
+    {
+      "bytes": 176344,
+      "path": "data/processed/lineage_links.jsonl",
+      "records": 43,
+      "sha256": "f7e206617646dd16ea14f303548c7411d9236b3bdb32160becb00f6f72fa864d"
+    },
+    {
+      "bytes": 332470,
+      "path": "data/raw/azerbaijani_words.json",
+      "records": 937,
+      "sha256": "71ca1e451d270f7427a8e1919a09e10e67f1b1594e93aec967c613d58589088e"
+    },
+    {
+      "bytes": 471698,
+      "path": "data/raw/kazakh_words.json",
+      "records": 1294,
+      "sha256": "1b7733e040a300b11b53be040cc5335217393555a1ac31dce2bddcf9f3b8d400"
+    },
+    {
+      "bytes": 503256,
+      "path": "data/raw/kyrgyz_words.json",
+      "records": 1375,
+      "sha256": "5fe7c81d3c757dc59b321254c5b37145015797f38dac8b629eb21c824be45e75"
+    },
+    {
+      "bytes": 269105,
+      "path": "data/raw/old_turkic_words.json",
+      "records": 719,
+      "sha256": "b0ce6230849d50bff091da41f9a86559e0e33714d89ed00df20928ca043877a1"
+    },
+    {
+      "bytes": 317425,
+      "path": "data/raw/turkish_words.json",
+      "records": 909,
+      "sha256": "a72c99ea9e69057407a8314b8eb50543c1e225b0d71a2c7cb02d7747683a69bf"
+    },
+    {
+      "bytes": 303505,
+      "path": "data/raw/turkmen_words.json",
+      "records": 869,
+      "sha256": "d76a65532f3a46bcfee607f94a1c5d0ac6d4731b16048692addb0dca6964b0ef"
+    },
+    {
+      "bytes": 612358,
+      "path": "data/raw/uzbek_words.json",
+      "records": 1741,
+      "sha256": "eef4c54553fe169d6cda913d20471464e263e2d6305c6bf2b451ec282c11ae90"
+    },
+    {
+      "bytes": 8946,
+      "path": "docs/reproducibility/leakage_diagnosis.json",
+      "sha256": "bb4392be20a84916b44a67e9170886b1171690cbdda0586342e9ba8f9a6000d8"
+    },
+    {
+      "bytes": 1276,
+      "path": "docs/reproducibility/results_embedding_quality.json",
+      "sha256": "c7845393e04ff6492fd0a96a34a6ed0554e8a575b593cb1b90dd1b510bb5d6ab"
+    },
+    {
+      "bytes": 2603,
+      "path": "docs/reproducibility/results_qa.json",
+      "sha256": "ea79cda3fd6edc40206130dba47166d440d2b4d95509541f8fd37ea76d34d536"
+    },
+    {
+      "bytes": 3071,
+      "path": "docs/reproducibility/results_rag_retrieval.json",
+      "sha256": "c484c761f4efbbb28ccebaa30fe33819f4e952e4ea3176aa9812e3b535921222"
+    },
+    {
+      "bytes": 864,
+      "path": "docs/reproducibility/results_semantic_search.json",
+      "sha256": "ba60c87caf43c2ca0d9f8778767608fabcd2079678fe6671bca7ce048509e552"
+    },
+    {
+      "bytes": 548,
+      "path": "docs/reproducibility/training_config.json",
+      "sha256": "1fd5d733974f0eddfd2158349606eb4fe9421f7f9655bf28497fcaadd0f4a964"
+    },
+    {
+      "bytes": 26051367,
+      "path": "models/turkic_fasttext.vec",
+      "records": 7394,
+      "sha256": "b19b4f8649d87c3c87cf27286043fad59dc6900c480efa302ad61cb3440f19e4"
+    }
+  ],
+  "integrity_checks": {
+    "cognate_group_ids_match_record_attachments": true,
+    "distinct_corpus_tokens_equal_vector_vocabulary": true,
+    "lineage_group_ids_match_record_attachments": true,
+    "raw_records_equal_full_lexicon_records": true,
+    "raw_records_equal_training_corpus_records": true
+  },
+  "layout": {
+    "benchmark_root": "data/benchmarks",
+    "generated_artifact_root": "data/processed",
+    "raw_word_root": "data/raw",
+    "requested_backend_data_exists": false
+  },
+  "morphology": {
+    "fields_checked": [
+      "morphology",
+      "morphological_features",
+      "morph_features",
+      "features"
+    ],
+    "records_with_features_populated": 0
+  },
+  "raw_language_fields": {
+    "ambiguous_or_unknown_values": 0,
+    "ambiguous_value_counts": {},
+    "filename_record_conflicts": 0,
+    "observed_values": {},
+    "raw_files_modified": false,
+    "records_with_language_field": 0
+  },
+  "rebuild_commands": [
+    "python backend/data_pipeline/build_lexicon.py",
+    "python backend/cognate/build_cognates.py",
+    "python backend/lineage/build_lineage.py",
+    "python backend/embeddings/build_corpus.py",
+    "python backend/embeddings/train_fasttext.py",
+    "python backend/evaluation/build_embedding_benchmark.py",
+    "python backend/evaluation/build_semantic_search_benchmark.py",
+    "python backend/evaluation/build_rag_benchmark.py",
+    "python backend/evaluation/build_qa_benchmark.py",
+    "python backend/evaluation/write_benchmark_rules.py",
+    "python backend/evaluation/eval_embedding_quality.py",
+    "python backend/evaluation/eval_semantic_search.py",
+    "python backend/evaluation/eval_rag_retrieval.py",
+    "python backend/evaluation/eval_qa.py",
+    "python backend/evaluation/diagnose_leakage.py",
+    "python backend/evaluation/build_results_tables.py"
+  ],
+  "reproduce_command": "python scripts/compute_ground_truth_stats.py --rebuild-all",
+  "schema_version": 1,
+  "script_path": "scripts/compute_ground_truth_stats.py",
+  "unique_lemmas": {
+    "global": 520,
+    "per_language": {
+      "az": 97,
+      "kk": 96,
+      "ky": 95,
+      "otk": 72,
+      "tk": 96,
+      "tr": 95,
+      "uz": 98
+    }
+  },
+  "unique_roots": {
+    "global": 520,
+    "per_language": {
+      "az": 97,
+      "kk": 96,
+      "ky": 95,
+      "otk": 72,
+      "tk": 96,
+      "tr": 95,
+      "uz": 98
+    }
+  },
+  "unique_surface_forms": {
+    "global": 7193,
+    "per_language": {
+      "az": 937,
+      "kk": 1294,
+      "ky": 1375,
+      "otk": 719,
+      "tk": 869,
+      "tr": 909,
+      "uz": 1741
+    }
+  },
+  "word_records": {
+    "languages_with_records": 7,
+    "per_language": {
+      "az": 937,
+      "kk": 1294,
+      "ky": 1375,
+      "otk": 719,
+      "tk": 869,
+      "tr": 909,
+      "uz": 1741
+    },
+    "raw_language_files_present": 7,
+    "total": 7844
+  }
+}

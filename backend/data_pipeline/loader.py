@@ -9,6 +9,16 @@ from typing import Any
 
 
 RAW_FILE_SUFFIX = "_words.json"
+ACTIVE_LANGUAGE_FILES = (
+    "azerbaijani_words.json",
+    "kazakh_words.json",
+    "kyrgyz_words.json",
+    "old_turkic_words.json",
+    "turkish_words.json",
+    "turkmen_words.json",
+    "uzbek_words.json",
+)
+EXCLUDED_LANGUAGE_FILES = {"uyghur_words.json"}
 
 
 @dataclass(frozen=True)
@@ -74,14 +84,20 @@ def detect_language(path: Path) -> str:
 
 
 def discover_word_files(raw_dir: str | Path) -> list[Path]:
-    """Return all raw word files from a directory, sorted for repeatability."""
+    """Return the seven in-scope raw word files, sorted for repeatability."""
 
     directory = Path(raw_dir)
     if not directory.exists():
         raise FileNotFoundError(f"Raw data directory does not exist: {directory}")
     if not directory.is_dir():
         raise NotADirectoryError(f"Raw data path is not a directory: {directory}")
-    return sorted(directory.glob(f"*{RAW_FILE_SUFFIX}"))
+    discovered = {path.name: path for path in directory.glob(f"*{RAW_FILE_SUFFIX}")}
+    unsupported = sorted(
+        set(discovered) - set(ACTIVE_LANGUAGE_FILES) - EXCLUDED_LANGUAGE_FILES
+    )
+    if unsupported:
+        raise ValueError(f"Raw word files are outside the declared scope: {unsupported}")
+    return [directory / name for name in ACTIVE_LANGUAGE_FILES if name in discovered]
 
 
 def load_language_file(path: str | Path) -> list[RawLexeme]:

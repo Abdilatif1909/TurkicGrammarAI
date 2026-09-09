@@ -15,14 +15,14 @@ A comparison model was trained from only `surface_form POS_<pos>` lines. This re
 
 - Surface+POS corpus lines: **7844**
 - Surface+POS vocabulary size: **7196**
-- Surface+POS training time seconds: **1.836054**
+- Surface+POS training time seconds: **1.206936**
 
 ## Cross-Language Embedding-Only RAG Comparison
 
 | Model | Recall@1 | Recall@5 | Recall@10 | MRR | N |
 |---|---:|---:|---:|---:|---:|
-| Tagged training corpus | 58.14% | 86.05% | 93.02% | 0.719961 | 43 |
-| Surface+POS only corpus | 37.21% | 60.47% | 62.79% | 0.470155 | 43 |
+| Tagged training corpus | 60.47% | 88.37% | 93.02% | 0.721705 | 43 |
+| Surface+POS only corpus | 37.21% | 58.14% | 62.79% | 0.469380 | 43 |
 
 ## Embedding-Based QA Comparison
 
@@ -30,8 +30,8 @@ Lemma lookup questions are skipped in embedding-only QA because answering them e
 
 | Model | Answer Accuracy | Source Accuracy | Evaluated | Skipped |
 |---|---:|---:|---:|---:|
-| Tagged training corpus | 28.95% | 94.74% | 190 | 7 |
-| Surface+POS only corpus | 11.05% | 81.05% | 190 | 7 |
+| Tagged training corpus | 30.00% | 94.21% | 190 | 7 |
+| Surface+POS only corpus | 11.58% | 81.05% | 190 | 7 |
 
 ## Conclusion
 

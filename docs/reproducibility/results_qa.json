@@ -1,19 +1,19 @@
 {
   "embedding_only": {
     "answer_accuracy": {
-      "hits": 55,
+      "hits": 57,
       "n": 190,
-      "value": 0.2894736842105263,
+      "value": 0.3,
       "wilson_95_ci": {
-        "high": 0.3576258677542733,
-        "low": 0.22966572359718762
+        "high": 0.3685962419124513,
+        "low": 0.2393307698714366
       }
     },
     "benchmark_questions": 197,
     "by_answer_type": {
       "lineage_descendant_languages": {
-        "answer_accuracy": 0.16279069767441862,
-        "answer_hits": 7,
+        "answer_accuracy": 0.20930232558139536,
+        "answer_hits": 9,
         "n": 43,
         "source_accuracy": 1.0,
         "source_hits": 43
@@ -22,8 +22,8 @@
         "answer_accuracy": 0.32653061224489793,
         "answer_hits": 48,
         "n": 147,
-        "source_accuracy": 0.9319727891156463,
-        "source_hits": 137
+        "source_accuracy": 0.9251700680272109,
+        "source_hits": 136
       }
     },
     "evaluated_questions": 190,
@@ -32,12 +32,12 @@
     "questions": 190,
     "skipped_questions": 7,
     "source_accuracy": {
-      "hits": 180,
+      "hits": 179,
       "n": 190,
-      "value": 0.9473684210526315,
+      "value": 0.9421052631578948,
       "wilson_95_ci": {
-        "high": 0.9711635622076651,
-        "low": 0.9058418061704805
+        "high": 0.9673683639608608,
+        "low": 0.8993192942010715
       }
     }
   },

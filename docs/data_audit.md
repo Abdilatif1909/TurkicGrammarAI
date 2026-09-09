@@ -7,7 +7,7 @@ Raw data directory: `words/`
 
 ## Scope
 
-The audit inspected every file matching `words/*_words.json`. The language list is detected from filenames and is not hardcoded. `uyghur_words.json` is currently absent, so downstream code should discover available files dynamically.
+The audit inspected the seven active `words/*_words.json` files. The loader enforces this exact language-file allowlist and derives each language name from its filename.
 
 ## Files Found
 
@@ -189,4 +189,4 @@ Within each individual language file, duplicate `word` forms were checked. No du
 - `language` should be derived from the filename by removing the `_words.json` suffix.
 - `historical_lineage_metadata` should be populated only where lineage information is generated or inferred in later stages; it is not present explicitly in the raw records.
 - Because every file currently contains `lemma` and `root`, Stage 2 does not need fallback derivation for the present dataset, but the pipeline should still support null/fallback behavior for future files.
-- Future files such as `uyghur_words.json` should be accepted automatically if they match the `*_words.json` pattern, with schema validation warnings if their fields differ.
+- Any future language expansion requires an explicit dataset-scope decision and a fresh audit before its file is placed in the active raw-data directory.
