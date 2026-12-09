@@ -1,4 +1,4 @@
-# TurkicLex-7 v1.1.0 — rule-based regeneration (work in progress, not released)
+# TurkicLex-7 v1.1.0 — rule-based regeneration
 
 v1.0.0 inflected/derived forms were produced with AI assistance. v1.1.0 replaces them
 with forms produced by an explicit, inspectable rule-based generator. The base lexicon
@@ -10,7 +10,7 @@ is the expert-verified concept list (round 1, 2026-12-04) with reviewer decision
 | `validation/TurkicLex7_verification_results.json` | Round-1 expert verification (6 workbooks, SHA-256 of each) |
 | `lexicon/<lang>.json` | Base lexicon v1.1.0 (`scripts/build_lexicon.py`) |
 | `scripts/turkiclex_gen.py` | Rule-based generator (phonology + suffix rules, slot inventory) |
-| `scripts/control_test.py` | Generator must reproduce every round-1 verified form |
+| `scripts/control_test.py` | Compare generator output against round-1 verified forms and report convention items |
 | `scripts/turkiclex_ipa.py` | Rule-based broad phonemic IPA from orthography (per-language grapheme tables) |
 | `scripts/annotate_frequency.py` | Corpus frequency from Leipzig Corpora Collection word lists in `corpora/<lang>/` |
 | `data/<lang>.json`, `data/STATS.json` | Full dataset + computed statistics (fields incl. `ipa`, `frequency`, `frequency_source`) |
@@ -35,7 +35,8 @@ The comparison script refuses to use the v1.1.0 inputs as its baseline.
   boundary is not read as ng = /ŋ/. Old Turkic: conventional rendering of the transliteration.
 - `frequency`: exact surface-form count in a Leipzig Corpora Collection word list
   (Goldhahn, Eckart & Quasthoff 2012); 0 = not attested in that corpus; null = no corpus
-  (always null for Old Turkic). Corpus files are not shipped; their SHA-256 is recorded.
+  (always null for Old Turkic). No corpus word lists were supplied for this release;
+  when supplied, their SHA-256 is recorded in `data/frequency_sources.json`.
 
 ## Reviewer decisions applied (2026-12-04)
 - otk: `orman`→`yıš` (forest), `ağıl`→`ög` (mind), `tüşün`→`uq` (understand) — Z. Yakhshieva (DTS 1969; Clauson 1972)
@@ -64,7 +65,6 @@ Defined per language in `INVENTORY` (turkiclex_gen.py). Notes:
 ## Open items
 1. Reviewer confirmation of `oğlı` (DTS convention) instead of the round-1 `oğlu`.
 2. Round-2 verification (6 workbooks; 265 forms; 38 language–slot pairs absent from round 1).
-3. Adapter to the v1.0.0 pipeline input schema, then cognate/lineage/statistics rerun.
-4. Download Leipzig word lists for uz, tr, az, kk, ky, tk into `corpora/<lang>/`, run
+3. Download Leipzig word lists for uz, tr, az, kk, ky, tk into `corpora/<lang>/`, run
    `python scripts/run_all.py --write`, keep the new CHECKSUMS.sha256.
-5. IPA tables to be spot-checked by the language reviewers.
+4. IPA tables to be spot-checked by the language reviewers.

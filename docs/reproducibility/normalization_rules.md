@@ -18,7 +18,7 @@ Bosqich 2 maps every raw record into the unified `LexicalEntry` schema.
 | `source_metadata.frequency` | `frequency` |
 | `source_metadata.source_file` | Raw filename |
 | `source_metadata.is_historical` | `true` only for `old_turkic` |
-| `historical_lineage_metadata` | `{"is_historical": true}` only for `old_turkic`, otherwise `null` |
+| `historical_lineage_metadata` | Initially `{"is_historical": true}` only for `old_turkic`, otherwise `null`; the lineage stage replaces it with a metadata list for participating entries. |
 
 ## Text Cleanup
 

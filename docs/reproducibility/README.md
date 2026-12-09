@@ -1,33 +1,12 @@
 # Reproducibility Package
 
-This directory is the entry point for auditing and reproducing the TurkicGrammarAI dataset, derived linguistic layers, training setup, benchmarks, and reported results. The current release covers **7,844 records in exactly 7 languages**.
+This directory documents the v1.1.0 data layers and benchmark construction. Computed counts, schema, examples, and provenance are in [the revision facts](../revision_facts_v110.md).
 
-## Recommended reading order
+1. [Data audit](../data_audit.md), [raw-data strategy](raw_data_strategy.md), and [normalization rules](normalization_rules.md).
+2. [Dataset manifest](dataset_manifest.json), [cognate statistics](cognate_stats.md), and [lineage statistics](lineage_stats.md). The historical links are Old Turkic-attested candidates, not Proto-Turkic reconstructions.
+3. [Corpus format](corpus_format.md) and [benchmark generation rules](benchmark_generation_rules.md). Benchmarks derive from the same lexicon and group metadata and are not independent held-out evaluations.
+4. [Base verification sheets and sources](../verification/).
 
-1. **Audit — [`../data_audit.md`](../data_audit.md)**  
-   Start with the raw-data inventory, schema audit, per-language record counts, duplicate checks, and the seven-language scope declaration.
+The [repository README](../../README.md) gives the commands to rebuild the data layers, corpus, and benchmarks without training a model or running evaluators.
 
-2. **Dataset — [`dataset_manifest.json`](dataset_manifest.json)**  
-   Read the machine-readable normalization manifest for language counts, totals, POS distribution, unique forms, and cross-language surface-form statistics. [`normalization_rules.md`](normalization_rules.md) and [`raw_data_strategy.md`](raw_data_strategy.md) document how that manifest and the normalized lexicon are produced.
-
-3. **Cognates — [`cognate_stats.md`](cognate_stats.md)**  
-   Review the deterministic surface/lemma grouping rules, cognate-group totals, script audit, language-pair density, and manual spot checks.
-
-4. **Lineage — [`lineage_stats.md`](lineage_stats.md)**  
-   Review the historical-link coverage and claim boundary. These links are **Old Turkic-attested lineage signals**, not Proto-Turkic reconstructions.
-
-5. **Training — [`training_config.json`](training_config.json)**  
-   Use the exact FastText hyperparameters, seed, corpus/model paths, package version, vocabulary size, and recorded training metadata. [`corpus_format.md`](corpus_format.md) explains the tagged corpus representation.
-
-6. **Benchmarks — [`benchmark_generation_rules.md`](benchmark_generation_rules.md)**  
-   Inspect how the embedding-quality, semantic-search, RAG retrieval, and QA benchmarks are generated, including measured sizes and sample records.
-
-7. **Results — [`results_tables.md`](results_tables.md)**  
-   Use this as the canonical consolidated result report. It separates oracle/metadata consistency checks from embedding-only model measurements and includes confidence intervals and scale limitations. Machine-readable evaluator outputs are stored alongside it as `results_*.json`.
-
-8. **Leakage diagnosis — [`leakage_diagnosis.md`](leakage_diagnosis.md)**  
-   Finish with the circularity analysis and tagged-versus-Surface+POS comparison. The corresponding machine-readable output is [`leakage_diagnosis.json`](leakage_diagnosis.json).
-
-## Interpretation rule
-
-Do not report the 100% oracle RAG or template-QA figures as model accuracy. They test metadata/template consistency. For model behavior, use embedding-only QA and embedding-only cross-language RAG, and disclose the no-tag leakage comparison.
+[Model training and evaluation outputs of v1.0.0](legacy_v1.0.0/) are archived for transparency only and do not describe v1.1.0. The v1.1.0 Data in Brief article reports no model results. The old ground-truth reports are also archived because their script requires model vectors and evaluator outputs; v1.1.0 statistics are in [revision_facts_v110.md](../revision_facts_v110.md).

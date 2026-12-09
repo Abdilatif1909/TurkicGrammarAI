@@ -11,9 +11,9 @@ All benchmarks are generated from existing project artifacts. No target counts f
 - Positive `source` is `lineage` when the cognate group contains an `old_turkic` member, otherwise `cognate`.
 - Negative pairs: random cross-language pairs that do not share any `cognate_id`.
 - Random seed: `42`.
-- Positive pairs: **102947**.
-- Negative pairs: **102947**.
-- Total rows: **205894**.
+- Positive pairs: **92239**.
+- Negative pairs: **92239**.
+- Total rows: **184478**.
 
 ## Semantic Search Benchmark
 
@@ -21,7 +21,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
 - One query member is selected per cognate group using deterministic sort order, preferring modern languages over `old_turkic`.
 - Relevant results are the other members of the same cognate group.
 - Purpose: test whether a surface form retrieves cross-language cognate neighbors.
-- Total queries: **147**.
+- Total queries: **167**.
 
 ## RAG Retrieval Benchmark
 
@@ -29,17 +29,17 @@ All benchmarks are generated from existing project artifacts. No target counts f
 - One query is selected per Old Turkic-attested lineage group.
 - Relevant results include lineage-linked descendants/Old Turkic anchors plus same-language morphological variants sharing the query lemma.
 - Difference from semantic search: semantic search uses only cognate group membership, while RAG retrieval combines lineage, cognate, and morphology signals.
-- Total queries: **43**.
+- Total queries: **42**.
 
 ## QA Benchmark
 
 - Input: `cognate_groups.jsonl`, `lineage_links.jsonl`, and `lexicon_master_full.jsonl`.
 - Questions are template-based, not LLM-generated.
 - Templates cover shared cognate languages, lemma lookup, and Old Turkic-attested descendant languages.
-- Total questions: **197**.
+- Total questions: **216**.
 - `lemma_lookup` questions: **7**.
-- `lineage_descendant_languages` questions: **43**.
-- `shared_cognate_languages` questions: **147**.
+- `lineage_descendant_languages` questions: **42**.
+- `shared_cognate_languages` questions: **167**.
 
 ## Samples
 
@@ -49,7 +49,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
 [
   {
     "form_a": "ayaq",
-    "form_b": "аяқ",
+    "form_b": "аяғы",
     "group_id": "COGNATE_1",
     "label": "positive",
     "lang_a": "azerbaijani",
@@ -59,7 +59,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
   },
   {
     "form_a": "ayaq",
-    "form_b": "аяқда",
+    "form_b": "аяғым",
     "group_id": "COGNATE_1",
     "label": "positive",
     "lang_a": "azerbaijani",
@@ -69,7 +69,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
   },
   {
     "form_a": "ayaq",
-    "form_b": "аяқды",
+    "form_b": "аяғымыз",
     "group_id": "COGNATE_1",
     "label": "positive",
     "lang_a": "azerbaijani",
@@ -90,12 +90,12 @@ All benchmarks are generated from existing project artifacts. No target counts f
     "query_lang": "azerbaijani",
     "relevant": [
       {
-        "form": "ayaqa",
+        "form": "ayaqda",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqda",
+        "form": "ayaqdan",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
@@ -110,34 +110,69 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqlıq",
+        "form": "ayaqsız",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqsiz",
+        "form": "ayağa",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqçı",
+        "form": "ayağı",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqı",
+        "form": "ayağı",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqım",
+        "form": "ayağım",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqın",
+        "form": "ayağımız",
         "lang": "azerbaijani",
         "lemma": "ayaq"
+      },
+      {
+        "form": "ayağın",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağın",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağınız",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "аяғы",
+        "lang": "kazakh",
+        "lemma": "аяқ"
+      },
+      {
+        "form": "аяғым",
+        "lang": "kazakh",
+        "lemma": "аяқ"
+      },
+      {
+        "form": "аяғымыз",
+        "lang": "kazakh",
+        "lemma": "аяқ"
+      },
+      {
+        "form": "аяғың",
+        "lang": "kazakh",
+        "lemma": "аяқ"
       },
       {
         "form": "аяқ",
@@ -145,32 +180,12 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "аяқ"
       },
       {
-        "form": "аяқда",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқды",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқлы",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқлық",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқның",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
         "form": "аяқсыз",
+        "lang": "kazakh",
+        "lemma": "аяқ"
+      },
+      {
+        "form": "аяқта",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
@@ -185,32 +200,22 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "аяқ"
       },
       {
-        "form": "аяқшы",
+        "form": "аяқты",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқы",
+        "form": "аяқты",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқым",
+        "form": "аяқтың",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқымыз",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқың",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқға",
+        "form": "аяққа",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
@@ -220,7 +225,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "adak"
       },
       {
-        "form": "adakdan",
+        "form": "adakda",
         "lang": "old_turkic",
         "lemma": "adak"
       },
@@ -235,27 +240,12 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "adak"
       },
       {
-        "form": "adaklıq",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
-        "form": "adaknı",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
         "form": "adakqa",
         "lang": "old_turkic",
         "lemma": "adak"
       },
       {
         "form": "adaksız",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
-        "form": "adakçı",
         "lang": "old_turkic",
         "lemma": "adak"
       },
@@ -280,26 +270,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayak"
       },
       {
-        "form": "ayaka",
-        "lang": "turkish",
-        "lemma": "ayak"
-      },
-      {
-        "form": "ayakcı",
-        "lang": "turkish",
-        "lemma": "ayak"
-      },
-      {
-        "form": "ayakda",
-        "lang": "turkish",
-        "lemma": "ayak"
-      },
-      {
-        "form": "ayakdan",
-        "lang": "turkish",
-        "lemma": "ayak"
-      },
-      {
         "form": "ayaklar",
         "lang": "turkish",
         "lemma": "ayak"
@@ -315,27 +285,92 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayak"
       },
       {
-        "form": "ayakı",
+        "form": "ayakta",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakım",
+        "form": "ayaktan",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakın",
+        "form": "ayağa",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "aýak",
+        "form": "ayağı",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağı",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağım",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağımız",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağın",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağın",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağınız",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "aýaga",
         "lang": "turkmen",
         "lemma": "aýak"
       },
       {
-        "form": "aýaka",
+        "form": "aýagy",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagy",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagym",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagymyz",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagyň",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagyň",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýak",
         "lang": "turkmen",
         "lemma": "aýak"
       },
@@ -360,22 +395,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "aýak"
       },
       {
-        "form": "aýaknyň",
-        "lang": "turkmen",
-        "lemma": "aýak"
-      },
-      {
-        "form": "aýakum",
-        "lang": "turkmen",
-        "lemma": "aýak"
-      },
-      {
-        "form": "aýakuň",
-        "lang": "turkmen",
-        "lemma": "aýak"
-      },
-      {
-        "form": "aýakçy",
+        "form": "aýaksyz",
         "lang": "turkmen",
         "lemma": "aýak"
       }
@@ -384,139 +404,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
   },
   {
     "group_id": "COGNATE_2",
-    "query_form": "ağlı",
-    "query_lang": "azerbaijani",
-    "relevant": [
-      {
-        "form": "ақ",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақлы",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақлық",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақсыз",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақша",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақырақ",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ак",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклуу",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклык",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклүү",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аксыз",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "акча",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "акыраак",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "aq",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqlıg",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqraq",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqsız",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "ak",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "akca",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklı",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklık",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "ak",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "akly",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklyk",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "akrak",
-        "lang": "turkmen",
-        "lemma": "ak"
-      }
-    ],
-    "source": "cognate"
-  },
-  {
-    "group_id": "COGNATE_3",
     "query_form": "ağac",
     "query_lang": "azerbaijani",
     "relevant": [
@@ -531,6 +418,11 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağac"
       },
       {
+        "form": "ağacdan",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
         "form": "ağaclar",
         "lang": "azerbaijani",
         "lemma": "ağac"
@@ -541,17 +433,12 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağac"
       },
       {
-        "form": "ağaclıq",
+        "form": "ağacsız",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
       {
-        "form": "ağacsiz",
-        "lang": "azerbaijani",
-        "lemma": "ağac"
-      },
-      {
-        "form": "ağacçı",
+        "form": "ağacı",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
@@ -566,32 +453,67 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağac"
       },
       {
+        "form": "ağacımız",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
         "form": "ağacın",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
       {
+        "form": "ağacın",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağacınız",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağaca",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacı",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacı",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacım",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacımız",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacın",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacın",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacınız",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
         "form": "ağaç",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
-        "form": "ağaça",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
-        "form": "ağaçcı",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
-        "form": "ağaçda",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
-        "form": "ağaçdan",
         "lang": "turkish",
         "lemma": "ağaç"
       },
@@ -611,27 +533,52 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçı",
+        "form": "ağaçta",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçım",
+        "form": "ağaçtan",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçın",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
-        "form": "agaç",
+        "form": "agaja",
         "lang": "turkmen",
         "lemma": "agaç"
       },
       {
-        "form": "agaça",
+        "form": "agajy",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajy",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajym",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajymyz",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajyň",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajyň",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agaç",
         "lang": "turkmen",
         "lemma": "agaç"
       },
@@ -656,24 +603,362 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "agaç"
       },
       {
-        "form": "agaçnyň",
+        "form": "agaçsyz",
         "lang": "turkmen",
         "lemma": "agaç"
+      }
+    ],
+    "source": "cognate"
+  },
+  {
+    "group_id": "COGNATE_3",
+    "query_form": "ağla",
+    "query_lang": "azerbaijani",
+    "relevant": [
+      {
+        "form": "ağlı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
       },
       {
-        "form": "agaçum",
-        "lang": "turkmen",
-        "lemma": "agaç"
+        "form": "ağlı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
       },
       {
-        "form": "agaçuň",
-        "lang": "turkmen",
-        "lemma": "agaç"
+        "form": "ağlım",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
       },
       {
-        "form": "agaççy",
+        "form": "ağlımız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlın",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlın",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlınız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıl",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağılda",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıldan",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıllar",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıllı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağılsız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ақыл",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылда",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдан",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдар",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылды",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылды",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдың",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылсыз",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылы",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылым",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылымыз",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылың",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылға",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "акыл",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылга",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылда",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдан",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдар",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдуу",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылды",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдын",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылсыз",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылы",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылыбыз",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылым",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылың",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "akla",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklım",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklımız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklın",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklın",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklınız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıl",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akılda",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıldan",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıllar",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıllı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akılsız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akyl",
         "lang": "turkmen",
-        "lemma": "agaç"
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyla",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylda",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyldan",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyllar",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylsyz",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylym",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylymyz",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylyň",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylyň",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "aqli",
+        "lang": "uzbek",
+        "lemma": "aql"
+      },
+      {
+        "form": "aqlim",
+        "lang": "uzbek",
+        "lemma": "aql"
+      },
+      {
+        "form": "aqlimiz",
+        "lang": "uzbek",
+        "lemma": "aql"
       }
     ],
     "source": "cognate"
@@ -700,7 +985,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "adakdan",
+        "form": "adakda",
         "lang": "old_turkic",
         "lemma": "adak",
         "signal": "lineage"
@@ -718,18 +1003,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "adaklıq",
-        "lang": "old_turkic",
-        "lemma": "adak",
-        "signal": "lineage"
-      },
-      {
-        "form": "adaknı",
-        "lang": "old_turkic",
-        "lemma": "adak",
-        "signal": "lineage"
-      },
-      {
         "form": "adakqa",
         "lang": "old_turkic",
         "lemma": "adak",
@@ -737,12 +1010,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
       },
       {
         "form": "adaksız",
-        "lang": "old_turkic",
-        "lemma": "adak",
-        "signal": "lineage"
-      },
-      {
-        "form": "adakçı",
         "lang": "old_turkic",
         "lemma": "adak",
         "signal": "lineage"
@@ -766,13 +1033,13 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "ayaqa",
+        "form": "ayaqda",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqda",
+        "form": "ayaqdan",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
@@ -790,39 +1057,69 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "ayaqlıq",
+        "form": "ayaqsız",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqsiz",
+        "form": "ayağa",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqçı",
+        "form": "ayağı",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqı",
+        "form": "ayağım",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqım",
+        "form": "ayağımız",
         "lang": "azerbaijani",
         "lemma": "ayaq",
         "signal": "lineage"
       },
       {
-        "form": "ayaqın",
+        "form": "ayağın",
         "lang": "azerbaijani",
         "lemma": "ayaq",
+        "signal": "lineage"
+      },
+      {
+        "form": "ayağınız",
+        "lang": "azerbaijani",
+        "lemma": "ayaq",
+        "signal": "lineage"
+      },
+      {
+        "form": "аяғы",
+        "lang": "kazakh",
+        "lemma": "аяқ",
+        "signal": "lineage"
+      },
+      {
+        "form": "аяғым",
+        "lang": "kazakh",
+        "lemma": "аяқ",
+        "signal": "lineage"
+      },
+      {
+        "form": "аяғымыз",
+        "lang": "kazakh",
+        "lemma": "аяқ",
+        "signal": "lineage"
+      },
+      {
+        "form": "аяғың",
+        "lang": "kazakh",
+        "lemma": "аяқ",
         "signal": "lineage"
       },
       {
@@ -832,37 +1129,13 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "аяқда",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқды",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқлы",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқлық",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқның",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
         "form": "аяқсыз",
+        "lang": "kazakh",
+        "lemma": "аяқ",
+        "signal": "lineage"
+      },
+      {
+        "form": "аяқта",
         "lang": "kazakh",
         "lemma": "аяқ",
         "signal": "lineage"
@@ -880,67 +1153,25 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "аяқшы",
+        "form": "аяқты",
         "lang": "kazakh",
         "lemma": "аяқ",
         "signal": "lineage"
       },
       {
-        "form": "аяқы",
+        "form": "аяқтың",
         "lang": "kazakh",
         "lemma": "аяқ",
         "signal": "lineage"
       },
       {
-        "form": "аяқым",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқымыз",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқың",
-        "lang": "kazakh",
-        "lemma": "аяқ",
-        "signal": "lineage"
-      },
-      {
-        "form": "аяқға",
+        "form": "аяққа",
         "lang": "kazakh",
         "lemma": "аяқ",
         "signal": "lineage"
       },
       {
         "form": "ayak",
-        "lang": "turkish",
-        "lemma": "ayak",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayaka",
-        "lang": "turkish",
-        "lemma": "ayak",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayakcı",
-        "lang": "turkish",
-        "lemma": "ayak",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayakda",
-        "lang": "turkish",
-        "lemma": "ayak",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayakdan",
         "lang": "turkish",
         "lemma": "ayak",
         "signal": "lineage"
@@ -964,31 +1195,85 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "ayakı",
+        "form": "ayakta",
         "lang": "turkish",
         "lemma": "ayak",
         "signal": "lineage"
       },
       {
-        "form": "ayakım",
+        "form": "ayaktan",
         "lang": "turkish",
         "lemma": "ayak",
         "signal": "lineage"
       },
       {
-        "form": "ayakın",
+        "form": "ayağa",
         "lang": "turkish",
         "lemma": "ayak",
         "signal": "lineage"
       },
       {
-        "form": "aýak",
+        "form": "ayağı",
+        "lang": "turkish",
+        "lemma": "ayak",
+        "signal": "lineage"
+      },
+      {
+        "form": "ayağım",
+        "lang": "turkish",
+        "lemma": "ayak",
+        "signal": "lineage"
+      },
+      {
+        "form": "ayağımız",
+        "lang": "turkish",
+        "lemma": "ayak",
+        "signal": "lineage"
+      },
+      {
+        "form": "ayağın",
+        "lang": "turkish",
+        "lemma": "ayak",
+        "signal": "lineage"
+      },
+      {
+        "form": "ayağınız",
+        "lang": "turkish",
+        "lemma": "ayak",
+        "signal": "lineage"
+      },
+      {
+        "form": "aýaga",
         "lang": "turkmen",
         "lemma": "aýak",
         "signal": "lineage"
       },
       {
-        "form": "aýaka",
+        "form": "aýagy",
+        "lang": "turkmen",
+        "lemma": "aýak",
+        "signal": "lineage"
+      },
+      {
+        "form": "aýagym",
+        "lang": "turkmen",
+        "lemma": "aýak",
+        "signal": "lineage"
+      },
+      {
+        "form": "aýagymyz",
+        "lang": "turkmen",
+        "lemma": "aýak",
+        "signal": "lineage"
+      },
+      {
+        "form": "aýagyň",
+        "lang": "turkmen",
+        "lemma": "aýak",
+        "signal": "lineage"
+      },
+      {
+        "form": "aýak",
         "lang": "turkmen",
         "lemma": "aýak",
         "signal": "lineage"
@@ -1018,25 +1303,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "signal": "lineage"
       },
       {
-        "form": "aýaknyň",
-        "lang": "turkmen",
-        "lemma": "aýak",
-        "signal": "lineage"
-      },
-      {
-        "form": "aýakum",
-        "lang": "turkmen",
-        "lemma": "aýak",
-        "signal": "lineage"
-      },
-      {
-        "form": "aýakuň",
-        "lang": "turkmen",
-        "lemma": "aýak",
-        "signal": "lineage"
-      },
-      {
-        "form": "aýakçy",
+        "form": "aýaksyz",
         "lang": "turkmen",
         "lemma": "aýak",
         "signal": "lineage"
@@ -1048,452 +1315,320 @@ All benchmarks are generated from existing project artifacts. No target counts f
     "anchor_type": "old_turkic_attested",
     "group_id": "COGNATE_10",
     "lineage_id": "LINEAGE_2",
-    "query_form": "ay",
+    "query_form": "baş",
     "query_lang": "azerbaijani",
-    "query_lemma": "ay",
+    "query_lemma": "baş",
     "relevant": [
       {
-        "form": "ay",
+        "form": "bašda",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "aydan",
+        "form": "bašlar",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "aylar",
+        "form": "bašqa",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "aylıg",
+        "form": "bašsız",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "aylıq",
+        "form": "bašım",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "aynı",
+        "form": "bašıŋ",
         "lang": "old_turkic",
-        "lemma": "ay",
+        "lemma": "baš",
         "signal": "lineage"
       },
       {
-        "form": "ayqa",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "aysız",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayçı",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayı",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayım",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "ayıŋ",
-        "lang": "old_turkic",
-        "lemma": "ay",
-        "signal": "lineage"
-      },
-      {
-        "form": "aya",
+        "form": "başa",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayda",
+        "form": "başda",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aylar",
+        "form": "başdan",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aylı",
+        "form": "başlar",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aylıq",
+        "form": "başlı",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aysiz",
+        "form": "başsız",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayçı",
+        "form": "başı",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayı",
+        "form": "başım",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayım",
+        "form": "başımız",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayın",
+        "form": "başın",
         "lang": "azerbaijani",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ай",
+        "form": "başınız",
+        "lang": "azerbaijani",
+        "lemma": "baş",
+        "signal": "lineage"
+      },
+      {
+        "form": "бас",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айда",
+        "form": "бассыз",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айды",
+        "form": "баста",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айлар",
+        "form": "бастан",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айлы",
+        "form": "бастар",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айлық",
+        "form": "басты",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айның",
+        "form": "бастың",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айсыз",
+        "form": "басы",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айтан",
+        "form": "басым",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айшы",
+        "form": "басымыз",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айы",
+        "form": "басың",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айым",
+        "form": "басқа",
         "lang": "kazakh",
-        "lemma": "ай",
+        "lemma": "бас",
         "signal": "lineage"
       },
       {
-        "form": "айымыз",
-        "lang": "kazakh",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айың",
-        "lang": "kazakh",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айға",
-        "lang": "kazakh",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "ай",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айга",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айда",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айдан",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айды",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айлар",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айлуу",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айлык",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айлүү",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айнын",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айсыз",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айчы",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айы",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айыбыз",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айым",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "айың",
-        "lang": "kyrgyz",
-        "lemma": "ай",
-        "signal": "lineage"
-      },
-      {
-        "form": "ay",
+        "form": "baş",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aya",
+        "form": "başa",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aycı",
+        "form": "başlar",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayda",
+        "form": "başlı",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aydan",
+        "form": "başsız",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aylar",
+        "form": "başta",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aylı",
+        "form": "baştan",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aysız",
+        "form": "başı",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayı",
+        "form": "başım",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayım",
+        "form": "başımız",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "ayın",
+        "form": "başın",
         "lang": "turkish",
-        "lemma": "ay",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aý",
+        "form": "başınız",
+        "lang": "turkish",
+        "lemma": "baş",
+        "signal": "lineage"
+      },
+      {
+        "form": "baş",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýa",
+        "form": "başa",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýda",
+        "form": "başda",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýdan",
+        "form": "başdan",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýlar",
+        "form": "başlar",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýly",
+        "form": "başly",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýnyň",
+        "form": "başsyz",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýum",
+        "form": "başy",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýuň",
+        "form": "başym",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
         "signal": "lineage"
       },
       {
-        "form": "aýçy",
+        "form": "başymyz",
         "lang": "turkmen",
-        "lemma": "aý",
+        "lemma": "baş",
+        "signal": "lineage"
+      },
+      {
+        "form": "başyň",
+        "lang": "turkmen",
+        "lemma": "baş",
         "signal": "lineage"
       }
     ],
@@ -1501,334 +1636,352 @@ All benchmarks are generated from existing project artifacts. No target counts f
   },
   {
     "anchor_type": "old_turkic_attested",
-    "group_id": "COGNATE_106",
+    "group_id": "COGNATE_102",
     "lineage_id": "LINEAGE_3",
-    "query_form": "кел",
-    "query_lang": "kazakh",
-    "query_lemma": "кел",
+    "query_form": "yer",
+    "query_lang": "azerbaijani",
+    "query_lemma": "yer",
     "relevant": [
       {
-        "form": "kel",
+        "form": "yer",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keldi",
+        "form": "yerde",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keler",
+        "form": "yeri",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelme",
+        "form": "yerim",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelmez",
+        "form": "yeriŋ",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelmiş",
+        "form": "yerke",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keltim",
+        "form": "yerler",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keltimiz",
+        "form": "yerlig",
         "lang": "old_turkic",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келген",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yersiz",
+        "lang": "old_turkic",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келді",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerdə",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдік",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerdən",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдім",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yeri",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдің",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerim",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келеді",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerimiz",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келме",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerin",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келмейді",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yeriniz",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келмін",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerli",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келсің",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerlər",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келу",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yersiz",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келіп",
-        "lang": "kazakh",
-        "lemma": "кел",
+        "form": "yerə",
+        "lang": "azerbaijani",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "кел",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yer",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келбе",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerde",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келбейт",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerden",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келген",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yere",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келди",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yeri",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдик",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerim",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдим",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerimiz",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келдиң",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerin",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келды",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yeriniz",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келем",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerler",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келет",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yerli",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келип",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "yersiz",
+        "lang": "turkish",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "келоо",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "ýer",
+        "lang": "turkmen",
+        "lemma": "ýer",
         "signal": "lineage"
       },
       {
-        "form": "келсиң",
-        "lang": "kyrgyz",
-        "lemma": "кел",
+        "form": "ýerde",
+        "lang": "turkmen",
+        "lemma": "ýer",
         "signal": "lineage"
       },
       {
-        "form": "kel",
+        "form": "ýerden",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýere",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýeri",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýerim",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýerimiz",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýeriň",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýerler",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýerli",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "ýersiz",
+        "lang": "turkmen",
+        "lemma": "ýer",
+        "signal": "lineage"
+      },
+      {
+        "form": "yer",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keladi",
+        "form": "yerda",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keladigan",
+        "form": "yerdan",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelaman",
+        "form": "yerga",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelamiz",
+        "form": "yeri",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelasan",
+        "form": "yerim",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelasiz",
+        "form": "yerimiz",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keldi",
+        "form": "yering",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keldik",
+        "form": "yeringiz",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keldilar",
+        "form": "yerlar",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keldim",
+        "form": "yerli",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelding",
+        "form": "yerni",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "kelgan",
+        "form": "yerning",
         "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       },
       {
-        "form": "keling",
+        "form": "yersiz",
         "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelish",
-        "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelmas",
-        "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelmaydi",
-        "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelmoq",
-        "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelmoqda",
-        "lang": "uzbek",
-        "lemma": "kel",
-        "signal": "lineage"
-      },
-      {
-        "form": "kelyapti",
-        "lang": "uzbek",
-        "lemma": "kel",
+        "lemma": "yer",
         "signal": "lineage"
       }
     ],
@@ -1858,17 +2011,17 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqım",
+        "form": "ayağı",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqın",
+        "form": "ayağın",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqı",
+        "form": "ayağa",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
@@ -1878,27 +2031,42 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqa",
+        "form": "ayaqdan",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
-        "form": "ayaqsiz",
+        "form": "ayağım",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağın",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağı",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağımız",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayağınız",
+        "lang": "azerbaijani",
+        "lemma": "ayaq"
+      },
+      {
+        "form": "ayaqsız",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
       {
         "form": "ayaqlı",
-        "lang": "azerbaijani",
-        "lemma": "ayaq"
-      },
-      {
-        "form": "ayaqçı",
-        "lang": "azerbaijani",
-        "lemma": "ayaq"
-      },
-      {
-        "form": "ayaqlıq",
         "lang": "azerbaijani",
         "lemma": "ayaq"
       },
@@ -1913,27 +2081,22 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "аяқ"
       },
       {
-        "form": "аяқым",
+        "form": "аяқты",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқың",
+        "form": "аяқтың",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқы",
+        "form": "аяққа",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқымыз",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқда",
+        "form": "аяқта",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
@@ -1943,17 +2106,22 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "аяқ"
       },
       {
-        "form": "аяқға",
+        "form": "аяғым",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқды",
+        "form": "аяғың",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
       {
-        "form": "аяқның",
+        "form": "аяғы",
+        "lang": "kazakh",
+        "lemma": "аяқ"
+      },
+      {
+        "form": "аяғымыз",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
@@ -1963,17 +2131,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "аяқ"
       },
       {
-        "form": "аяқлы",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқшы",
-        "lang": "kazakh",
-        "lemma": "аяқ"
-      },
-      {
-        "form": "аяқлық",
+        "form": "аяқты",
         "lang": "kazakh",
         "lemma": "аяқ"
       },
@@ -1988,22 +2146,7 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "adak"
       },
       {
-        "form": "adakım",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
         "form": "adakıŋ",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
-        "form": "adakı",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
-        "form": "adakdan",
         "lang": "old_turkic",
         "lemma": "adak"
       },
@@ -2013,7 +2156,17 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "adak"
       },
       {
-        "form": "adaknı",
+        "form": "adakda",
+        "lang": "old_turkic",
+        "lemma": "adak"
+      },
+      {
+        "form": "adakım",
+        "lang": "old_turkic",
+        "lemma": "adak"
+      },
+      {
+        "form": "adakı",
         "lang": "old_turkic",
         "lemma": "adak"
       },
@@ -2028,16 +2181,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "adak"
       },
       {
-        "form": "adakçı",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
-        "form": "adaklıq",
-        "lang": "old_turkic",
-        "lemma": "adak"
-      },
-      {
         "form": "ayak",
         "lang": "turkish",
         "lemma": "ayak"
@@ -2048,32 +2191,52 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayak"
       },
       {
-        "form": "ayakım",
+        "form": "ayağı",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakın",
+        "form": "ayağın",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakı",
+        "form": "ayağa",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakda",
+        "form": "ayakta",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayakdan",
+        "form": "ayaktan",
         "lang": "turkish",
         "lemma": "ayak"
       },
       {
-        "form": "ayaka",
+        "form": "ayağım",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağın",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağı",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağımız",
+        "lang": "turkish",
+        "lemma": "ayak"
+      },
+      {
+        "form": "ayağınız",
         "lang": "turkish",
         "lemma": "ayak"
       },
@@ -2088,11 +2251,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ayak"
       },
       {
-        "form": "ayakcı",
-        "lang": "turkish",
-        "lemma": "ayak"
-      },
-      {
         "form": "aýak",
         "lang": "turkmen",
         "lemma": "aýak"
@@ -2103,12 +2261,17 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "aýak"
       },
       {
-        "form": "aýakum",
+        "form": "aýagy",
         "lang": "turkmen",
         "lemma": "aýak"
       },
       {
-        "form": "aýakuň",
+        "form": "aýagyň",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýaga",
         "lang": "turkmen",
         "lemma": "aýak"
       },
@@ -2123,12 +2286,27 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "aýak"
       },
       {
-        "form": "aýaka",
+        "form": "aýagym",
         "lang": "turkmen",
         "lemma": "aýak"
       },
       {
-        "form": "aýaknyň",
+        "form": "aýagyň",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagy",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýagymyz",
+        "lang": "turkmen",
+        "lemma": "aýak"
+      },
+      {
+        "form": "aýaksyz",
         "lang": "turkmen",
         "lemma": "aýak"
       },
@@ -2136,156 +2314,13 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "form": "aýakly",
         "lang": "turkmen",
         "lemma": "aýak"
-      },
-      {
-        "form": "aýakçy",
-        "lang": "turkmen",
-        "lemma": "aýak"
-      }
-    ]
-  },
-  {
-    "answer_type": "shared_cognate_languages",
-    "expected_answer": "kazakh, kyrgyz, old_turkic, turkish, turkmen",
-    "group_id": "COGNATE_2",
-    "question": "Which language(s) share a cognate with 'ağlı' (azerbaijani)?",
-    "supporting_entries": [
-      {
-        "form": "ağlı",
-        "lang": "azerbaijani",
-        "lemma": "ağ"
-      },
-      {
-        "form": "ақ",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақырақ",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақша",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақлық",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақсыз",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ақлы",
-        "lang": "kazakh",
-        "lemma": "ақ"
-      },
-      {
-        "form": "ак",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "акыраак",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "акча",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклык",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аксыз",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклуу",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "аклүү",
-        "lang": "kyrgyz",
-        "lemma": "ак"
-      },
-      {
-        "form": "aq",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqraq",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqlıg",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "aqsız",
-        "lang": "old_turkic",
-        "lemma": "aq"
-      },
-      {
-        "form": "ak",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "akca",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklık",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklı",
-        "lang": "turkish",
-        "lemma": "ak"
-      },
-      {
-        "form": "ak",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "akrak",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "aklyk",
-        "lang": "turkmen",
-        "lemma": "ak"
-      },
-      {
-        "form": "akly",
-        "lang": "turkmen",
-        "lemma": "ak"
       }
     ]
   },
   {
     "answer_type": "shared_cognate_languages",
     "expected_answer": "turkish, turkmen",
-    "group_id": "COGNATE_3",
+    "group_id": "COGNATE_2",
     "question": "Which language(s) share a cognate with 'ağac' (azerbaijani)?",
     "supporting_entries": [
       {
@@ -2295,6 +2330,31 @@ All benchmarks are generated from existing project artifacts. No target counts f
       },
       {
         "form": "ağaclar",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağacı",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağacın",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağaca",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağacda",
+        "lang": "azerbaijani",
+        "lemma": "ağac"
+      },
+      {
+        "form": "ağacdan",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
@@ -2314,32 +2374,22 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağac"
       },
       {
-        "form": "ağacda",
+        "form": "ağacımız",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
       {
-        "form": "ağaca",
+        "form": "ağacınız",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
       {
-        "form": "ağacsiz",
+        "form": "ağacsız",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
       {
         "form": "ağaclı",
-        "lang": "azerbaijani",
-        "lemma": "ağac"
-      },
-      {
-        "form": "ağacçı",
-        "lang": "azerbaijani",
-        "lemma": "ağac"
-      },
-      {
-        "form": "ağaclıq",
         "lang": "azerbaijani",
         "lemma": "ağac"
       },
@@ -2354,32 +2404,52 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçım",
+        "form": "ağacı",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçın",
+        "form": "ağacın",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçı",
+        "form": "ağaca",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçda",
+        "form": "ağaçta",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçdan",
+        "form": "ağaçtan",
         "lang": "turkish",
         "lemma": "ağaç"
       },
       {
-        "form": "ağaça",
+        "form": "ağacım",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacın",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacı",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacımız",
+        "lang": "turkish",
+        "lemma": "ağaç"
+      },
+      {
+        "form": "ağacınız",
         "lang": "turkish",
         "lemma": "ağaç"
       },
@@ -2394,11 +2464,6 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "ağaç"
       },
       {
-        "form": "ağaçcı",
-        "lang": "turkish",
-        "lemma": "ağaç"
-      },
-      {
         "form": "agaç",
         "lang": "turkmen",
         "lemma": "agaç"
@@ -2409,12 +2474,17 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "agaç"
       },
       {
-        "form": "agaçum",
+        "form": "agajy",
         "lang": "turkmen",
         "lemma": "agaç"
       },
       {
-        "form": "agaçuň",
+        "form": "agajyň",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agaja",
         "lang": "turkmen",
         "lemma": "agaç"
       },
@@ -2429,12 +2499,27 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "lemma": "agaç"
       },
       {
-        "form": "agaça",
+        "form": "agajym",
         "lang": "turkmen",
         "lemma": "agaç"
       },
       {
-        "form": "agaçnyň",
+        "form": "agajyň",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajy",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agajymyz",
+        "lang": "turkmen",
+        "lemma": "agaç"
+      },
+      {
+        "form": "agaçsyz",
         "lang": "turkmen",
         "lemma": "agaç"
       },
@@ -2442,11 +2527,364 @@ All benchmarks are generated from existing project artifacts. No target counts f
         "form": "agaçly",
         "lang": "turkmen",
         "lemma": "agaç"
+      }
+    ]
+  },
+  {
+    "answer_type": "shared_cognate_languages",
+    "expected_answer": "kazakh, kyrgyz, turkish, turkmen, uzbek",
+    "group_id": "COGNATE_3",
+    "question": "Which language(s) share a cognate with 'ağla' (azerbaijani)?",
+    "supporting_entries": [
+      {
+        "form": "ağıl",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
       },
       {
-        "form": "agaççy",
+        "form": "ağıllar",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlın",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağla",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağılda",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıldan",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlım",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlın",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlımız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağlınız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağılsız",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ağıllı",
+        "lang": "azerbaijani",
+        "lemma": "ağıl"
+      },
+      {
+        "form": "ақыл",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдар",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылды",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдың",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылға",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылда",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылдан",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылым",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылың",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылы",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылымыз",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылсыз",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "ақылды",
+        "lang": "kazakh",
+        "lemma": "ақыл"
+      },
+      {
+        "form": "акыл",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдар",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылды",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдын",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылга",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылда",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдан",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылым",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылың",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылы",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылыбыз",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылсыз",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "акылдуу",
+        "lang": "kyrgyz",
+        "lemma": "акыл"
+      },
+      {
+        "form": "akıl",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıllar",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklın",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akla",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akılda",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıldan",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklım",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklın",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklımız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "aklınız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akılsız",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akıllı",
+        "lang": "turkish",
+        "lemma": "akıl"
+      },
+      {
+        "form": "akyl",
         "lang": "turkmen",
-        "lemma": "agaç"
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyllar",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylyň",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyla",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylda",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyldan",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylym",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylyň",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akyly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylymyz",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylsyz",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "akylly",
+        "lang": "turkmen",
+        "lemma": "akyl"
+      },
+      {
+        "form": "aqlim",
+        "lang": "uzbek",
+        "lemma": "aql"
+      },
+      {
+        "form": "aqli",
+        "lang": "uzbek",
+        "lemma": "aql"
+      },
+      {
+        "form": "aqlimiz",
+        "lang": "uzbek",
+        "lemma": "aql"
       }
     ]
   }
