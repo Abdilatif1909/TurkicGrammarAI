@@ -37,21 +37,21 @@ The corpus contains one line per lexical entry. Tokens are separated with a sing
 
 
 ```text
-kitab LANG_azerbaijani COGNATE_40 POS_noun
+kitab LANG_azerbaijani COGNATE_56 POS_noun
 ```
 
 ```text
-kitablar LANG_azerbaijani kitab COGNATE_40 POS_noun
+məktəb LANG_azerbaijani COGNATE_59 POS_noun
 ```
 
 ```text
-kitabım LANG_azerbaijani kitab COGNATE_40 POS_noun
+ev LANG_azerbaijani COGNATE_25 LINEAGE_26 POS_noun
 ```
 
 ```text
-kitabın LANG_azerbaijani kitab COGNATE_40 POS_noun
+iş LANG_azerbaijani COGNATE_53 POS_noun
 ```
 
 ```text
-kitabı LANG_azerbaijani kitab COGNATE_40 POS_noun
+insan LANG_azerbaijani COGNATE_51 POS_noun
 ```

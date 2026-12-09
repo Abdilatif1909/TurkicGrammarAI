@@ -17,65 +17,65 @@ Stage: Bosqich 3 - Cognate-aware layer
 
 | Language | Latin | Cyrillic | Mixed | Other |
 |---|---:|---:|---:|---:|
-| `azerbaijani` | 937 | 0 | 0 | 0 |
-| `kazakh` | 0 | 1294 | 0 | 0 |
-| `kyrgyz` | 0 | 1375 | 0 | 0 |
-| `old_turkic` | 719 | 0 | 0 | 0 |
-| `turkish` | 909 | 0 | 0 | 0 |
-| `turkmen` | 869 | 0 | 0 | 0 |
-| `uzbek` | 1722 | 0 | 19 | 0 |
+| `azerbaijani` | 1156 | 0 | 0 | 0 |
+| `kazakh` | 0 | 1048 | 0 | 0 |
+| `kyrgyz` | 0 | 1048 | 0 | 0 |
+| `old_turkic` | 480 | 0 | 0 | 0 |
+| `turkish` | 1117 | 0 | 0 | 0 |
+| `turkmen` | 995 | 0 | 0 | 0 |
+| `uzbek` | 1173 | 0 | 0 | 0 |
 
 ## Summary
 
-- Total cognate groups: **147**
-- Groups with Tier 1 support: **147**
-- Groups with Tier 2 support: **130**
-- Tier 1 only groups: **17**
+- Total cognate groups: **167**
+- Groups with Tier 1 support: **167**
+- Groups with Tier 2 support: **129**
+- Tier 1 only groups: **38**
 - Tier 2 only groups: **0**
-- Groups supported by both tiers: **130**
-- Average languages per group: **3.3469**
-- Isolated entries with no cognate group: **2470**
+- Groups supported by both tiers: **129**
+- Average languages per group: **3.1377**
+- Isolated entries with no cognate group: **2112**
 
 ## Largest Groups
 
 | Cognate ID | Tier | Languages | Members | Example members |
 |---|---|---:|---:|---|
-| `COGNATE_12` | `both` | 7 | 94 | azerbaijani:baş(baş); azerbaijani:başlar(baş); azerbaijani:başım(baş); azerbaijani:başın(baş); azerbaijani:başı(baş); azerbaijani:başda(baş); azerbaijani:başa(baş); azerbaijani:başsiz(baş); ... +86 more |
-| `COGNATE_14` | `both` | 7 | 94 | azerbaijani:bilik(bilik); azerbaijani:biliklar(bilik); azerbaijani:biliklər(bilik); azerbaijani:bilikin(bilik); azerbaijani:biliki(bilik); azerbaijani:bilikdə(bilik); azerbaijani:bilikdən(bilik); azerbaijani:biliksiz(bilik); ... +86 more |
-| `COGNATE_60` | `both` | 7 | 94 | azerbaijani:söz(söz); azerbaijani:sözlar(söz); azerbaijani:sözlər(söz); azerbaijani:sözüm(söz); azerbaijani:sözün(söz); azerbaijani:sözü(söz); azerbaijani:sözdən(söz); azerbaijani:sözsiz(söz); ... +86 more |
+| `COGNATE_77` | `both` | 7 | 149 | azerbaijani:su(su); azerbaijani:sular(su); azerbaijani:suyu(su); azerbaijani:suyun(su); azerbaijani:suya(su); azerbaijani:suda(su); azerbaijani:sudan(su); azerbaijani:suyum(su); ... +141 more |
+| `COGNATE_13` | `both` | 7 | 91 | azerbaijani:bilik(bilik); azerbaijani:biliklər(bilik); azerbaijani:biliyi(bilik); azerbaijani:biliyin(bilik); azerbaijani:biliyə(bilik); azerbaijani:bilikdə(bilik); azerbaijani:bilikdən(bilik); azerbaijani:biliyim(bilik); ... +83 more |
+| `COGNATE_76` | `both` | 7 | 90 | azerbaijani:söz(söz); azerbaijani:sözlər(söz); azerbaijani:sözü(söz); azerbaijani:sözün(söz); azerbaijani:sözə(söz); azerbaijani:sözdə(söz); azerbaijani:sözdən(söz); azerbaijani:sözüm(söz); ... +82 more |
 
 ## Language Pair Cognate Density
 
 | Language pair | Cognate groups shared |
 |---|---:|
-| `azerbaijani-kazakh` | 31 |
-| `azerbaijani-kyrgyz` | 28 |
-| `azerbaijani-old_turkic` | 24 |
-| `azerbaijani-turkish` | 63 |
-| `azerbaijani-turkmen` | 48 |
-| `azerbaijani-uzbek` | 38 |
-| `kazakh-kyrgyz` | 69 |
-| `kazakh-old_turkic` | 30 |
-| `kazakh-turkish` | 19 |
-| `kazakh-turkmen` | 36 |
-| `kazakh-uzbek` | 43 |
-| `kyrgyz-old_turkic` | 24 |
-| `kyrgyz-turkish` | 26 |
-| `kyrgyz-turkmen` | 40 |
-| `kyrgyz-uzbek` | 40 |
-| `old_turkic-turkish` | 21 |
-| `old_turkic-turkmen` | 23 |
+| `azerbaijani-kazakh` | 29 |
+| `azerbaijani-kyrgyz` | 25 |
+| `azerbaijani-old_turkic` | 23 |
+| `azerbaijani-turkish` | 83 |
+| `azerbaijani-turkmen` | 45 |
+| `azerbaijani-uzbek` | 40 |
+| `kazakh-kyrgyz` | 65 |
+| `kazakh-old_turkic` | 28 |
+| `kazakh-turkish` | 17 |
+| `kazakh-turkmen` | 34 |
+| `kazakh-uzbek` | 42 |
+| `kyrgyz-old_turkic` | 21 |
+| `kyrgyz-turkish` | 21 |
+| `kyrgyz-turkmen` | 37 |
+| `kyrgyz-uzbek` | 39 |
+| `old_turkic-turkish` | 20 |
+| `old_turkic-turkmen` | 21 |
 | `old_turkic-uzbek` | 30 |
-| `turkish-turkmen` | 39 |
-| `turkish-uzbek` | 30 |
-| `turkmen-uzbek` | 33 |
+| `turkish-turkmen` | 37 |
+| `turkish-uzbek` | 31 |
+| `turkmen-uzbek` | 30 |
 
 ## Manual Spot-Check
 
 | Cognate ID | Tier | Languages | Members | Review |
 |---|---|---:|---:|---|
-| `COGNATE_1` | `both` | 5 | 59 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:ayaq(ayaq); azerbaijani:ayaqlar(ayaq); azerbaijani:ayaqım(ayaq); azerbaijani:ayaqın(ayaq); azerbaijani:ayaqı(ayaq); azerbaijani:ayaqda(ayaq); ... +53 more |
-| `COGNATE_50` | `both` | 2 | 22 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:proqram(proqram); azerbaijani:proqramlar(proqram); azerbaijani:proqramım(proqram); azerbaijani:proqramın(proqram); azerbaijani:proqramı(proqram); azerbaijani:proqramda(proqram); ... +16 more |
-| `COGNATE_12` | `both` | 7 | 94 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:baş(baş); azerbaijani:başlar(baş); azerbaijani:başım(baş); azerbaijani:başın(baş); azerbaijani:başı(baş); azerbaijani:başda(baş); ... +88 more |
-| `COGNATE_14` | `both` | 7 | 94 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:bilik(bilik); azerbaijani:biliklar(bilik); azerbaijani:biliklər(bilik); azerbaijani:bilikin(bilik); azerbaijani:biliki(bilik); azerbaijani:bilikdə(bilik); ... +88 more |
-| `COGNATE_60` | `both` | 7 | 94 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:söz(söz); azerbaijani:sözlar(söz); azerbaijani:sözlər(söz); azerbaijani:sözüm(söz); azerbaijani:sözün(söz); azerbaijani:sözü(söz); ... +88 more |
+| `COGNATE_1` | `both` | 5 | 63 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:ayaq(ayaq); azerbaijani:ayaqlar(ayaq); azerbaijani:ayağı(ayaq); azerbaijani:ayağın(ayaq); azerbaijani:ayağa(ayaq); azerbaijani:ayaqda(ayaq); ... +57 more |
+| `COGNATE_50` | `tier1` | 2 | 2 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:ilim(il); kyrgyz:илим(илим) |
+| `COGNATE_77` | `both` | 7 | 149 | Large lemma-driven concept group; useful as a broad cognate signal but may be too coarse for strict historical cognacy. Example: azerbaijani:su(su); azerbaijani:sular(su); azerbaijani:suyu(su); azerbaijani:suyun(su); azerbaijani:suya(su); azerbaijani:suda(su); ... +143 more |
+| `COGNATE_13` | `both` | 7 | 91 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:bilik(bilik); azerbaijani:biliklər(bilik); azerbaijani:biliyi(bilik); azerbaijani:biliyin(bilik); azerbaijani:biliyə(bilik); azerbaijani:bilikdə(bilik); ... +85 more |
+| `COGNATE_76` | `both` | 7 | 90 | Looks plausible under the deterministic surface/lemma rules; members share visible form or lemma-normalized roots across languages. Example: azerbaijani:söz(söz); azerbaijani:sözlər(söz); azerbaijani:sözü(söz); azerbaijani:sözün(söz); azerbaijani:sözə(söz); azerbaijani:sözdə(söz); ... +84 more |

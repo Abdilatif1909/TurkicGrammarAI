@@ -24,6 +24,11 @@ Rebuild and verify (Python ≥ 3.10, standard library only):
 python scripts/run_all.py
 ```
 
+The repository's `data/raw/` now contains the v1.1.0 export. To regenerate the
+separate v1.0.0/v1.1.0 comparison, supply a directory containing the original
+seven v1.0.0 raw files to `scripts/run_pipeline_v110.py --baseline-raw-dir <dir>`.
+The comparison script refuses to use the v1.1.0 inputs as its baseline.
+
 ## IPA and frequency
 - `ipa`: broad phonemic transcription derived from spelling by explicit rules
   (no stress, no allophony). Uzbek uses the morpheme segmentation so that n+g across a

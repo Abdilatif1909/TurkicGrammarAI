@@ -159,12 +159,30 @@ def render_comparison(comparison: dict) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--overwrite", action="store_true", help="replace existing pipeline outputs")
+    parser.add_argument(
+        "--baseline-raw-dir",
+        type=Path,
+        default=REPO_ROOT / "data" / "raw",
+        help="directory containing the original v1.0.0 raw files",
+    )
     args = parser.parse_args()
     output_dir = PACKAGE_ROOT / "pipeline_output"
     if output_dir.exists() and not args.overwrite:
         raise FileExistsError(f"Output directory exists: {output_dir}; use --overwrite")
+    baseline_files = loader.discover_word_files(args.baseline_raw_dir)
+    if {path.name for path in baseline_files} != set(loader.ACTIVE_LANGUAGE_FILES):
+        raise ValueError(f"{args.baseline_raw_dir}: expected all active language files")
+    if all(
+        json.loads(path.read_text(encoding="utf-8"))
+        == json.loads((PACKAGE_ROOT / "pipeline_input" / path.name).read_text(encoding="utf-8"))
+        for path in baseline_files
+    ):
+        raise ValueError(
+            "Baseline raw data matches v1.1.0 pipeline input; "
+            "supply the original v1.0.0 files with --baseline-raw-dir"
+        )
     print("Running v1.0.0 baseline from raw files...", flush=True)
-    baseline = run_stages(REPO_ROOT / "data" / "raw", None)
+    baseline = run_stages(args.baseline_raw_dir, None)
     print("Running v1.1.0 pipeline...", flush=True)
     current = run_stages(PACKAGE_ROOT / "pipeline_input", output_dir)
     comparison = {"v1.0.0": baseline, "v1.1.0": current}

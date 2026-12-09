@@ -1,11 +1,11 @@
 {
   "cross_language_surface_form_statistics": {
     "distribution_by_language_count": {
-      "1": 6642,
-      "2": 468,
-      "3": 68,
-      "4": 13,
-      "5": 2
+      "1": 5439,
+      "2": 440,
+      "3": 80,
+      "4": 17,
+      "5": 1
     },
     "shared_surface_forms": {
       "ak": [
@@ -20,7 +20,10 @@
       ],
       "aldı": [
         "azerbaijani",
-        "old_turkic",
+        "turkish"
+      ],
+      "aldım": [
+        "azerbaijani",
         "turkish"
       ],
       "algoritm": [
@@ -35,13 +38,21 @@
         "turkmen",
         "uzbek"
       ],
+      "algoritmimiz": [
+        "turkmen",
+        "uzbek"
+      ],
       "algoritmli": [
+        "turkmen",
+        "uzbek"
+      ],
+      "algoritmsiz": [
         "turkmen",
         "uzbek"
       ],
       "alma": [
         "azerbaijani",
-        "old_turkic",
+        "turkish",
         "turkmen"
       ],
       "almak": [
@@ -49,11 +60,23 @@
         "turkmen"
       ],
       "almaz": [
+        "azerbaijani",
         "old_turkic",
-        "turkish",
-        "turkmen"
+        "turkish"
+      ],
+      "almış": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "alıp": [
+        "old_turkic",
+        "turkish"
       ],
       "ana": [
+        "azerbaijani",
+        "old_turkic"
+      ],
+      "anada": [
         "azerbaijani",
         "old_turkic"
       ],
@@ -61,19 +84,15 @@
         "azerbaijani",
         "old_turkic"
       ],
-      "analıq": [
+      "anam": [
         "azerbaijani",
         "old_turkic"
       ],
-      "anaçı": [
+      "anası": [
         "azerbaijani",
         "old_turkic"
       ],
-      "anaı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "anaım": [
+      "anasız": [
         "azerbaijani",
         "old_turkic"
       ],
@@ -85,21 +104,34 @@
         "azerbaijani",
         "turkish"
       ],
+      "anladım": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "anlama": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "anlamaz": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "anlamış": [
+        "azerbaijani",
+        "turkish"
+      ],
       "ata": [
         "azerbaijani",
         "old_turkic",
         "turkmen"
       ],
-      "ataa": [
-        "azerbaijani",
-        "turkmen"
-      ],
       "atada": [
         "azerbaijani",
+        "old_turkic",
         "turkmen"
       ],
       "atadan": [
-        "old_turkic",
+        "azerbaijani",
         "turkmen"
       ],
       "atalar": [
@@ -107,19 +139,16 @@
         "old_turkic",
         "turkmen"
       ],
-      "atalıq": [
+      "atam": [
+        "azerbaijani",
+        "old_turkic",
+        "turkmen"
+      ],
+      "atası": [
         "azerbaijani",
         "old_turkic"
       ],
-      "ataçı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "ataı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "ataım": [
+      "atasız": [
         "azerbaijani",
         "old_turkic"
       ],
@@ -132,12 +161,37 @@
         "azerbaijani",
         "turkish"
       ],
-      "ayda": [
+      "ayağa": [
         "azerbaijani",
         "turkish"
       ],
-      "aydan": [
+      "ayağı": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "ayağım": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "ayağımız": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "ayağın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "ayağınız": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "ayda": [
+        "azerbaijani",
         "old_turkic",
+        "turkish"
+      ],
+      "aydan": [
+        "azerbaijani",
         "turkish"
       ],
       "aylar": [
@@ -149,17 +203,10 @@
         "azerbaijani",
         "turkish"
       ],
-      "aylıq": [
-        "azerbaijani",
-        "old_turkic"
-      ],
       "aysız": [
+        "azerbaijani",
         "old_turkic",
         "turkish"
-      ],
-      "ayçı": [
-        "azerbaijani",
-        "old_turkic"
       ],
       "ayı": [
         "azerbaijani",
@@ -171,33 +218,41 @@
         "old_turkic",
         "turkish"
       ],
+      "ayımız": [
+        "azerbaijani",
+        "turkish"
+      ],
       "ayın": [
         "azerbaijani",
         "turkish"
       ],
-      "ağıl": [
+      "ayınız": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "ağıllar": [
+      "ağaca": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "ağıllıq": [
+      "ağacı": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "ağılçı": [
+      "ağacım": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "ağılı": [
+      "ağacımız": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "ağılım": [
+      "ağacın": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
+      ],
+      "ağacınız": [
+        "azerbaijani",
+        "turkish"
       ],
       "bahar": [
         "azerbaijani",
@@ -215,6 +270,7 @@
         "turkmen"
       ],
       "bahardan": [
+        "azerbaijani",
         "turkish",
         "turkmen"
       ],
@@ -227,6 +283,10 @@
         "azerbaijani",
         "turkish"
       ],
+      "baharsız": [
+        "azerbaijani",
+        "turkish"
+      ],
       "baharı": [
         "azerbaijani",
         "turkish"
@@ -235,7 +295,15 @@
         "azerbaijani",
         "turkish"
       ],
+      "baharımız": [
+        "azerbaijani",
+        "turkish"
+      ],
       "baharın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "baharınız": [
         "azerbaijani",
         "turkish"
       ],
@@ -243,17 +311,8 @@
         "old_turkic",
         "turkmen"
       ],
-      "barma": [
-        "old_turkic",
-        "turkmen"
-      ],
-      "barmaz": [
-        "old_turkic",
-        "turkmen"
-      ],
       "baş": [
         "azerbaijani",
-        "old_turkic",
         "turkish",
         "turkmen"
       ],
@@ -264,17 +323,14 @@
       ],
       "başda": [
         "azerbaijani",
-        "turkish",
         "turkmen"
       ],
       "başdan": [
-        "old_turkic",
-        "turkish",
+        "azerbaijani",
         "turkmen"
       ],
       "başlar": [
         "azerbaijani",
-        "old_turkic",
         "turkish",
         "turkmen"
       ],
@@ -282,29 +338,27 @@
         "azerbaijani",
         "turkish"
       ],
-      "başlıq": [
-        "azerbaijani",
-        "old_turkic"
-      ],
       "başsız": [
-        "old_turkic",
-        "turkish"
-      ],
-      "başçı": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
       "başı": [
         "azerbaijani",
-        "old_turkic",
         "turkish"
       ],
       "başım": [
         "azerbaijani",
-        "old_turkic",
+        "turkish"
+      ],
+      "başımız": [
+        "azerbaijani",
         "turkish"
       ],
       "başın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "başınız": [
         "azerbaijani",
         "turkish"
       ],
@@ -314,7 +368,6 @@
         "uzbek"
       ],
       "berdi": [
-        "old_turkic",
         "turkmen",
         "uzbek"
       ],
@@ -326,14 +379,6 @@
         "turkmen",
         "uzbek"
       ],
-      "berme": [
-        "old_turkic",
-        "turkmen"
-      ],
-      "bermez": [
-        "old_turkic",
-        "turkmen"
-      ],
       "bil": [
         "azerbaijani",
         "old_turkic",
@@ -343,7 +388,6 @@
       ],
       "bildi": [
         "azerbaijani",
-        "old_turkic",
         "turkish",
         "turkmen",
         "uzbek"
@@ -355,14 +399,23 @@
         "uzbek"
       ],
       "bildim": [
+        "azerbaijani",
         "turkish",
         "turkmen",
+        "uzbek"
+      ],
+      "bilib": [
+        "azerbaijani",
         "uzbek"
       ],
       "bilim": [
         "turkish",
         "turkmen",
         "uzbek"
+      ],
+      "bilimde": [
+        "turkish",
+        "turkmen"
       ],
       "bilimden": [
         "turkish",
@@ -382,6 +435,11 @@
         "turkmen",
         "uzbek"
       ],
+      "bilimimiz": [
+        "turkish",
+        "turkmen",
+        "uzbek"
+      ],
       "bilimler": [
         "turkish",
         "turkmen"
@@ -393,24 +451,35 @@
       ],
       "bilimsiz": [
         "turkish",
+        "turkmen",
         "uzbek"
       ],
-      "bilme": [
+      "bilip": [
         "old_turkic",
+        "turkish"
+      ],
+      "bilme": [
+        "turkish",
+        "turkmen"
+      ],
+      "bilmek": [
         "turkish",
         "turkmen"
       ],
       "bilmez": [
         "old_turkic",
-        "turkish",
-        "turkmen"
+        "turkish"
       ],
       "bilmiş": [
-        "old_turkic",
+        "azerbaijani",
         "turkish"
       ],
       "dil": [
         "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "dilde": [
         "turkish",
         "turkmen"
       ],
@@ -428,10 +497,20 @@
         "turkmen"
       ],
       "dilim": [
+        "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "dilimiz": [
+        "azerbaijani",
         "turkish",
         "turkmen"
       ],
       "dilin": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "diliniz": [
         "azerbaijani",
         "turkish"
       ],
@@ -446,10 +525,7 @@
       ],
       "dilsiz": [
         "azerbaijani",
-        "turkish"
-      ],
-      "dilçi": [
-        "azerbaijani",
+        "turkish",
         "turkmen"
       ],
       "dost": [
@@ -461,6 +537,10 @@
         "turkmen"
       ],
       "dostda": [
+        "azerbaijani",
+        "turkmen"
+      ],
+      "dostdan": [
         "azerbaijani",
         "turkmen"
       ],
@@ -477,8 +557,12 @@
         "turkish",
         "turkmen"
       ],
-      "elden": [
+      "elde": [
         "old_turkic",
+        "turkish",
+        "turkmen"
+      ],
+      "elden": [
         "turkish",
         "turkmen"
       ],
@@ -496,6 +580,10 @@
         "turkish",
         "turkmen"
       ],
+      "elimiz": [
+        "turkish",
+        "turkmen"
+      ],
       "eller": [
         "old_turkic",
         "turkish",
@@ -507,14 +595,11 @@
       ],
       "elsiz": [
         "old_turkic",
-        "turkish"
+        "turkish",
+        "turkmen"
       ],
       "eski": [
         "old_turkic",
-        "turkish",
-        "uzbek"
-      ],
-      "eskili": [
         "turkish",
         "uzbek"
       ],
@@ -522,25 +607,9 @@
         "turkish",
         "uzbek"
       ],
-      "eskisiz": [
-        "old_turkic",
-        "uzbek"
-      ],
       "et": [
         "azerbaijani",
         "turkish",
-        "turkmen"
-      ],
-      "etden": [
-        "turkish",
-        "turkmen"
-      ],
-      "etdi": [
-        "azerbaijani",
-        "turkmen"
-      ],
-      "etdik": [
-        "azerbaijani",
         "turkmen"
       ],
       "ete": [
@@ -555,11 +624,19 @@
         "turkish",
         "turkmen"
       ],
+      "etimiz": [
+        "turkish",
+        "turkmen"
+      ],
       "etler": [
         "turkish",
         "turkmen"
       ],
       "etli": [
+        "turkish",
+        "turkmen"
+      ],
+      "etsiz": [
         "turkish",
         "turkmen"
       ],
@@ -571,7 +648,19 @@
         "azerbaijani",
         "turkish"
       ],
+      "evim": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "evimiz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "evin": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "eviniz": [
         "azerbaijani",
         "turkish"
       ],
@@ -587,19 +676,34 @@
         "azerbaijani",
         "turkish"
       ],
-      "fikiri": [
-        "azerbaijani",
-        "turkish"
-      ],
-      "fikirin": [
-        "azerbaijani",
-        "turkish"
-      ],
       "fikirli": [
         "azerbaijani",
         "turkish"
       ],
       "fikirsiz": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "fikri": [
+        "azerbaijani",
+        "turkish",
+        "uzbek"
+      ],
+      "fikrim": [
+        "azerbaijani",
+        "turkish",
+        "uzbek"
+      ],
+      "fikrimiz": [
+        "azerbaijani",
+        "turkish",
+        "uzbek"
+      ],
+      "fikrin": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "fikriniz": [
         "azerbaijani",
         "turkish"
       ],
@@ -623,15 +727,11 @@
         "turkish",
         "turkmen"
       ],
-      "gelmez": [
+      "gelmek": [
         "turkish",
         "turkmen"
       ],
       "gök": [
-        "turkish",
-        "turkmen"
-      ],
-      "gökli": [
         "turkish",
         "turkmen"
       ],
@@ -640,30 +740,36 @@
         "turkish",
         "turkmen"
       ],
-      "gördi": [
+      "gördü": [
         "azerbaijani",
-        "turkish",
-        "turkmen"
+        "turkish"
       ],
-      "gördik": [
+      "gördük": [
         "azerbaijani",
-        "turkish",
-        "turkmen"
+        "turkish"
       ],
-      "gördim": [
-        "turkish",
-        "turkmen"
+      "gördüm": [
+        "azerbaijani",
+        "turkish"
       ],
       "görme": [
         "turkish",
         "turkmen"
       ],
-      "görmez": [
+      "görmek": [
         "turkish",
         "turkmen"
       ],
+      "görmüş": [
+        "azerbaijani",
+        "turkish"
+      ],
       "göz": [
         "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "gözde": [
         "turkish",
         "turkmen"
       ],
@@ -679,18 +785,13 @@
         "turkish",
         "turkmen"
       ],
-      "gözli": [
-        "azerbaijani",
-        "turkish",
-        "turkmen"
-      ],
-      "gözsiz": [
+      "gözlü": [
         "azerbaijani",
         "turkish"
       ],
-      "gözçi": [
+      "gözsüz": [
         "azerbaijani",
-        "turkmen"
+        "turkish"
       ],
       "gözü": [
         "azerbaijani",
@@ -701,19 +802,19 @@
         "turkish",
         "turkmen"
       ],
+      "gözümüz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "gözün": [
         "azerbaijani",
         "turkish"
       ],
+      "gözünüz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "gül": [
-        "azerbaijani",
-        "turkmen"
-      ],
-      "gülli": [
-        "azerbaijani",
-        "turkmen"
-      ],
-      "gülçi": [
         "azerbaijani",
         "turkmen"
       ],
@@ -723,6 +824,10 @@
       ],
       "gün": [
         "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "günde": [
         "turkish",
         "turkmen"
       ],
@@ -738,18 +843,13 @@
         "turkish",
         "turkmen"
       ],
-      "günli": [
-        "azerbaijani",
-        "turkish",
-        "turkmen"
-      ],
-      "günsiz": [
+      "günlü": [
         "azerbaijani",
         "turkish"
       ],
-      "günçi": [
+      "günsüz": [
         "azerbaijani",
-        "turkmen"
+        "turkish"
       ],
       "günü": [
         "azerbaijani",
@@ -760,7 +860,15 @@
         "turkish",
         "turkmen"
       ],
+      "günümüz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "günün": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "gününüz": [
         "azerbaijani",
         "turkish"
       ],
@@ -772,14 +880,6 @@
         "turkish",
         "turkmen"
       ],
-      "halkda": [
-        "turkish",
-        "turkmen"
-      ],
-      "halkdan": [
-        "turkish",
-        "turkmen"
-      ],
       "halklar": [
         "turkish",
         "turkmen"
@@ -788,19 +888,23 @@
         "old_turkic",
         "turkmen"
       ],
-      "iniden": [
-        "old_turkic",
-        "turkmen"
-      ],
-      "inii": [
-        "old_turkic",
-        "turkmen"
-      ],
-      "iniim": [
+      "inide": [
         "old_turkic",
         "turkmen"
       ],
       "iniler": [
+        "old_turkic",
+        "turkmen"
+      ],
+      "inim": [
+        "old_turkic",
+        "turkmen"
+      ],
+      "inisi": [
+        "old_turkic",
+        "turkmen"
+      ],
+      "inisiz": [
         "old_turkic",
         "turkmen"
       ],
@@ -816,11 +920,19 @@
         "azerbaijani",
         "turkish"
       ],
+      "insandan": [
+        "azerbaijani",
+        "turkish"
+      ],
       "insanlar": [
         "azerbaijani",
         "turkish"
       ],
       "insanlı": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "insansız": [
         "azerbaijani",
         "turkish"
       ],
@@ -832,7 +944,15 @@
         "azerbaijani",
         "turkish"
       ],
+      "insanımız": [
+        "azerbaijani",
+        "turkish"
+      ],
       "insanın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "insanınız": [
         "azerbaijani",
         "turkish"
       ],
@@ -841,10 +961,6 @@
         "turkish",
         "turkmen",
         "uzbek"
-      ],
-      "internetden": [
-        "turkish",
-        "turkmen"
       ],
       "internete": [
         "turkish",
@@ -857,6 +973,13 @@
         "uzbek"
       ],
       "internetim": [
+        "azerbaijani",
+        "turkish",
+        "turkmen",
+        "uzbek"
+      ],
+      "internetimiz": [
+        "azerbaijani",
         "turkish",
         "turkmen",
         "uzbek"
@@ -865,9 +988,9 @@
         "azerbaijani",
         "turkish"
       ],
-      "internetlar": [
+      "internetiniz": [
         "azerbaijani",
-        "uzbek"
+        "turkish"
       ],
       "internetler": [
         "turkish",
@@ -879,25 +1002,14 @@
         "turkmen",
         "uzbek"
       ],
-      "internetlik": [
-        "azerbaijani",
-        "uzbek"
-      ],
       "internetsiz": [
         "azerbaijani",
         "turkish",
+        "turkmen",
         "uzbek"
-      ],
-      "internetçi": [
-        "azerbaijani",
-        "turkmen"
       ],
       "iş": [
         "azerbaijani",
-        "turkish",
-        "turkmen"
-      ],
-      "işden": [
         "turkish",
         "turkmen"
       ],
@@ -911,10 +1023,20 @@
         "turkmen"
       ],
       "işim": [
+        "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "işimiz": [
+        "azerbaijani",
         "turkish",
         "turkmen"
       ],
       "işin": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "işiniz": [
         "azerbaijani",
         "turkish"
       ],
@@ -929,33 +1051,39 @@
       ],
       "işsiz": [
         "azerbaijani",
-        "turkish"
-      ],
-      "işçi": [
-        "azerbaijani",
+        "turkish",
         "turkmen"
       ],
       "kel": [
         "old_turkic",
         "uzbek"
       ],
-      "keldi": [
-        "old_turkic",
-        "uzbek"
+      "kitaba": [
+        "azerbaijani",
+        "turkish",
+        "turkmen"
+      ],
+      "kitabı": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "kitabım": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "kitabımız": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "kitabın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "kitabınız": [
+        "azerbaijani",
+        "turkish"
       ],
       "kitap": [
-        "turkish",
-        "turkmen"
-      ],
-      "kitapa": [
-        "turkish",
-        "turkmen"
-      ],
-      "kitapda": [
-        "turkish",
-        "turkmen"
-      ],
-      "kitapdan": [
         "turkish",
         "turkmen"
       ],
@@ -964,10 +1092,6 @@
         "turkmen"
       ],
       "mavi": [
-        "azerbaijani",
-        "turkish"
-      ],
-      "mavili": [
         "azerbaijani",
         "turkish"
       ],
@@ -986,6 +1110,12 @@
         "uzbek"
       ],
       "modelim": [
+        "azerbaijani",
+        "turkish",
+        "uzbek"
+      ],
+      "modelimiz": [
+        "azerbaijani",
         "turkish",
         "uzbek"
       ],
@@ -993,17 +1123,13 @@
         "azerbaijani",
         "turkish"
       ],
-      "modellar": [
+      "modeliniz": [
         "azerbaijani",
-        "uzbek"
+        "turkish"
       ],
       "modelli": [
         "azerbaijani",
         "turkish",
-        "uzbek"
-      ],
-      "modellik": [
-        "azerbaijani",
         "uzbek"
       ],
       "modelsiz": [
@@ -1011,52 +1137,57 @@
         "turkish",
         "uzbek"
       ],
-      "ogul": [
-        "old_turkic",
-        "turkmen"
+      "oğla": [
+        "azerbaijani",
+        "turkish"
       ],
-      "oguldan": [
-        "old_turkic",
-        "turkmen"
+      "oğlu": [
+        "azerbaijani",
+        "turkish"
       ],
-      "ogullar": [
+      "oğlum": [
+        "azerbaijani",
         "old_turkic",
-        "turkmen"
+        "turkish"
       ],
-      "ogulum": [
-        "old_turkic",
-        "turkmen"
+      "oğlumuz": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "oğlun": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "oğlunuz": [
+        "azerbaijani",
+        "turkish"
       ],
       "oğul": [
         "azerbaijani",
-        "turkish"
-      ],
-      "oğula": [
-        "azerbaijani",
+        "old_turkic",
         "turkish"
       ],
       "oğulda": [
+        "azerbaijani",
+        "old_turkic",
+        "turkish"
+      ],
+      "oğuldan": [
         "azerbaijani",
         "turkish"
       ],
       "oğullar": [
         "azerbaijani",
+        "old_turkic",
         "turkish"
       ],
-      "oğullı": [
+      "oğullu": [
         "azerbaijani",
         "turkish"
       ],
-      "oğulu": [
+      "oğulsuz": [
         "azerbaijani",
-        "turkish"
-      ],
-      "oğulum": [
-        "azerbaijani",
-        "turkish"
-      ],
-      "oğulun": [
-        "azerbaijani",
+        "old_turkic",
         "turkish"
       ],
       "qara": [
@@ -1067,23 +1198,15 @@
         "azerbaijani",
         "old_turkic"
       ],
+      "qulaqda": [
+        "azerbaijani",
+        "old_turkic"
+      ],
       "qulaqlar": [
         "azerbaijani",
         "old_turkic"
       ],
-      "qulaqlıq": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "qulaqçı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "qulaqı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "qulaqım": [
+      "qulaqsız": [
         "azerbaijani",
         "old_turkic"
       ],
@@ -1091,15 +1214,15 @@
         "azerbaijani",
         "old_turkic"
       ],
+      "qızda": [
+        "azerbaijani",
+        "old_turkic"
+      ],
       "qızlar": [
         "azerbaijani",
         "old_turkic"
       ],
-      "qızlıq": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "qızçı": [
+      "qızsız": [
         "azerbaijani",
         "old_turkic"
       ],
@@ -1115,15 +1238,35 @@
         "turkish",
         "turkmen"
       ],
+      "saklama": [
+        "turkish",
+        "turkmen"
+      ],
       "saklamak": [
         "turkish",
         "turkmen"
       ],
-      "saklamaz": [
-        "turkish",
-        "turkmen"
+      "saqla": [
+        "old_turkic",
+        "uzbek"
       ],
       "sayı": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sayım": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sayımız": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sayın": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sayınız": [
         "azerbaijani",
         "turkish"
       ],
@@ -1135,7 +1278,19 @@
         "azerbaijani",
         "turkish"
       ],
+      "sistemim": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sistemimiz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "sistemin": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sisteminiz": [
         "azerbaijani",
         "turkish"
       ],
@@ -1151,11 +1306,11 @@
         "azerbaijani",
         "turkish"
       ],
-      "sua": [
+      "suda": [
         "azerbaijani",
         "turkish"
       ],
-      "suda": [
+      "sudan": [
         "azerbaijani",
         "turkish"
       ],
@@ -1163,19 +1318,35 @@
         "azerbaijani",
         "turkish"
       ],
-      "sulı": [
+      "sulu": [
         "azerbaijani",
         "turkish"
       ],
-      "suu": [
+      "susuz": [
         "azerbaijani",
         "turkish"
       ],
-      "suum": [
+      "suya": [
         "azerbaijani",
         "turkish"
       ],
-      "suun": [
+      "suyu": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "suyum": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "suyumuz": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "suyun": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "suyunuz": [
         "azerbaijani",
         "turkish"
       ],
@@ -1185,8 +1356,12 @@
         "turkish",
         "turkmen"
       ],
-      "sözden": [
+      "sözde": [
         "old_turkic",
+        "turkish",
+        "turkmen"
+      ],
+      "sözden": [
         "turkish",
         "turkmen"
       ],
@@ -1203,23 +1378,14 @@
         "turkish",
         "turkmen"
       ],
-      "sözli": [
+      "sözlü": [
         "azerbaijani",
-        "turkish",
-        "turkmen"
+        "turkish"
       ],
-      "sözlik": [
-        "azerbaijani",
-        "old_turkic"
-      ],
-      "sözsiz": [
+      "sözsüz": [
         "azerbaijani",
         "old_turkic",
         "turkish"
-      ],
-      "sözçi": [
-        "azerbaijani",
-        "turkmen"
       ],
       "sözü": [
         "azerbaijani",
@@ -1231,7 +1397,15 @@
         "turkish",
         "turkmen"
       ],
+      "sözümüz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "sözün": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "sözünüz": [
         "azerbaijani",
         "turkish"
       ],
@@ -1240,18 +1414,13 @@
         "old_turkic",
         "turkmen"
       ],
-      "tapdı": [
-        "azerbaijani",
-        "old_turkic"
-      ],
       "tapma": [
         "azerbaijani",
-        "old_turkic",
         "turkmen"
       ],
       "tapmaz": [
-        "old_turkic",
-        "turkmen"
+        "azerbaijani",
+        "old_turkic"
       ],
       "texnologiya": [
         "azerbaijani",
@@ -1261,11 +1430,15 @@
         "azerbaijani",
         "uzbek"
       ],
+      "texnologiyadan": [
+        "azerbaijani",
+        "uzbek"
+      ],
       "texnologiyalar": [
         "azerbaijani",
         "uzbek"
       ],
-      "texnologiyasiz": [
+      "texnologiyam": [
         "azerbaijani",
         "uzbek"
       ],
@@ -1281,14 +1454,6 @@
         "old_turkic",
         "uzbek"
       ],
-      "tillik": [
-        "old_turkic",
-        "uzbek"
-      ],
-      "tilni": [
-        "old_turkic",
-        "uzbek"
-      ],
       "tilsiz": [
         "old_turkic",
         "uzbek"
@@ -1301,15 +1466,15 @@
         "azerbaijani",
         "uzbek"
       ],
-      "universitetlar": [
+      "universitetim": [
+        "azerbaijani",
+        "uzbek"
+      ],
+      "universitetimiz": [
         "azerbaijani",
         "uzbek"
       ],
       "universitetli": [
-        "azerbaijani",
-        "uzbek"
-      ],
-      "universitetlik": [
         "azerbaijani",
         "uzbek"
       ],
@@ -1333,6 +1498,14 @@
         "azerbaijani",
         "turkish"
       ],
+      "verdim": [
+        "azerbaijani",
+        "turkish"
+      ],
+      "vermiş": [
+        "azerbaijani",
+        "turkish"
+      ],
       "xalq": [
         "azerbaijani",
         "uzbek"
@@ -1341,11 +1514,11 @@
         "azerbaijani",
         "uzbek"
       ],
-      "xalqlar": [
+      "xalqdan": [
         "azerbaijani",
         "uzbek"
       ],
-      "xalqsiz": [
+      "xalqlar": [
         "azerbaijani",
         "uzbek"
       ],
@@ -1355,16 +1528,21 @@
         "turkish",
         "uzbek"
       ],
-      "yaratdı": [
+      "yaratma": [
+        "azerbaijani",
+        "turkish",
+        "uzbek"
+      ],
+      "yaratmaz": [
         "azerbaijani",
         "old_turkic",
         "turkish"
       ],
-      "yaratma": [
+      "yaratmış": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
-      "yaratmaz": [
+      "yaratıp": [
         "old_turkic",
         "turkish"
       ],
@@ -1372,27 +1550,11 @@
         "azerbaijani",
         "turkish"
       ],
-      "yavaşca": [
-        "azerbaijani",
-        "turkish"
-      ],
-      "yavaşlı": [
-        "azerbaijani",
-        "turkish"
-      ],
       "yaz": [
         "azerbaijani",
         "turkish"
       ],
-      "yazdı": [
-        "azerbaijani",
-        "turkish"
-      ],
       "yeni": [
-        "azerbaijani",
-        "turkish"
-      ],
-      "yenili": [
         "azerbaijani",
         "turkish"
       ],
@@ -1406,7 +1568,7 @@
         "turkish",
         "uzbek"
       ],
-      "yerden": [
+      "yerde": [
         "old_turkic",
         "turkish"
       ],
@@ -1417,7 +1579,13 @@
         "uzbek"
       ],
       "yerim": [
+        "azerbaijani",
         "old_turkic",
+        "turkish",
+        "uzbek"
+      ],
+      "yerimiz": [
+        "azerbaijani",
         "turkish",
         "uzbek"
       ],
@@ -1425,9 +1593,9 @@
         "azerbaijani",
         "turkish"
       ],
-      "yerlar": [
+      "yeriniz": [
         "azerbaijani",
-        "uzbek"
+        "turkish"
       ],
       "yerler": [
         "old_turkic",
@@ -1436,15 +1604,6 @@
       "yerli": [
         "azerbaijani",
         "turkish",
-        "uzbek"
-      ],
-      "yerlik": [
-        "azerbaijani",
-        "old_turkic",
-        "uzbek"
-      ],
-      "yerni": [
-        "old_turkic",
         "uzbek"
       ],
       "yersiz": [
@@ -1464,10 +1623,11 @@
       ],
       "yolda": [
         "azerbaijani",
+        "old_turkic",
         "turkish"
       ],
       "yoldan": [
-        "old_turkic",
+        "azerbaijani",
         "turkish"
       ],
       "yollar": [
@@ -1475,15 +1635,12 @@
         "old_turkic",
         "turkish"
       ],
-      "yollı": [
+      "yollu": [
         "azerbaijani",
         "turkish"
       ],
-      "yollıq": [
+      "yolsuz": [
         "azerbaijani",
-        "old_turkic"
-      ],
-      "yolsız": [
         "old_turkic",
         "turkish"
       ],
@@ -1496,27 +1653,19 @@
         "old_turkic",
         "turkish"
       ],
+      "yolumuz": [
+        "azerbaijani",
+        "turkish"
+      ],
       "yolun": [
         "azerbaijani",
         "turkish"
       ],
-      "yolçı": [
+      "yolunuz": [
         "azerbaijani",
-        "old_turkic"
+        "turkish"
       ],
       "yürek": [
-        "old_turkic",
-        "turkish"
-      ],
-      "yürekden": [
-        "old_turkic",
-        "turkish"
-      ],
-      "yüreki": [
-        "old_turkic",
-        "turkish"
-      ],
-      "yürekim": [
         "old_turkic",
         "turkish"
       ],
@@ -1532,7 +1681,7 @@
         "old_turkic",
         "turkish"
       ],
-      "yıldan": [
+      "yılda": [
         "old_turkic",
         "turkish"
       ],
@@ -1560,11 +1709,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "адамды": [
+      "адамдар": [
         "kazakh",
         "kyrgyz"
       ],
-      "адамлар": [
+      "адамды": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1592,6 +1741,10 @@
         "kazakh",
         "kyrgyz"
       ],
+      "айдан": [
+        "kazakh",
+        "kyrgyz"
+      ],
       "айды": [
         "kazakh",
         "kyrgyz"
@@ -1608,19 +1761,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "айтды": [
+      "айтпа": [
         "kazakh",
         "kyrgyz"
       ],
-      "айтдым": [
+      "айтты": [
         "kazakh",
         "kyrgyz"
       ],
-      "айтдың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "айтсың": [
+      "айттым": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1656,7 +1805,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "алгоритмлер": [
+      "алгоритмдер": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1668,23 +1817,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "алдың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "алсың": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "алып": [
         "kazakh",
         "kyrgyz"
       ],
       "алыс": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "алыссыз": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1696,7 +1833,23 @@
         "kazakh",
         "kyrgyz"
       ],
-      "балады": [
+      "баладан": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "балалар": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "балам": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "баланы": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "баласы": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1704,19 +1857,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "балатар": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "балаы": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "балаым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "балаың": [
+      "балаң": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1729,14 +1870,6 @@
         "kyrgyz"
       ],
       "бардым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "бардың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "барсың": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1756,47 +1889,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "гүлге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "гүлде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "гүллер": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "дос": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "досда": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "досды": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "доссыз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "достар": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "досы": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "досым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "досың": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1808,6 +1901,10 @@
         "kazakh",
         "kyrgyz"
       ],
+      "жаздан": [
+        "kazakh",
+        "kyrgyz"
+      ],
       "жаздар": [
         "kazakh",
         "kyrgyz"
@@ -1816,19 +1913,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "жаздым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жаздың": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "жазсыз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жазсың": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1840,19 +1925,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "жазып": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "жазың": [
         "kazakh",
         "kyrgyz"
       ],
       "жаман": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жамансыз": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1868,15 +1945,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "жасадың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жасасың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жасаып": [
+      "жасап": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1892,39 +1961,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "жертер": [
+      "жерден": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "жерлер": [
         "kazakh",
         "kyrgyz"
       ],
       "жол": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолда": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолды": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жоллар": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолсыз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолы": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "жолың": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1936,11 +1981,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "жылды": [
+      "жылдан": [
         "kazakh",
         "kyrgyz"
       ],
-      "жыллар": [
+      "жылдар": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "жылды": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1964,11 +2013,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "интернетге": [
+      "интернетке": [
         "kazakh",
         "kyrgyz"
       ],
-      "интернетде": [
+      "интернетте": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "интернеттен": [
         "kazakh",
         "kyrgyz"
       ],
@@ -1996,7 +2049,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "компьютертер": [
+      "компьютерден": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "компьютерлер": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2004,47 +2061,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "күзге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "күзде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "күздер": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "күн": [
         "kazakh",
         "kyrgyz"
       ],
-      "күнге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "күнде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "күнлер": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "көз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "көзге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "көзде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "көздер": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2056,19 +2077,19 @@
         "kazakh",
         "kyrgyz"
       ],
-      "көрген": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "мектеп": [
         "kazakh",
         "kyrgyz"
       ],
-      "мектепге": [
+      "мектепке": [
         "kazakh",
         "kyrgyz"
       ],
-      "мектепде": [
+      "мектепте": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "мектептен": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2084,11 +2105,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "нанды": [
+      "нандар": [
         "kazakh",
         "kyrgyz"
       ],
-      "нанлар": [
+      "нанды": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2112,34 +2133,6 @@
         "kazakh",
         "kyrgyz"
       ],
-      "ойда": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойды": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойлар": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойсыз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойы": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойым": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "ойың": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "сан": [
         "kazakh",
         "kyrgyz"
@@ -2148,11 +2141,11 @@
         "kazakh",
         "kyrgyz"
       ],
-      "санды": [
+      "сандар": [
         "kazakh",
         "kyrgyz"
       ],
-      "санлар": [
+      "санды": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2176,11 +2169,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "студентге": [
+      "студентке": [
         "kazakh",
         "kyrgyz"
       ],
-      "студентде": [
+      "студентте": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "студенттен": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2192,31 +2189,7 @@
         "kazakh",
         "kyrgyz"
       ],
-      "сүтге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "сүтде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "сүттер": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "сөз": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "сөзге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "сөзде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "сөздер": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2224,23 +2197,15 @@
         "kazakh",
         "kyrgyz"
       ],
-      "тапды": [
+      "таппа": [
         "kazakh",
         "kyrgyz"
       ],
-      "тапдым": [
+      "тапты": [
         "kazakh",
         "kyrgyz"
       ],
-      "тапдың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "тапсың": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "тапып": [
+      "таптым": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2252,15 +2217,35 @@
         "kazakh",
         "kyrgyz"
       ],
-      "технологияге": [
+      "технологияда": [
         "kazakh",
         "kyrgyz"
       ],
-      "технологияде": [
+      "технологиядан": [
         "kazakh",
         "kyrgyz"
       ],
-      "технологиятер": [
+      "технологиялар": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "технологиям": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "технологияны": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "технологиясы": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "технологиясыз": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "технологияң": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2268,27 +2253,19 @@
         "kazakh",
         "kyrgyz"
       ],
-      "түнге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "түнде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "түнлер": [
-        "kazakh",
-        "kyrgyz"
-      ],
       "университет": [
         "kazakh",
         "kyrgyz"
       ],
-      "университетге": [
+      "университетке": [
         "kazakh",
         "kyrgyz"
       ],
-      "университетде": [
+      "университетте": [
+        "kazakh",
+        "kyrgyz"
+      ],
+      "университеттен": [
         "kazakh",
         "kyrgyz"
       ],
@@ -2299,145 +2276,3224 @@
       "үй": [
         "kazakh",
         "kyrgyz"
-      ],
-      "үйге": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "үйде": [
-        "kazakh",
-        "kyrgyz"
-      ],
-      "үйлер": [
-        "kazakh",
-        "kyrgyz"
       ]
     },
-    "surface_forms_in_2_plus_languages": 551,
-    "surface_forms_in_3_plus_languages": 83
+    "surface_forms_in_2_plus_languages": 538,
+    "surface_forms_in_3_plus_languages": 98
   },
-  "duplicates_after_normalization": {},
+  "duplicates_after_normalization": {
+    "azerbaijani": [
+      {
+        "count": 2,
+        "record_indexes": [
+          98,
+          105
+        ],
+        "surface_form": "kitabı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          99,
+          104
+        ],
+        "surface_form": "kitabın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          111,
+          118
+        ],
+        "surface_form": "məktəbi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          112,
+          117
+        ],
+        "surface_form": "məktəbin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          124,
+          131
+        ],
+        "surface_form": "evi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          125,
+          130
+        ],
+        "surface_form": "evin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          137,
+          144
+        ],
+        "surface_form": "işi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          138,
+          143
+        ],
+        "surface_form": "işin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          150,
+          157
+        ],
+        "surface_form": "insanı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          151,
+          156
+        ],
+        "surface_form": "insanın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          163,
+          170
+        ],
+        "surface_form": "uşağı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          164,
+          169
+        ],
+        "surface_form": "uşağın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          176,
+          183
+        ],
+        "surface_form": "qızı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          177,
+          182
+        ],
+        "surface_form": "qızın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          189,
+          196
+        ],
+        "surface_form": "oğlu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          190,
+          195
+        ],
+        "surface_form": "oğlun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          228,
+          235
+        ],
+        "surface_form": "qardaşı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          229,
+          234
+        ],
+        "surface_form": "qardaşın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          254,
+          261
+        ],
+        "surface_form": "dostu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          255,
+          260
+        ],
+        "surface_form": "dostun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          267,
+          274
+        ],
+        "surface_form": "xalqı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          268,
+          273
+        ],
+        "surface_form": "xalqın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          280,
+          287
+        ],
+        "surface_form": "dili"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          281,
+          286
+        ],
+        "surface_form": "dilin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          293,
+          300
+        ],
+        "surface_form": "sözü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          294,
+          299
+        ],
+        "surface_form": "sözün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          306,
+          313
+        ],
+        "surface_form": "dərsi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          307,
+          312
+        ],
+        "surface_form": "dərsin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          319,
+          326
+        ],
+        "surface_form": "elmi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          320,
+          325
+        ],
+        "surface_form": "elmin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          345,
+          352
+        ],
+        "surface_form": "müəllimi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          346,
+          351
+        ],
+        "surface_form": "müəllimin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          358,
+          365
+        ],
+        "surface_form": "universiteti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          359,
+          364
+        ],
+        "surface_form": "universitetin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          371,
+          378
+        ],
+        "surface_form": "şəhəri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          372,
+          377
+        ],
+        "surface_form": "şəhərin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          384,
+          391
+        ],
+        "surface_form": "kəndi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          385,
+          390
+        ],
+        "surface_form": "kəndin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          397,
+          404
+        ],
+        "surface_form": "yolu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          398,
+          403
+        ],
+        "surface_form": "yolun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          410,
+          417
+        ],
+        "surface_form": "suyu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          411,
+          416
+        ],
+        "surface_form": "suyun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          423,
+          430
+        ],
+        "surface_form": "çörəyi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          424,
+          429
+        ],
+        "surface_form": "çörəyin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          436,
+          443
+        ],
+        "surface_form": "yeməyi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          437,
+          442
+        ],
+        "surface_form": "yeməyin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          449,
+          456
+        ],
+        "surface_form": "əti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          450,
+          455
+        ],
+        "surface_form": "ətin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          462,
+          469
+        ],
+        "surface_form": "südü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          463,
+          468
+        ],
+        "surface_form": "südün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          488,
+          495
+        ],
+        "surface_form": "ağacı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          489,
+          494
+        ],
+        "surface_form": "ağacın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          501,
+          508
+        ],
+        "surface_form": "gülü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          502,
+          507
+        ],
+        "surface_form": "gülün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          514,
+          521
+        ],
+        "surface_form": "yeri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          515,
+          520
+        ],
+        "surface_form": "yerin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          527,
+          534
+        ],
+        "surface_form": "göyü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          528,
+          533
+        ],
+        "surface_form": "göyün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          540,
+          547
+        ],
+        "surface_form": "günəşi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          541,
+          546
+        ],
+        "surface_form": "günəşin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          553,
+          560
+        ],
+        "surface_form": "ayı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          554,
+          559
+        ],
+        "surface_form": "ayın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          566,
+          573
+        ],
+        "surface_form": "ulduzu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          567,
+          572
+        ],
+        "surface_form": "ulduzun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          579,
+          586
+        ],
+        "surface_form": "günü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          580,
+          585
+        ],
+        "surface_form": "günün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          605,
+          612
+        ],
+        "surface_form": "vaxtı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          606,
+          611
+        ],
+        "surface_form": "vaxtın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          618,
+          625
+        ],
+        "surface_form": "ili"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          619,
+          624
+        ],
+        "surface_form": "ilin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          631,
+          638
+        ],
+        "surface_form": "baharı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          632,
+          637
+        ],
+        "surface_form": "baharın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          644,
+          651
+        ],
+        "surface_form": "yayı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          645,
+          650
+        ],
+        "surface_form": "yayın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          657,
+          664
+        ],
+        "surface_form": "payızı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          658,
+          663
+        ],
+        "surface_form": "payızın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          670,
+          677
+        ],
+        "surface_form": "qışı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          671,
+          676
+        ],
+        "surface_form": "qışın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          683,
+          690
+        ],
+        "surface_form": "başı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          684,
+          689
+        ],
+        "surface_form": "başın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          696,
+          703
+        ],
+        "surface_form": "əli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          697,
+          702
+        ],
+        "surface_form": "əlin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          709,
+          716
+        ],
+        "surface_form": "ayağı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          710,
+          715
+        ],
+        "surface_form": "ayağın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          722,
+          729
+        ],
+        "surface_form": "gözü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          723,
+          728
+        ],
+        "surface_form": "gözün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          735,
+          742
+        ],
+        "surface_form": "qulağı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          736,
+          741
+        ],
+        "surface_form": "qulağın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          748,
+          755
+        ],
+        "surface_form": "ürəyi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          749,
+          754
+        ],
+        "surface_form": "ürəyin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          761,
+          768
+        ],
+        "surface_form": "ağlı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          762,
+          767
+        ],
+        "surface_form": "ağlın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          774,
+          781
+        ],
+        "surface_form": "fikri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          775,
+          780
+        ],
+        "surface_form": "fikrin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          787,
+          794
+        ],
+        "surface_form": "biliyi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          788,
+          793
+        ],
+        "surface_form": "biliyin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          800,
+          807
+        ],
+        "surface_form": "sualı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          801,
+          806
+        ],
+        "surface_form": "sualın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          813,
+          820
+        ],
+        "surface_form": "cavabı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          814,
+          819
+        ],
+        "surface_form": "cavabın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          826,
+          833
+        ],
+        "surface_form": "məqsədi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          827,
+          832
+        ],
+        "surface_form": "məqsədin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          852,
+          859
+        ],
+        "surface_form": "sistemi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          853,
+          858
+        ],
+        "surface_form": "sistemin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          865,
+          872
+        ],
+        "surface_form": "proqramı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          866,
+          871
+        ],
+        "surface_form": "proqramın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          878,
+          885
+        ],
+        "surface_form": "kompüteri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          879,
+          884
+        ],
+        "surface_form": "kompüterin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          891,
+          898
+        ],
+        "surface_form": "interneti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          892,
+          897
+        ],
+        "surface_form": "internetin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          904,
+          911
+        ],
+        "surface_form": "məlumatı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          905,
+          910
+        ],
+        "surface_form": "məlumatın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          917,
+          924
+        ],
+        "surface_form": "sayı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          918,
+          923
+        ],
+        "surface_form": "sayın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          930,
+          937
+        ],
+        "surface_form": "modeli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          931,
+          936
+        ],
+        "surface_form": "modelin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          943,
+          950
+        ],
+        "surface_form": "alqoritmi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          944,
+          949
+        ],
+        "surface_form": "alqoritmin"
+      }
+    ],
+    "kazakh": [
+      {
+        "count": 2,
+        "record_indexes": [
+          1253,
+          1263
+        ],
+        "surface_form": "кітапты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1265,
+          1275
+        ],
+        "surface_form": "мектепті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1289,
+          1299
+        ],
+        "surface_form": "жұмысты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1301,
+          1311
+        ],
+        "surface_form": "адамды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1325,
+          1335
+        ],
+        "surface_form": "қызды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1337,
+          1347
+        ],
+        "surface_form": "ұлды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1409,
+          1419
+        ],
+        "surface_form": "досты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1421,
+          1431
+        ],
+        "surface_form": "халықты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1433,
+          1443
+        ],
+        "surface_form": "тілді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1445,
+          1455
+        ],
+        "surface_form": "сөзді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1457,
+          1467
+        ],
+        "surface_form": "сабақты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1469,
+          1479
+        ],
+        "surface_form": "ғылымды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1481,
+          1491
+        ],
+        "surface_form": "студентті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1493,
+          1503
+        ],
+        "surface_form": "мұғалімді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1505,
+          1515
+        ],
+        "surface_form": "университетті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1529,
+          1539
+        ],
+        "surface_form": "ауылды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1541,
+          1551
+        ],
+        "surface_form": "жолды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1565,
+          1575
+        ],
+        "surface_form": "нанды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1577,
+          1587
+        ],
+        "surface_form": "асты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1589,
+          1599
+        ],
+        "surface_form": "етті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1601,
+          1611
+        ],
+        "surface_form": "сүтті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1613,
+          1623
+        ],
+        "surface_form": "жемісті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1625,
+          1635
+        ],
+        "surface_form": "ағашты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1637,
+          1647
+        ],
+        "surface_form": "гүлді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1661,
+          1671
+        ],
+        "surface_form": "аспанды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1673,
+          1683
+        ],
+        "surface_form": "күнді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1697,
+          1707
+        ],
+        "surface_form": "жұлдызды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1709,
+          1719
+        ],
+        "surface_form": "түнді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1721,
+          1731
+        ],
+        "surface_form": "уақытты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1733,
+          1743
+        ],
+        "surface_form": "жылды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1745,
+          1755
+        ],
+        "surface_form": "көктемді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1757,
+          1767
+        ],
+        "surface_form": "жазды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1769,
+          1779
+        ],
+        "surface_form": "күзді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1781,
+          1791
+        ],
+        "surface_form": "қысты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1793,
+          1803
+        ],
+        "surface_form": "басты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1805,
+          1815
+        ],
+        "surface_form": "қолды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1817,
+          1827
+        ],
+        "surface_form": "аяқты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1829,
+          1839
+        ],
+        "surface_form": "көзді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1841,
+          1851
+        ],
+        "surface_form": "құлақты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1853,
+          1863
+        ],
+        "surface_form": "жүректі"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1865,
+          1875
+        ],
+        "surface_form": "ақылды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1889,
+          1899
+        ],
+        "surface_form": "білімді"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1901,
+          1911
+        ],
+        "surface_form": "сұрақты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1913,
+          1923
+        ],
+        "surface_form": "жауапты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1925,
+          1935
+        ],
+        "surface_form": "мақсатты"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1985,
+          1995
+        ],
+        "surface_form": "интернетті"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          1997,
+          2007
+        ],
+        "surface_form": "деректі"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          2009,
+          2019
+        ],
+        "surface_form": "санды"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          2033,
+          2043
+        ],
+        "surface_form": "алгоритмді"
+      }
+    ],
+    "kyrgyz": [
+      {
+        "count": 2,
+        "record_indexes": [
+          2277,
+          2299
+        ],
+        "surface_form": "жай"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          2294,
+          2340
+        ],
+        "surface_form": "иште"
+      }
+    ],
+    "turkish": [
+      {
+        "count": 2,
+        "record_indexes": [
+          3828,
+          3835
+        ],
+        "surface_form": "kitabı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3829,
+          3834
+        ],
+        "surface_form": "kitabın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3841,
+          3848
+        ],
+        "surface_form": "okulu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3842,
+          3847
+        ],
+        "surface_form": "okulun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3854,
+          3861
+        ],
+        "surface_form": "evi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3855,
+          3860
+        ],
+        "surface_form": "evin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3867,
+          3874
+        ],
+        "surface_form": "işi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3868,
+          3873
+        ],
+        "surface_form": "işin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3880,
+          3887
+        ],
+        "surface_form": "insanı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3881,
+          3886
+        ],
+        "surface_form": "insanın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3893,
+          3900
+        ],
+        "surface_form": "çocuğu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3894,
+          3899
+        ],
+        "surface_form": "çocuğun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3906,
+          3913
+        ],
+        "surface_form": "kızı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3907,
+          3912
+        ],
+        "surface_form": "kızın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3919,
+          3926
+        ],
+        "surface_form": "oğlu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3920,
+          3925
+        ],
+        "surface_form": "oğlun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3958,
+          3965
+        ],
+        "surface_form": "kardeşi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3959,
+          3964
+        ],
+        "surface_form": "kardeşin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3971,
+          3978
+        ],
+        "surface_form": "arkadaşı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3972,
+          3977
+        ],
+        "surface_form": "arkadaşın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3984,
+          3991
+        ],
+        "surface_form": "halkı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3985,
+          3990
+        ],
+        "surface_form": "halkın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3997,
+          4004
+        ],
+        "surface_form": "dili"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          3998,
+          4003
+        ],
+        "surface_form": "dilin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4010,
+          4017
+        ],
+        "surface_form": "sözü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4011,
+          4016
+        ],
+        "surface_form": "sözün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4023,
+          4030
+        ],
+        "surface_form": "dersi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4024,
+          4029
+        ],
+        "surface_form": "dersin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4036,
+          4043
+        ],
+        "surface_form": "bilimi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4037,
+          4042
+        ],
+        "surface_form": "bilimin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4062,
+          4069
+        ],
+        "surface_form": "öğretmeni"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4063,
+          4068
+        ],
+        "surface_form": "öğretmenin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4088,
+          4095
+        ],
+        "surface_form": "şehri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4089,
+          4094
+        ],
+        "surface_form": "şehrin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4101,
+          4108
+        ],
+        "surface_form": "köyü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4102,
+          4107
+        ],
+        "surface_form": "köyün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4114,
+          4121
+        ],
+        "surface_form": "yolu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4115,
+          4120
+        ],
+        "surface_form": "yolun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4127,
+          4134
+        ],
+        "surface_form": "suyu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4128,
+          4133
+        ],
+        "surface_form": "suyun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4140,
+          4147
+        ],
+        "surface_form": "ekmeği"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4141,
+          4146
+        ],
+        "surface_form": "ekmeğin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4153,
+          4160
+        ],
+        "surface_form": "yemeği"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4154,
+          4159
+        ],
+        "surface_form": "yemeğin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4166,
+          4173
+        ],
+        "surface_form": "eti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4167,
+          4172
+        ],
+        "surface_form": "etin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4179,
+          4186
+        ],
+        "surface_form": "sütü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4180,
+          4185
+        ],
+        "surface_form": "sütün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4205,
+          4212
+        ],
+        "surface_form": "ağacı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4206,
+          4211
+        ],
+        "surface_form": "ağacın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4218,
+          4225
+        ],
+        "surface_form": "çiçeği"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4219,
+          4224
+        ],
+        "surface_form": "çiçeğin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4231,
+          4238
+        ],
+        "surface_form": "yeri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4232,
+          4237
+        ],
+        "surface_form": "yerin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4244,
+          4251
+        ],
+        "surface_form": "göğü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4245,
+          4250
+        ],
+        "surface_form": "göğün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4257,
+          4264
+        ],
+        "surface_form": "güneşi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4258,
+          4263
+        ],
+        "surface_form": "güneşin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4270,
+          4277
+        ],
+        "surface_form": "ayı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4271,
+          4276
+        ],
+        "surface_form": "ayın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4283,
+          4290
+        ],
+        "surface_form": "yıldızı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4284,
+          4289
+        ],
+        "surface_form": "yıldızın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4296,
+          4303
+        ],
+        "surface_form": "günü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4297,
+          4302
+        ],
+        "surface_form": "günün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4322,
+          4329
+        ],
+        "surface_form": "zamanı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4323,
+          4328
+        ],
+        "surface_form": "zamanın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4335,
+          4342
+        ],
+        "surface_form": "yılı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4336,
+          4341
+        ],
+        "surface_form": "yılın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4348,
+          4355
+        ],
+        "surface_form": "baharı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4349,
+          4354
+        ],
+        "surface_form": "baharın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4361,
+          4368
+        ],
+        "surface_form": "yazı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4362,
+          4367
+        ],
+        "surface_form": "yazın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4374,
+          4381
+        ],
+        "surface_form": "sonbaharı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4375,
+          4380
+        ],
+        "surface_form": "sonbaharın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4387,
+          4394
+        ],
+        "surface_form": "kışı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4388,
+          4393
+        ],
+        "surface_form": "kışın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4400,
+          4407
+        ],
+        "surface_form": "başı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4401,
+          4406
+        ],
+        "surface_form": "başın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4413,
+          4420
+        ],
+        "surface_form": "eli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4414,
+          4419
+        ],
+        "surface_form": "elin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4426,
+          4433
+        ],
+        "surface_form": "ayağı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4427,
+          4432
+        ],
+        "surface_form": "ayağın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4439,
+          4446
+        ],
+        "surface_form": "gözü"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4440,
+          4445
+        ],
+        "surface_form": "gözün"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4452,
+          4459
+        ],
+        "surface_form": "kulağı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4453,
+          4458
+        ],
+        "surface_form": "kulağın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4465,
+          4472
+        ],
+        "surface_form": "yüreği"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4466,
+          4471
+        ],
+        "surface_form": "yüreğin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4478,
+          4485
+        ],
+        "surface_form": "aklı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4479,
+          4484
+        ],
+        "surface_form": "aklın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4491,
+          4498
+        ],
+        "surface_form": "fikri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4492,
+          4497
+        ],
+        "surface_form": "fikrin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4530,
+          4537
+        ],
+        "surface_form": "cevabı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4531,
+          4536
+        ],
+        "surface_form": "cevabın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4543,
+          4550
+        ],
+        "surface_form": "amacı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4544,
+          4549
+        ],
+        "surface_form": "amacın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4556,
+          4563
+        ],
+        "surface_form": "sonucu"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4557,
+          4562
+        ],
+        "surface_form": "sonucun"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4569,
+          4576
+        ],
+        "surface_form": "sistemi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4570,
+          4575
+        ],
+        "surface_form": "sistemin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4582,
+          4589
+        ],
+        "surface_form": "programı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4583,
+          4588
+        ],
+        "surface_form": "programın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4595,
+          4602
+        ],
+        "surface_form": "bilgisayarı"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4596,
+          4601
+        ],
+        "surface_form": "bilgisayarın"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4608,
+          4615
+        ],
+        "surface_form": "interneti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4609,
+          4614
+        ],
+        "surface_form": "internetin"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4647,
+          4654
+        ],
+        "surface_form": "modeli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4648,
+          4653
+        ],
+        "surface_form": "modelin"
+      }
+    ],
+    "turkmen": [
+      {
+        "count": 2,
+        "record_indexes": [
+          4946,
+          4953
+        ],
+        "surface_form": "kitaby"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4947,
+          4952
+        ],
+        "surface_form": "kitabyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4958,
+          4965
+        ],
+        "surface_form": "mekdebi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4959,
+          4964
+        ],
+        "surface_form": "mekdebiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4970,
+          4977
+        ],
+        "surface_form": "öýi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4971,
+          4976
+        ],
+        "surface_form": "öýüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4982,
+          4989
+        ],
+        "surface_form": "işi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4983,
+          4988
+        ],
+        "surface_form": "işiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4994,
+          5001
+        ],
+        "surface_form": "adamy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          4995,
+          5000
+        ],
+        "surface_form": "adamyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5017,
+          5024
+        ],
+        "surface_form": "gyzy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5018,
+          5023
+        ],
+        "surface_form": "gyzyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5029,
+          5036
+        ],
+        "surface_form": "ogly"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5030,
+          5035
+        ],
+        "surface_form": "ogluň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5098,
+          5105
+        ],
+        "surface_form": "dosty"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5099,
+          5104
+        ],
+        "surface_form": "dostuň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5110,
+          5117
+        ],
+        "surface_form": "halky"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5111,
+          5116
+        ],
+        "surface_form": "halkyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5122,
+          5129
+        ],
+        "surface_form": "dili"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5123,
+          5128
+        ],
+        "surface_form": "diliň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5134,
+          5141
+        ],
+        "surface_form": "sözi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5135,
+          5140
+        ],
+        "surface_form": "sözüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5146,
+          5153
+        ],
+        "surface_form": "sapagy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5147,
+          5152
+        ],
+        "surface_form": "sapagyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5158,
+          5165
+        ],
+        "surface_form": "ylymy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5159,
+          5164
+        ],
+        "surface_form": "ylymyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5170,
+          5177
+        ],
+        "surface_form": "talyby"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5171,
+          5176
+        ],
+        "surface_form": "talybyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5182,
+          5189
+        ],
+        "surface_form": "mugallymy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5183,
+          5188
+        ],
+        "surface_form": "mugallymyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5194,
+          5201
+        ],
+        "surface_form": "uniwersiteti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5195,
+          5200
+        ],
+        "surface_form": "uniwersitetiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5206,
+          5213
+        ],
+        "surface_form": "şäheri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5207,
+          5212
+        ],
+        "surface_form": "şäheriň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5229,
+          5236
+        ],
+        "surface_form": "ýoly"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5230,
+          5235
+        ],
+        "surface_form": "ýoluň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5241,
+          5248
+        ],
+        "surface_form": "suwy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5242,
+          5247
+        ],
+        "surface_form": "suwuň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5253,
+          5260
+        ],
+        "surface_form": "çöregi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5254,
+          5259
+        ],
+        "surface_form": "çöregiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5265,
+          5272
+        ],
+        "surface_form": "nahary"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5266,
+          5271
+        ],
+        "surface_form": "naharyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5277,
+          5284
+        ],
+        "surface_form": "eti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5278,
+          5283
+        ],
+        "surface_form": "etiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5289,
+          5296
+        ],
+        "surface_form": "süýdi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5290,
+          5295
+        ],
+        "surface_form": "süýdüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5313,
+          5320
+        ],
+        "surface_form": "agajy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5314,
+          5319
+        ],
+        "surface_form": "agajyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5325,
+          5332
+        ],
+        "surface_form": "güli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5326,
+          5331
+        ],
+        "surface_form": "gülüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5337,
+          5344
+        ],
+        "surface_form": "ýeri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5338,
+          5343
+        ],
+        "surface_form": "ýeriň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5349,
+          5356
+        ],
+        "surface_form": "asmany"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5350,
+          5355
+        ],
+        "surface_form": "asmanyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5361,
+          5368
+        ],
+        "surface_form": "güni"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5362,
+          5367
+        ],
+        "surface_form": "günüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5373,
+          5380
+        ],
+        "surface_form": "aýy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5374,
+          5379
+        ],
+        "surface_form": "aýyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5385,
+          5392
+        ],
+        "surface_form": "ýyldyzy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5386,
+          5391
+        ],
+        "surface_form": "ýyldyzyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5409,
+          5416
+        ],
+        "surface_form": "wagty"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5410,
+          5415
+        ],
+        "surface_form": "wagtyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5421,
+          5428
+        ],
+        "surface_form": "ýyly"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5422,
+          5427
+        ],
+        "surface_form": "ýylyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5433,
+          5440
+        ],
+        "surface_form": "bahary"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5434,
+          5439
+        ],
+        "surface_form": "baharyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5445,
+          5452
+        ],
+        "surface_form": "tomusy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5446,
+          5451
+        ],
+        "surface_form": "tomusyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5457,
+          5464
+        ],
+        "surface_form": "güýzi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5458,
+          5463
+        ],
+        "surface_form": "güýzüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5469,
+          5476
+        ],
+        "surface_form": "gyşy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5470,
+          5475
+        ],
+        "surface_form": "gyşyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5481,
+          5488
+        ],
+        "surface_form": "başy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5482,
+          5487
+        ],
+        "surface_form": "başyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5493,
+          5500
+        ],
+        "surface_form": "eli"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5494,
+          5499
+        ],
+        "surface_form": "eliň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5505,
+          5512
+        ],
+        "surface_form": "aýagy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5506,
+          5511
+        ],
+        "surface_form": "aýagyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5517,
+          5524
+        ],
+        "surface_form": "gözi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5518,
+          5523
+        ],
+        "surface_form": "gözüň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5529,
+          5536
+        ],
+        "surface_form": "gulagy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5530,
+          5535
+        ],
+        "surface_form": "gulagyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5541,
+          5548
+        ],
+        "surface_form": "ýüregi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5542,
+          5547
+        ],
+        "surface_form": "ýüregiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5553,
+          5560
+        ],
+        "surface_form": "akyly"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5554,
+          5559
+        ],
+        "surface_form": "akylyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5565,
+          5572
+        ],
+        "surface_form": "pikiri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5566,
+          5571
+        ],
+        "surface_form": "pikiriň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5577,
+          5584
+        ],
+        "surface_form": "bilimi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5578,
+          5583
+        ],
+        "surface_form": "bilimiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5589,
+          5596
+        ],
+        "surface_form": "soragy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5590,
+          5595
+        ],
+        "surface_form": "soragyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5601,
+          5608
+        ],
+        "surface_form": "jogaby"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5602,
+          5607
+        ],
+        "surface_form": "jogabyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5613,
+          5620
+        ],
+        "surface_form": "maksady"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5614,
+          5619
+        ],
+        "surface_form": "maksadyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5637,
+          5644
+        ],
+        "surface_form": "ulgamy"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5638,
+          5643
+        ],
+        "surface_form": "ulgamyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5660,
+          5667
+        ],
+        "surface_form": "kompýuteri"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5661,
+          5666
+        ],
+        "surface_form": "kompýuteriň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5672,
+          5679
+        ],
+        "surface_form": "interneti"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5673,
+          5678
+        ],
+        "surface_form": "internetiň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5684,
+          5691
+        ],
+        "surface_form": "maglumaty"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5685,
+          5690
+        ],
+        "surface_form": "maglumatyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5696,
+          5703
+        ],
+        "surface_form": "sany"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5697,
+          5702
+        ],
+        "surface_form": "sanyň"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5719,
+          5726
+        ],
+        "surface_form": "algoritmi"
+      },
+      {
+        "count": 2,
+        "record_indexes": [
+          5720,
+          5725
+        ],
+        "surface_form": "algoritmiň"
+      }
+    ]
+  },
   "languages": {
     "azerbaijani": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 56,
-        "noun": 737,
-        "verb": 144
+        "adjective": 42,
+        "noun": 938,
+        "verb": 176
       },
-      "records": 937,
+      "records": 1156,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 97,
       "unique_lemmas_without_fallback": 97,
       "unique_roots_with_fallback": 97,
       "unique_roots_without_fallback": 97,
-      "unique_surface_forms": 937
+      "unique_surface_forms": 1038
     },
     "kazakh": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 84,
-        "noun": 1004,
-        "verb": 206
+        "adjective": 42,
+        "noun": 871,
+        "verb": 135
       },
-      "records": 1294,
+      "records": 1048,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 96,
       "unique_lemmas_without_fallback": 96,
       "unique_roots_with_fallback": 96,
       "unique_roots_without_fallback": 96,
-      "unique_surface_forms": 1294
+      "unique_surface_forms": 999
     },
     "kyrgyz": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 98,
-        "noun": 1056,
-        "verb": 221
+        "adjective": 42,
+        "noun": 871,
+        "verb": 135
       },
-      "records": 1375,
+      "records": 1048,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 95,
       "unique_lemmas_without_fallback": 95,
       "unique_roots_with_fallback": 95,
       "unique_roots_without_fallback": 95,
-      "unique_surface_forms": 1375
+      "unique_surface_forms": 1046
     },
     "old_turkic": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 44,
-        "noun": 540,
-        "verb": 135
+        "adjective": 11,
+        "noun": 405,
+        "verb": 64
       },
-      "records": 719,
+      "records": 480,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 72,
       "unique_lemmas_without_fallback": 72,
       "unique_roots_with_fallback": 72,
       "unique_roots_without_fallback": 72,
-      "unique_surface_forms": 719
+      "unique_surface_forms": 480
     },
     "turkish": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 56,
-        "noun": 726,
-        "verb": 127
+        "adjective": 28,
+        "noun": 924,
+        "verb": 165
       },
-      "records": 909,
+      "records": 1117,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 95,
       "unique_lemmas_without_fallback": 95,
       "unique_roots_with_fallback": 95,
       "unique_roots_without_fallback": 95,
-      "unique_surface_forms": 909
+      "unique_surface_forms": 1009
     },
     "turkmen": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 56,
-        "noun": 670,
-        "verb": 143
+        "adjective": 42,
+        "noun": 863,
+        "verb": 90
       },
-      "records": 869,
+      "records": 995,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 96,
       "unique_lemmas_without_fallback": 96,
       "unique_roots_with_fallback": 96,
       "unique_roots_without_fallback": 96,
-      "unique_surface_forms": 869
+      "unique_surface_forms": 887
     },
     "uzbek": {
       "lemma_inferred_records": 0,
       "pos_distribution": {
-        "adjective": 112,
-        "noun": 1311,
-        "verb": 318
+        "adjective": 42,
+        "noun": 966,
+        "verb": 165
       },
-      "records": 1741,
+      "records": 1173,
       "root_inferred_records": 0,
       "unique_lemmas_with_fallback": 98,
       "unique_lemmas_without_fallback": 98,
       "unique_roots_with_fallback": 98,
       "unique_roots_without_fallback": 98,
-      "unique_surface_forms": 1741
+      "unique_surface_forms": 1173
     }
   },
-  "total_records": 7844,
+  "total_records": 7017,
   "totals": {
-    "language_surface_duplicate_pairs": 0,
+    "language_surface_duplicate_pairs": 385,
     "lemma_inferred_records": 0,
     "pos_distribution": {
-      "adjective": 506,
-      "noun": 6044,
-      "verb": 1294
+      "adjective": 249,
+      "noun": 5838,
+      "verb": 930
     },
     "root_inferred_records": 0,
-    "unique_lemmas_with_fallback": 520,
-    "unique_lemmas_without_fallback": 520,
-    "unique_roots_with_fallback": 520,
-    "unique_roots_without_fallback": 520,
-    "unique_surface_forms": 7193
+    "unique_lemmas_with_fallback": 521,
+    "unique_lemmas_without_fallback": 521,
+    "unique_roots_with_fallback": 521,
+    "unique_roots_without_fallback": 521,
+    "unique_surface_forms": 5977
   }
 }
