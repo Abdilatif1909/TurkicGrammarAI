@@ -1,0 +1,2451 @@
+{
+ "manifest": {
+  "seed": 20261204,
+  "design": "Draw the round-2 expert-verification sample for TurkicLex-7 v1.1.0.\n\nDesign (per language, seed fixed):\n  1. every (language, slot) pair with no item in the round-1 control set\n     -> up to 3 random forms from that slot;\n  2. every form carrying a rule flag (low-confidence phonology) -> all of them;\n  3. random forms not in the control set from the remaining slots, to reach the\n     language target (40 for modern languages, 25 for Old Turkic).\nWrites validation/round2_sample.json. Standard library only.",
+  "languages": {
+   "uz": {
+    "reviewer": "Zebo Yakhshieva",
+    "pool_generated_forms": 1075,
+    "pool_not_in_round1": 1035,
+    "sample_size": 40
+   },
+   "tr": {
+    "reviewer": "Abdilatif Meyliyev",
+    "pool_generated_forms": 1022,
+    "pool_not_in_round1": 982,
+    "sample_size": 40
+   },
+   "az": {
+    "reviewer": "Shaxboz Eshqobilov",
+    "pool_generated_forms": 1059,
+    "pool_not_in_round1": 1019,
+    "sample_size": 40
+   },
+   "kk": {
+    "reviewer": "Mironshoh Ortikov",
+    "pool_generated_forms": 952,
+    "pool_not_in_round1": 912,
+    "sample_size": 40
+   },
+   "ky": {
+    "reviewer": "Gulmera Pardayeva",
+    "pool_generated_forms": 952,
+    "pool_not_in_round1": 912,
+    "sample_size": 40
+   },
+   "tk": {
+    "reviewer": "Farrukh Ishkobilov",
+    "pool_generated_forms": 899,
+    "pool_not_in_round1": 859,
+    "sample_size": 40
+   },
+   "otk": {
+    "reviewer": "Zebo Yakhshieva",
+    "pool_generated_forms": 408,
+    "pool_not_in_round1": 368,
+    "sample_size": 25
+   }
+  }
+ },
+ "sample": {
+  "uz": [
+   {
+    "id": "uz:F01009",
+    "form": "aytdi",
+    "lemma": "ayt",
+    "slot": "V.PST.3SG",
+    "gloss": "say (past tense 3sg)",
+    "segmentation": "ayt-di",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01013",
+    "form": "aytib",
+    "lemma": "ayt",
+    "slot": "V.CVB",
+    "gloss": "say (converb)",
+    "segmentation": "ayt-ib",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F01015",
+    "form": "aytma",
+    "lemma": "ayt",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "say (negative imperative 2sg)",
+    "segmentation": "ayt-ma",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00958",
+    "form": "berdim",
+    "lemma": "ber",
+    "slot": "V.PST.1SG",
+    "gloss": "give (past tense 1sg)",
+    "segmentation": "ber-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00964",
+    "form": "beribdi",
+    "lemma": "ber",
+    "slot": "V.EVID",
+    "gloss": "give (evidential/perfect participle)",
+    "segmentation": "ber-ibdi",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00957",
+    "form": "berish",
+    "lemma": "ber",
+    "slot": "V.VN",
+    "gloss": "give (verbal noun)",
+    "segmentation": "ber-ish",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00956",
+    "form": "bermoq",
+    "lemma": "ber",
+    "slot": "V.INF",
+    "gloss": "give (infinitive)",
+    "segmentation": "ber-moq",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00978",
+    "form": "bildim",
+    "lemma": "bil",
+    "slot": "V.PST.1SG",
+    "gloss": "know (past tense 1sg)",
+    "segmentation": "bil-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00984",
+    "form": "bilibdi",
+    "lemma": "bil",
+    "slot": "V.EVID",
+    "gloss": "know (evidential/perfect participle)",
+    "segmentation": "bil-ibdi",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00985",
+    "form": "bilma",
+    "lemma": "bil",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "know (negative imperative 2sg)",
+    "segmentation": "bil-ma",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00421",
+    "form": "daraxtda",
+    "lemma": "daraxt",
+    "slot": "N.LOC",
+    "gloss": "tree (locative)",
+    "segmentation": "daraxt-da",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00192",
+    "form": "do‘stimiz",
+    "lemma": "do‘st",
+    "slot": "N.POSS.1PL",
+    "gloss": "friend (possessive 1pl, 'our')",
+    "segmentation": "do‘st-imiz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01033",
+    "form": "ishlab",
+    "lemma": "ishla",
+    "slot": "V.CVB",
+    "gloss": "work (converb)",
+    "segmentation": "ishla-b",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01035",
+    "form": "ishlama",
+    "lemma": "ishla",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "work (negative imperative 2sg)",
+    "segmentation": "ishla-ma",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00941",
+    "form": "keladi",
+    "lemma": "kel",
+    "slot": "V.PRS.3SG",
+    "gloss": "come (present/future 3sg)",
+    "segmentation": "kel-adi",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00940",
+    "form": "keldik",
+    "lemma": "kel",
+    "slot": "V.PST.1PL",
+    "gloss": "come (past tense 1pl)",
+    "segmentation": "kel-dik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00938",
+    "form": "keldim",
+    "lemma": "kel",
+    "slot": "V.PST.1SG",
+    "gloss": "come (past tense 1sg)",
+    "segmentation": "kel-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00010",
+    "form": "kitobimiz",
+    "lemma": "kitob",
+    "slot": "N.POSS.1PL",
+    "gloss": "book (possessive 1pl, 'our')",
+    "segmentation": "kitob-imiz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00003",
+    "form": "kitobning",
+    "lemma": "kitob",
+    "slot": "N.GEN",
+    "gloss": "book (genitive)",
+    "segmentation": "kitob-ning",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00586",
+    "form": "kuzlar",
+    "lemma": "kuz",
+    "slot": "N.PL",
+    "gloss": "autumn (plural)",
+    "segmentation": "kuz-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00023",
+    "form": "maktabimiz",
+    "lemma": "maktab",
+    "slot": "N.POSS.1PL",
+    "gloss": "school (possessive 1pl, 'our')",
+    "segmentation": "maktab-imiz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00950",
+    "form": "oldik",
+    "lemma": "ol",
+    "slot": "V.PST.1PL",
+    "gloss": "take (past tense 1pl)",
+    "segmentation": "ol-dik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00954",
+    "form": "olibdi",
+    "lemma": "ol",
+    "slot": "V.EVID",
+    "gloss": "take (evidential/perfect participle)",
+    "segmentation": "ol-ibdi",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00080",
+    "form": "qizni",
+    "lemma": "qiz",
+    "slot": "N.ACC",
+    "gloss": "girl (accusative)",
+    "segmentation": "qiz-ni",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00921",
+    "form": "qoralik",
+    "lemma": "qora",
+    "slot": "A.ABSTR",
+    "gloss": "black (abstract noun)",
+    "segmentation": "qora-lik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00629",
+    "form": "qo‘lda",
+    "lemma": "qo‘l",
+    "slot": "N.LOC",
+    "gloss": "hand (locative)",
+    "segmentation": "qo‘l-da",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00625",
+    "form": "qo‘llar",
+    "lemma": "qo‘l",
+    "slot": "N.PL",
+    "gloss": "hand (plural)",
+    "segmentation": "qo‘l-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00664",
+    "form": "quloqlar",
+    "lemma": "quloq",
+    "slot": "N.PL",
+    "gloss": "ear (plural)",
+    "segmentation": "quloq-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01073",
+    "form": "saqlab",
+    "lemma": "saqla",
+    "slot": "V.CVB",
+    "gloss": "save; keep (converb)",
+    "segmentation": "saqla-b",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00732",
+    "form": "savolga",
+    "lemma": "savol",
+    "slot": "N.DAT",
+    "gloss": "question (dative)",
+    "segmentation": "savol-ga",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00913",
+    "form": "sekinlik",
+    "lemma": "sekin",
+    "slot": "A.ABSTR",
+    "gloss": "slow (abstract noun)",
+    "segmentation": "sekin-lik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00399",
+    "form": "suti",
+    "lemma": "sut",
+    "slot": "N.POSS.3SG",
+    "gloss": "milk (possessive 3sg, 'his/her/its')",
+    "segmentation": "sut-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00393",
+    "form": "sutning",
+    "lemma": "sut",
+    "slot": "N.GEN",
+    "gloss": "milk (genitive)",
+    "segmentation": "sut-ning",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00531",
+    "form": "tuningiz",
+    "lemma": "tun",
+    "slot": "N.POSS.2PL",
+    "gloss": "night (possessive 2pl, 'your')",
+    "segmentation": "tun-ingiz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01050",
+    "form": "tushundik",
+    "lemma": "tushun",
+    "slot": "V.PST.1PL",
+    "gloss": "understand (past tense 1pl)",
+    "segmentation": "tushun-dik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F01048",
+    "form": "tushundim",
+    "lemma": "tushun",
+    "slot": "V.PST.1SG",
+    "gloss": "understand (past tense 1sg)",
+    "segmentation": "tushun-dim",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F00207",
+    "form": "xalqsiz",
+    "lemma": "xalq",
+    "slot": "N.PRIV",
+    "gloss": "people (privative, 'without')",
+    "segmentation": "xalq-siz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "uz:F01063",
+    "form": "yaratib",
+    "lemma": "yarat",
+    "slot": "V.CVB",
+    "gloss": "create (converb)",
+    "segmentation": "yarat-ib",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00899",
+    "form": "yaxshilik",
+    "lemma": "yaxshi",
+    "slot": "A.ABSTR",
+    "gloss": "good (abstract noun)",
+    "segmentation": "yaxshi-lik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "uz:F00496",
+    "form": "yulduzni",
+    "lemma": "yulduz",
+    "slot": "N.ACC",
+    "gloss": "star (accusative)",
+    "segmentation": "yulduz-ni",
+    "reason": "random_new_item"
+   }
+  ],
+  "tr": [
+   {
+    "id": "tr:F00659",
+    "form": "aklı",
+    "lemma": "akıl",
+    "slot": "N.POSS.3SG",
+    "gloss": "mind (possessive 3sg, 'his/her/its')",
+    "segmentation": "akl-ı",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00898",
+    "form": "alıp",
+    "lemma": "al",
+    "slot": "V.CVB",
+    "gloss": "take (converb)",
+    "segmentation": "al-ıp",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F01002",
+    "form": "anlamaz",
+    "lemma": "anla",
+    "slot": "V.AOR.NEG",
+    "gloss": "understand (negative aorist)",
+    "segmentation": "anla-maz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00997",
+    "form": "anlıyor",
+    "lemma": "anla",
+    "slot": "V.PRS.3SG",
+    "gloss": "understand (present/future 3sg)",
+    "segmentation": "anl-ıyor",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00444",
+    "form": "ayı",
+    "lemma": "ay",
+    "slot": "N.ACC",
+    "gloss": "moon; month (accusative)",
+    "segmentation": "ay-ı",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00524",
+    "form": "bahara",
+    "lemma": "bahar",
+    "slot": "N.DAT",
+    "gloss": "spring (dative)",
+    "segmentation": "bahar-a",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00966",
+    "form": "bulduk",
+    "lemma": "bul",
+    "slot": "V.PST.1PL",
+    "gloss": "find (past tense 1pl)",
+    "segmentation": "bul-duk",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00964",
+    "form": "buldum",
+    "lemma": "bul",
+    "slot": "V.PST.1SG",
+    "gloss": "find (past tense 1sg)",
+    "segmentation": "bul-dum",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00037",
+    "form": "eviniz",
+    "lemma": "ev",
+    "slot": "N.POSS.2PL",
+    "gloss": "house (possessive 2pl, 'your')",
+    "segmentation": "ev-iniz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00486",
+    "form": "gecede",
+    "lemma": "gece",
+    "slot": "N.LOC",
+    "gloss": "night (locative)",
+    "segmentation": "gece-de",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00483",
+    "form": "geceyi",
+    "lemma": "gece",
+    "slot": "N.ACC",
+    "gloss": "night (accusative)",
+    "segmentation": "gece-yi",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00885",
+    "form": "geldi",
+    "lemma": "gel",
+    "slot": "V.PST.3SG",
+    "gloss": "come (past tense 3sg)",
+    "segmentation": "gel-di",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00892",
+    "form": "gelmez",
+    "lemma": "gel",
+    "slot": "V.AOR.NEG",
+    "gloss": "come (negative aorist)",
+    "segmentation": "gel-mez",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00878",
+    "form": "gidip",
+    "lemma": "git",
+    "slot": "V.CVB",
+    "gloss": "go (converb)",
+    "segmentation": "gid-ip",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00882",
+    "form": "gitmez",
+    "lemma": "git",
+    "slot": "V.AOR.NEG",
+    "gloss": "go (negative aorist)",
+    "segmentation": "git-mez",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00440",
+    "form": "güneşiniz",
+    "lemma": "güneş",
+    "slot": "N.POSS.2PL",
+    "gloss": "sun (possessive 2pl, 'your')",
+    "segmentation": "güneş-iniz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00167",
+    "form": "halkınız",
+    "lemma": "halk",
+    "slot": "N.POSS.2PL",
+    "gloss": "people (possessive 2pl, 'your')",
+    "segmentation": "halk-ınız",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00141",
+    "form": "kardeşiniz",
+    "lemma": "kardeş",
+    "slot": "N.POSS.2PL",
+    "gloss": "sibling (possessive 2pl, 'your')",
+    "segmentation": "kardeş-iniz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00002",
+    "form": "kitabı",
+    "lemma": "kitap",
+    "slot": "N.ACC",
+    "gloss": "book (accusative)",
+    "segmentation": "kitab-ı",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00821",
+    "form": "modeli",
+    "lemma": "model",
+    "slot": "N.ACC",
+    "gloss": "model (accusative)",
+    "segmentation": "model-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00827",
+    "form": "modelin",
+    "lemma": "model",
+    "slot": "N.POSS.2SG",
+    "gloss": "model (possessive 2sg, 'your')",
+    "segmentation": "model-in",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F01014",
+    "form": "sakladım",
+    "lemma": "sakla",
+    "slot": "V.PST.1SG",
+    "gloss": "hide; keep (past tense 1sg)",
+    "segmentation": "sakla-dım",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00692",
+    "form": "sorunun",
+    "lemma": "soru",
+    "slot": "N.GEN",
+    "gloss": "question (genitive)",
+    "segmentation": "soru-nun",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00301",
+    "form": "suyu",
+    "lemma": "su",
+    "slot": "N.ACC",
+    "gloss": "water (accusative)",
+    "segmentation": "suy-u",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00957",
+    "form": "söylüyor",
+    "lemma": "söyle",
+    "slot": "V.PRS.3SG",
+    "gloss": "say (present/future 3sg)",
+    "segmentation": "söyl-üyor",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00906",
+    "form": "verdik",
+    "lemma": "ver",
+    "slot": "V.PST.1PL",
+    "gloss": "give (past tense 1pl)",
+    "segmentation": "ver-dik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00904",
+    "form": "verdim",
+    "lemma": "ver",
+    "slot": "V.PST.1SG",
+    "gloss": "give (past tense 1sg)",
+    "segmentation": "ver-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00802",
+    "form": "verisi",
+    "lemma": "veri",
+    "slot": "N.POSS.3SG",
+    "gloss": "data (possessive 3sg, 'his/her/its')",
+    "segmentation": "veri-si",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00907",
+    "form": "veriyor",
+    "lemma": "ver",
+    "slot": "V.PRS.3SG",
+    "gloss": "give (present/future 3sg)",
+    "segmentation": "ver-iyor",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00936",
+    "form": "yaptık",
+    "lemma": "yap",
+    "slot": "V.PST.1PL",
+    "gloss": "do (past tense 1pl)",
+    "segmentation": "yap-tık",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F01010",
+    "form": "yaratacak",
+    "lemma": "yarat",
+    "slot": "V.FUT",
+    "gloss": "create (future)",
+    "segmentation": "yarat-acak",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F01009",
+    "form": "yaratmış",
+    "lemma": "yarat",
+    "slot": "V.EVID",
+    "gloss": "create (evidential/perfect participle)",
+    "segmentation": "yarat-mış",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00333",
+    "form": "yemeğin",
+    "lemma": "yemek",
+    "slot": "N.POSS.2SG",
+    "gloss": "food (possessive 2sg, 'your')",
+    "segmentation": "yemeğ-in",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00519",
+    "form": "yılsız",
+    "lemma": "yıl",
+    "slot": "N.PRIV",
+    "gloss": "year (privative, 'without')",
+    "segmentation": "yıl-sız",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00073",
+    "form": "çocuğun",
+    "lemma": "çocuk",
+    "slot": "N.POSS.2SG",
+    "gloss": "child (possessive 2sg, 'your')",
+    "segmentation": "çocuğ-un",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00988",
+    "form": "öğrenip",
+    "lemma": "öğren",
+    "slot": "V.CVB",
+    "gloss": "learn (converb)",
+    "segmentation": "öğren-ip",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tr:F00245",
+    "form": "öğretmeniniz",
+    "lemma": "öğretmen",
+    "slot": "N.POSS.2PL",
+    "gloss": "teacher (possessive 2pl, 'your')",
+    "segmentation": "öğretmen-iniz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00248",
+    "form": "üniversiteler",
+    "lemma": "üniversite",
+    "slot": "N.PL",
+    "gloss": "university (plural)",
+    "segmentation": "üniversite-ler",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00258",
+    "form": "üniversiteniz",
+    "lemma": "üniversite",
+    "slot": "N.POSS.2PL",
+    "gloss": "university (possessive 2pl, 'your')",
+    "segmentation": "üniversite-niz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tr:F00262",
+    "form": "şehri",
+    "lemma": "şehir",
+    "slot": "N.ACC",
+    "gloss": "city (accusative)",
+    "segmentation": "şehr-i",
+    "reason": "slot_not_in_round1"
+   }
+  ],
+  "az": [
+   {
+    "id": "az:F00856",
+    "form": "alqoritminiz",
+    "lemma": "alqoritm",
+    "slot": "N.POSS.2PL",
+    "gloss": "algorithm (possessive 2pl, 'your')",
+    "segmentation": "alqoritm-iniz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00120",
+    "form": "ananın",
+    "lemma": "ana",
+    "slot": "N.GEN",
+    "gloss": "mother (genitive)",
+    "segmentation": "ana-nın",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F01034",
+    "form": "anlayır",
+    "lemma": "anla",
+    "slot": "V.PRS.3SG",
+    "gloss": "understand (present/future 3sg)",
+    "segmentation": "anla-yır",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00617",
+    "form": "ayaqdan",
+    "lemma": "ayaq",
+    "slot": "N.ABL",
+    "gloss": "foot (ablative)",
+    "segmentation": "ayaq-dan",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00598",
+    "form": "başlı",
+    "lemma": "baş",
+    "slot": "N.PROPR",
+    "gloss": "head (proprietive, 'having')",
+    "segmentation": "baş-lı",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00596",
+    "form": "başınız",
+    "lemma": "baş",
+    "slot": "N.POSS.2PL",
+    "gloss": "head (possessive 2pl, 'your')",
+    "segmentation": "baş-ınız",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00951",
+    "form": "bildim",
+    "lemma": "bil",
+    "slot": "V.PST.1SG",
+    "gloss": "know (past tense 1sg)",
+    "segmentation": "bil-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00876",
+    "form": "böyükrək",
+    "lemma": "böyük",
+    "slot": "A.COMP",
+    "gloss": "big (comparative)",
+    "segmentation": "böyük-rək",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00905",
+    "form": "gedib",
+    "lemma": "get",
+    "slot": "V.CVB",
+    "gloss": "go (converb)",
+    "segmentation": "ged-ib",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00902",
+    "form": "getdi",
+    "lemma": "get",
+    "slot": "V.PST.3SG",
+    "gloss": "go (past tense 3sg)",
+    "segmentation": "get-di",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00900",
+    "form": "getmək",
+    "lemma": "get",
+    "slot": "V.INF",
+    "gloss": "go (infinitive)",
+    "segmentation": "get-mək",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00942",
+    "form": "gördü",
+    "lemma": "gör",
+    "slot": "V.PST.3SG",
+    "gloss": "see (past tense 3sg)",
+    "segmentation": "gör-dü",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00945",
+    "form": "görüb",
+    "lemma": "gör",
+    "slot": "V.CVB",
+    "gloss": "see (converb)",
+    "segmentation": "gör-üb",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00944",
+    "form": "görür",
+    "lemma": "gör",
+    "slot": "V.PRS.3SG",
+    "gloss": "see (present/future 3sg)",
+    "segmentation": "gör-ür",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00441",
+    "form": "göysüz",
+    "lemma": "göy",
+    "slot": "N.PRIV",
+    "gloss": "sky (privative, 'without')",
+    "segmentation": "göy-süz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00436",
+    "form": "göyüm",
+    "lemma": "göy",
+    "slot": "N.POSS.1SG",
+    "gloss": "sky (possessive 1sg, 'my')",
+    "segmentation": "göy-üm",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00412",
+    "form": "gülü",
+    "lemma": "gül",
+    "slot": "N.POSS.3SG",
+    "gloss": "flower (possessive 3sg, 'his/her/its')",
+    "segmentation": "gül-ü",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00445",
+    "form": "günəşin",
+    "lemma": "günəş",
+    "slot": "N.GEN",
+    "gloss": "sun (genitive)",
+    "segmentation": "günəş-in",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00053",
+    "form": "insanlar",
+    "lemma": "insan",
+    "slot": "N.PL",
+    "gloss": "person (plural)",
+    "segmentation": "insan-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00878",
+    "form": "kiçikrək",
+    "lemma": "kiçik",
+    "slot": "A.COMP",
+    "gloss": "small (comparative)",
+    "segmentation": "kiçik-rək",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00882",
+    "form": "köhnərək",
+    "lemma": "köhnə",
+    "slot": "A.COMP",
+    "gloss": "old (comparative)",
+    "segmentation": "köhnə-rək",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00288",
+    "form": "kəndi",
+    "lemma": "kənd",
+    "slot": "N.ACC",
+    "gloss": "village (accusative)",
+    "segmentation": "kənd-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00297",
+    "form": "kəndiniz",
+    "lemma": "kənd",
+    "slot": "N.POSS.2PL",
+    "gloss": "village (possessive 2pl, 'your')",
+    "segmentation": "kənd-iniz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00258",
+    "form": "müəlliminiz",
+    "lemma": "müəllim",
+    "slot": "N.POSS.2PL",
+    "gloss": "teacher (possessive 2pl, 'your')",
+    "segmentation": "müəllim-iniz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F01054",
+    "form": "saxlayır",
+    "lemma": "saxla",
+    "slot": "V.PRS.3SG",
+    "gloss": "save; keep (present/future 3sg)",
+    "segmentation": "saxla-yır",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00199",
+    "form": "sözə",
+    "lemma": "söz",
+    "slot": "N.DAT",
+    "gloss": "word (dative)",
+    "segmentation": "söz-ə",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F01002",
+    "form": "tapdı",
+    "lemma": "tap",
+    "slot": "V.PST.3SG",
+    "gloss": "find (past tense 3sg)",
+    "segmentation": "tap-dı",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F01001",
+    "form": "tapdım",
+    "lemma": "tap",
+    "slot": "V.PST.1SG",
+    "gloss": "find (past tense 1sg)",
+    "segmentation": "tap-dım",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F01000",
+    "form": "tapmaq",
+    "lemma": "tap",
+    "slot": "V.INF",
+    "gloss": "find (infinitive)",
+    "segmentation": "tap-maq",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00859",
+    "form": "texnologiyalar",
+    "lemma": "texnologiya",
+    "slot": "N.PL",
+    "gloss": "technology (plural)",
+    "segmentation": "texnologiya-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00261",
+    "form": "universitetlər",
+    "lemma": "universitet",
+    "slot": "N.PL",
+    "gloss": "university (plural)",
+    "segmentation": "universitet-lər",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00931",
+    "form": "verdim",
+    "lemma": "ver",
+    "slot": "V.PST.1SG",
+    "gloss": "give (past tense 1sg)",
+    "segmentation": "ver-dim",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00930",
+    "form": "vermək",
+    "lemma": "ver",
+    "slot": "V.INF",
+    "gloss": "give (infinitive)",
+    "segmentation": "ver-mək",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00939",
+    "form": "verməz",
+    "lemma": "ver",
+    "slot": "V.AOR.NEG",
+    "gloss": "give (negative aorist)",
+    "segmentation": "ver-məz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00180",
+    "form": "xalqınız",
+    "lemma": "xalq",
+    "slot": "N.POSS.2PL",
+    "gloss": "people (possessive 2pl, 'your')",
+    "segmentation": "xalq-ınız",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F01049",
+    "form": "yaratmaz",
+    "lemma": "yarat",
+    "slot": "V.AOR.NEG",
+    "gloss": "create (negative aorist)",
+    "segmentation": "yarat-maz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00547",
+    "form": "yaylar",
+    "lemma": "yay",
+    "slot": "N.PL",
+    "gloss": "summer (plural)",
+    "segmentation": "yay-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "az:F00979",
+    "form": "yazmaz",
+    "lemma": "yaz",
+    "slot": "V.AOR.NEG",
+    "gloss": "write (negative aorist)",
+    "segmentation": "yaz-maz",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00975",
+    "form": "yazıb",
+    "lemma": "yaz",
+    "slot": "V.CVB",
+    "gloss": "write (converb)",
+    "segmentation": "yaz-ıb",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "az:F00310",
+    "form": "yolunuz",
+    "lemma": "yol",
+    "slot": "N.POSS.2PL",
+    "gloss": "road (possessive 2pl, 'your')",
+    "segmentation": "yol-unuz",
+    "reason": "slot_not_in_round1"
+   }
+  ],
+  "kk": [
+   {
+    "id": "kk:F00437",
+    "form": "айда",
+    "lemma": "ай",
+    "slot": "N.LOC",
+    "gloss": "moon; month (locative)",
+    "segmentation": "ай-да",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00900",
+    "form": "айттық",
+    "lemma": "айт",
+    "slot": "V.PST.1PL",
+    "gloss": "say (past tense 1pl)",
+    "segmentation": "айт-тық",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00822",
+    "form": "алыстық",
+    "lemma": "алыс",
+    "slot": "A.ABSTR",
+    "gloss": "far (abstract noun)",
+    "segmentation": "алыс-тық",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00120",
+    "form": "аналы",
+    "lemma": "ана",
+    "slot": "N.PROPR",
+    "gloss": "mother (proprietive, 'having')",
+    "segmentation": "ана-лы",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00379",
+    "form": "ағашым",
+    "lemma": "ағаш",
+    "slot": "N.POSS.1SG",
+    "gloss": "tree (possessive 1sg, 'my')",
+    "segmentation": "ағаш-ым",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00069",
+    "form": "баласы",
+    "lemma": "бала",
+    "slot": "N.POSS.3SG",
+    "gloss": "child (possessive 3sg, 'his/her/its')",
+    "segmentation": "бала-сы",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00835",
+    "form": "барды",
+    "lemma": "бар",
+    "slot": "V.PST.3SG",
+    "gloss": "go; exist (past tense 3sg)",
+    "segmentation": "бар-ды",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00719",
+    "form": "бағдарламасыз",
+    "lemma": "бағдарлама",
+    "slot": "N.PRIV",
+    "gloss": "program (privative, 'without')",
+    "segmentation": "бағдарлама-сыз",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00858",
+    "form": "бердім",
+    "lemma": "бер",
+    "slot": "V.PST.1SG",
+    "gloss": "give (past tense 1sg)",
+    "segmentation": "бер-дім",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00873",
+    "form": "білу",
+    "lemma": "біл",
+    "slot": "V.INF",
+    "gloss": "know (infinitive)",
+    "segmentation": "біл-у",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00161",
+    "form": "доста",
+    "lemma": "дос",
+    "slot": "N.LOC",
+    "gloss": "friend (locative)",
+    "segmentation": "дос-та",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00338",
+    "form": "етті",
+    "lemma": "ет",
+    "slot": "N.ACC",
+    "gloss": "meat (accusative)",
+    "segmentation": "ет-ті",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00343",
+    "form": "етім",
+    "lemma": "ет",
+    "slot": "N.POSS.1SG",
+    "gloss": "meat (possessive 1sg, 'my')",
+    "segmentation": "ет-ім",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00807",
+    "form": "жаманырақ",
+    "lemma": "жаман",
+    "slot": "A.COMP",
+    "gloss": "bad (comparative)",
+    "segmentation": "жаман-ырақ",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00884",
+    "form": "жасадық",
+    "lemma": "жаса",
+    "slot": "V.PST.1PL",
+    "gloss": "do; make (past tense 1pl)",
+    "segmentation": "жаса-дық",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00881",
+    "form": "жасау",
+    "lemma": "жаса",
+    "slot": "V.INF",
+    "gloss": "do; make (infinitive)",
+    "segmentation": "жаса-у",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00667",
+    "form": "жауабым",
+    "lemma": "жауап",
+    "slot": "N.POSS.1SG",
+    "gloss": "answer (possessive 1sg, 'my')",
+    "segmentation": "жауаб-ым",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00668",
+    "form": "жауабың",
+    "lemma": "жауап",
+    "slot": "N.POSS.2SG",
+    "gloss": "answer (possessive 2sg, 'your')",
+    "segmentation": "жауаб-ың",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00701",
+    "form": "жүйеде",
+    "lemma": "жүйе",
+    "slot": "N.LOC",
+    "gloss": "system (locative)",
+    "segmentation": "жүйе-де",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00708",
+    "form": "жүйелі",
+    "lemma": "жүйе",
+    "slot": "N.PROPR",
+    "gloss": "system (proprietive, 'having')",
+    "segmentation": "жүйе-лі",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00454",
+    "form": "жұлдызымыз",
+    "lemma": "жұлдыз",
+    "slot": "N.POSS.1PL",
+    "gloss": "star (possessive 1pl, 'our')",
+    "segmentation": "жұлдыз-ымыз",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00740",
+    "form": "интернетің",
+    "lemma": "интернет",
+    "slot": "N.POSS.2SG",
+    "gloss": "internet (possessive 2sg, 'your')",
+    "segmentation": "интернет-ің",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00011",
+    "form": "кітапсыз",
+    "lemma": "кітап",
+    "slot": "N.PRIV",
+    "gloss": "book (privative, 'without')",
+    "segmentation": "кітап-сыз",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00521",
+    "form": "күзде",
+    "lemma": "күз",
+    "slot": "N.LOC",
+    "gloss": "autumn (locative)",
+    "segmentation": "күз-де",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00868",
+    "form": "көрдік",
+    "lemma": "көр",
+    "slot": "V.PST.1PL",
+    "gloss": "see (past tense 1pl)",
+    "segmentation": "көр-дік",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00242",
+    "form": "мұғалімді",
+    "lemma": "мұғалім",
+    "slot": "N.ACC",
+    "gloss": "teacher (accusative)",
+    "segmentation": "мұғалім-ді",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00688",
+    "form": "нәтижеге",
+    "lemma": "нәтиже",
+    "slot": "N.DAT",
+    "gloss": "result (dative)",
+    "segmentation": "нәтиже-ге",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00696",
+    "form": "нәтижелі",
+    "lemma": "нәтиже",
+    "slot": "N.PROPR",
+    "gloss": "result (proprietive, 'having')",
+    "segmentation": "нәтиже-лі",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00892",
+    "form": "оқыдық",
+    "lemma": "оқы",
+    "slot": "V.PST.1PL",
+    "gloss": "read; study (past tense 1pl)",
+    "segmentation": "оқы-дық",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00354",
+    "form": "сүттен",
+    "lemma": "сүт",
+    "slot": "N.ABL",
+    "gloss": "milk (ablative)",
+    "segmentation": "сүт-тен",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00906",
+    "form": "таптым",
+    "lemma": "тап",
+    "slot": "V.PST.1SG",
+    "gloss": "find (past tense 1sg)",
+    "segmentation": "тап-тым",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00818",
+    "form": "тездік",
+    "lemma": "тез",
+    "slot": "A.ABSTR",
+    "gloss": "fast (abstract noun)",
+    "segmentation": "тез-дік",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00457",
+    "form": "түндер",
+    "lemma": "түн",
+    "slot": "N.PL",
+    "gloss": "night (plural)",
+    "segmentation": "түн-дер",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00473",
+    "form": "уақытта",
+    "lemma": "уақыт",
+    "slot": "N.LOC",
+    "gloss": "time (locative)",
+    "segmentation": "уақыт-та",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00830",
+    "form": "қызылдық",
+    "lemma": "қызыл",
+    "slot": "A.ABSTR",
+    "gloss": "red (abstract noun)",
+    "segmentation": "қызыл-дық",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00535",
+    "form": "қысым",
+    "lemma": "қыс",
+    "slot": "N.POSS.1SG",
+    "gloss": "winter (possessive 1sg, 'my')",
+    "segmentation": "қыс-ым",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00921",
+    "form": "үйрену",
+    "lemma": "үйрен",
+    "slot": "V.INF",
+    "gloss": "learn (infinitive)",
+    "segmentation": "үйрен-у",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "kk:F00780",
+    "form": "үлгілі",
+    "lemma": "үлгі",
+    "slot": "N.PROPR",
+    "gloss": "model (proprietive, 'having')",
+    "segmentation": "үлгі-лі",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00085",
+    "form": "ұлдар",
+    "lemma": "ұл",
+    "slot": "N.PL",
+    "gloss": "son (plural)",
+    "segmentation": "ұл-дар",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "kk:F00156",
+    "form": "әпкелі",
+    "lemma": "әпке",
+    "slot": "N.PROPR",
+    "gloss": "older sister (proprietive, 'having')",
+    "segmentation": "әпке-лі",
+    "reason": "slot_not_in_round1"
+   }
+  ],
+  "ky": [
+   {
+    "id": "ky:F00126",
+    "form": "агадан",
+    "lemma": "ага",
+    "slot": "N.ABL",
+    "gloss": "older brother (ablative)",
+    "segmentation": "ага-дан",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00885",
+    "form": "айтуу",
+    "lemma": "айт",
+    "slot": "V.INF",
+    "gloss": "say (infinitive)",
+    "segmentation": "айт-уу",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00844",
+    "form": "алба",
+    "lemma": "ал",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "take (negative imperative 2sg)",
+    "segmentation": "ал-ба",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00776",
+    "form": "алгоритмиң",
+    "lemma": "алгоритм",
+    "slot": "N.POSS.2SG",
+    "gloss": "algorithm (possessive 2sg, 'your')",
+    "segmentation": "алгоритм-иң",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00810",
+    "form": "алыстык",
+    "lemma": "алыс",
+    "slot": "A.ABSTR",
+    "gloss": "far (abstract noun)",
+    "segmentation": "алыс-тык",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00099",
+    "form": "атанын",
+    "lemma": "ата",
+    "slot": "N.GEN",
+    "gloss": "father (genitive)",
+    "segmentation": "ата-нын",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00067",
+    "form": "балам",
+    "lemma": "бала",
+    "slot": "N.POSS.1SG",
+    "gloss": "child (possessive 1sg, 'my')",
+    "segmentation": "бала-м",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00826",
+    "form": "барган",
+    "lemma": "бар",
+    "slot": "V.PTCP.PST",
+    "gloss": "go; exist (past participle)",
+    "segmentation": "бар-ган",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00534",
+    "form": "баштан",
+    "lemma": "баш",
+    "slot": "N.ABL",
+    "gloss": "head (ablative)",
+    "segmentation": "баш-тан",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00847",
+    "form": "берди",
+    "lemma": "бер",
+    "slot": "V.PST.3SG",
+    "gloss": "give (past tense 3sg)",
+    "segmentation": "бер-ди",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00851",
+    "form": "берип",
+    "lemma": "бер",
+    "slot": "V.CVB",
+    "gloss": "give (converb)",
+    "segmentation": "бер-ип",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00864",
+    "form": "билдик",
+    "lemma": "бил",
+    "slot": "V.PST.1PL",
+    "gloss": "know (past tense 1pl)",
+    "segmentation": "бил-дик",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00625",
+    "form": "билимдер",
+    "lemma": "билим",
+    "slot": "N.PL",
+    "gloss": "knowledge (plural)",
+    "segmentation": "билим-дер",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00861",
+    "form": "билүү",
+    "lemma": "бил",
+    "slot": "V.INF",
+    "gloss": "know (infinitive)",
+    "segmentation": "бил-үү",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00564",
+    "form": "буттуу",
+    "lemma": "бут",
+    "slot": "N.PROPR",
+    "gloss": "foot (proprietive, 'having')",
+    "segmentation": "бут-туу",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00560",
+    "form": "бутуң",
+    "lemma": "бут",
+    "slot": "N.POSS.2SG",
+    "gloss": "foot (possessive 2sg, 'your')",
+    "segmentation": "бут-уң",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00872",
+    "form": "жасадык",
+    "lemma": "жаса",
+    "slot": "V.PST.1PL",
+    "gloss": "do; make (past tense 1pl)",
+    "segmentation": "жаса-дык",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00875",
+    "form": "жасап",
+    "lemma": "жаса",
+    "slot": "V.CVB",
+    "gloss": "do; make (converb)",
+    "segmentation": "жаса-п",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00592",
+    "form": "жүрөккө",
+    "lemma": "жүрөк",
+    "slot": "N.DAT",
+    "gloss": "heart (dative)",
+    "segmentation": "жүрөк-кө",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00046",
+    "form": "ишибиз",
+    "lemma": "иш",
+    "slot": "N.POSS.1PL",
+    "gloss": "work (possessive 1pl, 'our')",
+    "segmentation": "иш-ибиз",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00831",
+    "form": "келди",
+    "lemma": "кел",
+    "slot": "V.PST.3SG",
+    "gloss": "come (past tense 3sg)",
+    "segmentation": "кел-ди",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00800",
+    "form": "кичинелик",
+    "lemma": "кичине",
+    "slot": "A.ABSTR",
+    "gloss": "small (abstract noun)",
+    "segmentation": "кичине-лик",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00818",
+    "form": "кызылдык",
+    "lemma": "кызыл",
+    "slot": "A.ABSTR",
+    "gloss": "red (abstract noun)",
+    "segmentation": "кызыл-дык",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00245",
+    "form": "мугалимде",
+    "lemma": "мугалим",
+    "slot": "N.LOC",
+    "gloss": "teacher (locative)",
+    "segmentation": "мугалим-де",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00882",
+    "form": "окуган",
+    "lemma": "оку",
+    "slot": "V.PTCP.PST",
+    "gloss": "read; study (past participle)",
+    "segmentation": "оку-ган",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00883",
+    "form": "окуп",
+    "lemma": "оку",
+    "slot": "V.CVB",
+    "gloss": "read; study (converb)",
+    "segmentation": "оку-п",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00877",
+    "form": "окуу",
+    "lemma": "оку",
+    "slot": "V.INF",
+    "gloss": "read; study (infinitive)",
+    "segmentation": "оку-у",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00748",
+    "form": "санга",
+    "lemma": "сан",
+    "slot": "N.DAT",
+    "gloss": "number (dative)",
+    "segmentation": "сан-га",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00900",
+    "form": "таппа",
+    "lemma": "тап",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "find (negative imperative 2sg)",
+    "segmentation": "тап-па",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00685",
+    "form": "тутумдар",
+    "lemma": "тутум",
+    "slot": "N.PL",
+    "gloss": "system (plural)",
+    "segmentation": "тутум-дар",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00932",
+    "form": "түзбө",
+    "lemma": "түз",
+    "slot": "V.NEG.IMP.2SG",
+    "gloss": "create (negative imperative 2sg)",
+    "segmentation": "түз-бө",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00930",
+    "form": "түзгөн",
+    "lemma": "түз",
+    "slot": "V.PTCP.PST",
+    "gloss": "create (past participle)",
+    "segmentation": "түз-гөн",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00927",
+    "form": "түздү",
+    "lemma": "түз",
+    "slot": "V.PST.3SG",
+    "gloss": "create (past tense 3sg)",
+    "segmentation": "түз-дү",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00928",
+    "form": "түздүк",
+    "lemma": "түз",
+    "slot": "V.PST.1PL",
+    "gloss": "create (past tense 1pl)",
+    "segmentation": "түз-дүк",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00457",
+    "form": "түндөр",
+    "lemma": "түн",
+    "slot": "N.PL",
+    "gloss": "night (plural)",
+    "segmentation": "түн-дөр",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00922",
+    "form": "түшүнгөн",
+    "lemma": "түшүн",
+    "slot": "V.PTCP.PST",
+    "gloss": "understand (past participle)",
+    "segmentation": "түшүн-гөн",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00253",
+    "form": "университеттер",
+    "lemma": "университет",
+    "slot": "N.PL",
+    "gloss": "university (plural)",
+    "segmentation": "университет-тер",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00343",
+    "form": "этим",
+    "lemma": "эт",
+    "slot": "N.POSS.1SG",
+    "gloss": "meat (possessive 1sg, 'my')",
+    "segmentation": "эт-им",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "ky:F00025",
+    "form": "үйлөр",
+    "lemma": "үй",
+    "slot": "N.PL",
+    "gloss": "house (plural)",
+    "segmentation": "үй-лөр",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "ky:F00033",
+    "form": "үйү",
+    "lemma": "үй",
+    "slot": "N.POSS.3SG",
+    "gloss": "house (possessive 3sg, 'his/her/its')",
+    "segmentation": "үй-ү",
+    "reason": "random_new_item"
+   }
+  ],
+  "tk": [
+   {
+    "id": "tk:F00059",
+    "form": "adamsyz",
+    "lemma": "adam",
+    "slot": "N.PRIV",
+    "gloss": "person (privative, 'without')",
+    "segmentation": "adam-syz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00378",
+    "form": "agaçsyz",
+    "lemma": "agaç",
+    "slot": "N.PRIV",
+    "gloss": "tree (privative, 'without')",
+    "segmentation": "agaç-syz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00777",
+    "form": "algoritme",
+    "lemma": "algoritm",
+    "slot": "N.DAT",
+    "gloss": "algorithm (dative)",
+    "segmentation": "algoritm-e",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00775",
+    "form": "algoritmi",
+    "lemma": "algoritm",
+    "slot": "N.ACC",
+    "gloss": "algorithm (accusative)",
+    "segmentation": "algoritm-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00867",
+    "form": "aýtdy",
+    "lemma": "aýt",
+    "slot": "V.PST.3SG",
+    "gloss": "say (past tense 3sg)",
+    "segmentation": "aýt-dy",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00827",
+    "form": "bardy",
+    "lemma": "bar",
+    "slot": "V.PST.3SG",
+    "gloss": "go; exist (past tense 3sg)",
+    "segmentation": "bar-dy",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00178",
+    "form": "dili",
+    "lemma": "dil",
+    "slot": "N.ACC",
+    "gloss": "language (accusative)",
+    "segmentation": "dil-i",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00162",
+    "form": "dostumyz",
+    "lemma": "dost",
+    "slot": "N.POSS.1PL",
+    "gloss": "friend (possessive 1pl, 'our')",
+    "segmentation": "dost-umyz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00887",
+    "form": "düşündi",
+    "lemma": "düşün",
+    "slot": "V.PST.3SG",
+    "gloss": "understand (past tense 3sg)",
+    "segmentation": "düşün-di",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00113",
+    "form": "enem",
+    "lemma": "ene",
+    "slot": "N.POSS.1SG",
+    "gloss": "mother (possessive 1sg, 'my')",
+    "segmentation": "ene-m",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00333",
+    "form": "eti",
+    "lemma": "et",
+    "slot": "N.ACC",
+    "gloss": "meat (accusative)",
+    "segmentation": "et-i",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00819",
+    "form": "gararak",
+    "lemma": "gara",
+    "slot": "A.COMP",
+    "gloss": "black (comparative)",
+    "segmentation": "gara-rak",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00453",
+    "form": "gijeni",
+    "lemma": "gije",
+    "slot": "N.ACC",
+    "gloss": "night (accusative)",
+    "segmentation": "gije-ni",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00797",
+    "form": "gowurak",
+    "lemma": "gowy",
+    "slot": "A.COMP",
+    "gloss": "good (comparative)",
+    "segmentation": "gowu-rak",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00081",
+    "form": "gyzymyz",
+    "lemma": "gyz",
+    "slot": "N.POSS.1PL",
+    "gloss": "girl (possessive 1pl, 'our')",
+    "segmentation": "gyz-ymyz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00847",
+    "form": "gördi",
+    "lemma": "gör",
+    "slot": "V.PST.3SG",
+    "gloss": "see (past tense 3sg)",
+    "segmentation": "gör-di",
+    "reason": "rule_flag:tk_rounded_monosyllable_past"
+   },
+   {
+    "id": "tk:F00848",
+    "form": "gördik",
+    "lemma": "gör",
+    "slot": "V.PST.1PL",
+    "gloss": "see (past tense 1pl)",
+    "segmentation": "gör-dik",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00846",
+    "form": "gördim",
+    "lemma": "gör",
+    "slot": "V.PST.1SG",
+    "gloss": "see (past tense 1sg)",
+    "segmentation": "gör-dim",
+    "reason": "rule_flag:tk_rounded_monosyllable_past"
+   },
+   {
+    "id": "tk:F00514",
+    "form": "güýzüň",
+    "lemma": "güýz",
+    "slot": "N.GEN",
+    "gloss": "autumn (genitive)",
+    "segmentation": "güýz-üň",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00811",
+    "form": "haýalrak",
+    "lemma": "haýal",
+    "slot": "A.COMP",
+    "gloss": "slow (comparative)",
+    "segmentation": "haýal-rak",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00736",
+    "form": "internetimiz",
+    "lemma": "internet",
+    "slot": "N.POSS.1PL",
+    "gloss": "internet (possessive 1pl, 'our')",
+    "segmentation": "internet-imiz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00803",
+    "form": "kiçiräk",
+    "lemma": "kiçi",
+    "slot": "A.COMP",
+    "gloss": "small (comparative)",
+    "segmentation": "kiçi-räk",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00807",
+    "form": "köneräk",
+    "lemma": "köne",
+    "slot": "A.COMP",
+    "gloss": "old (comparative)",
+    "segmentation": "köne-räk",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00740",
+    "form": "maglumaty",
+    "lemma": "maglumat",
+    "slot": "N.ACC",
+    "gloss": "information (accusative)",
+    "segmentation": "maglumat-y",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00673",
+    "form": "maksatdan",
+    "lemma": "maksat",
+    "slot": "N.ABL",
+    "gloss": "goal (ablative)",
+    "segmentation": "maksat-dan",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00019",
+    "form": "mekdebim",
+    "lemma": "mekdep",
+    "slot": "N.POSS.1SG",
+    "gloss": "school (possessive 1sg, 'my')",
+    "segmentation": "mekdeb-im",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00242",
+    "form": "mugallymdan",
+    "lemma": "mugallym",
+    "slot": "N.ABL",
+    "gloss": "teacher (ablative)",
+    "segmentation": "mugallym-dan",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00320",
+    "form": "naharlar",
+    "lemma": "nahar",
+    "slot": "N.PL",
+    "gloss": "food (plural)",
+    "segmentation": "nahar-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00278",
+    "form": "obam",
+    "lemma": "oba",
+    "slot": "N.POSS.1SG",
+    "gloss": "village (possessive 1sg, 'my')",
+    "segmentation": "oba-m",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00275",
+    "form": "obanyň",
+    "lemma": "oba",
+    "slot": "N.GEN",
+    "gloss": "village (genitive)",
+    "segmentation": "oba-nyň",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00094",
+    "form": "ogulsyz",
+    "lemma": "ogul",
+    "slot": "N.PRIV",
+    "gloss": "son (privative, 'without')",
+    "segmentation": "ogul-syz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00863",
+    "form": "okadyk",
+    "lemma": "oka",
+    "slot": "V.PST.1PL",
+    "gloss": "read; study (past tense 1pl)",
+    "segmentation": "oka-dyk",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00620",
+    "form": "pikirler",
+    "lemma": "pikir",
+    "slot": "N.PL",
+    "gloss": "thought (plural)",
+    "segmentation": "pikir-ler",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00352",
+    "form": "süýdi",
+    "lemma": "süýt",
+    "slot": "N.POSS.3SG",
+    "gloss": "milk (possessive 3sg, 'his/her/its')",
+    "segmentation": "süýd-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00871",
+    "form": "tapdym",
+    "lemma": "tap",
+    "slot": "V.PST.1SG",
+    "gloss": "find (past tense 1sg)",
+    "segmentation": "tap-dym",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00501",
+    "form": "tomusy",
+    "lemma": "tomus",
+    "slot": "N.ACC",
+    "gloss": "summer (accusative)",
+    "segmentation": "tomus-y",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "tk:F00805",
+    "form": "täzeräk",
+    "lemma": "täze",
+    "slot": "A.COMP",
+    "gloss": "new (comparative)",
+    "segmentation": "täze-räk",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00801",
+    "form": "ulurak",
+    "lemma": "uly",
+    "slot": "A.COMP",
+    "gloss": "big (comparative)",
+    "segmentation": "ulu-rak",
+    "reason": "rule_flag:tk_vowel_final_comparative"
+   },
+   {
+    "id": "tk:F00882",
+    "form": "öwrendi",
+    "lemma": "öwren",
+    "slot": "V.PST.3SG",
+    "gloss": "learn (past tense 3sg)",
+    "segmentation": "öwren-di",
+    "reason": "slot_not_in_round1"
+   },
+   {
+    "id": "tk:F00858",
+    "form": "ýazdyk",
+    "lemma": "ýaz",
+    "slot": "V.PST.1PL",
+    "gloss": "write (past tense 1pl)",
+    "segmentation": "ýaz-dyk",
+    "reason": "slot_not_in_round1"
+   }
+  ],
+  "otk": [
+   {
+    "id": "otk:F00236",
+    "form": "bašda",
+    "lemma": "baš",
+    "slot": "N.LOC",
+    "gloss": "head (locative)",
+    "segmentation": "baš-da",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00015",
+    "form": "begsiz",
+    "lemma": "beg",
+    "slot": "N.PRIV",
+    "gloss": "lord; chief (privative, 'without')",
+    "segmentation": "beg-siz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00290",
+    "form": "biligiŋ",
+    "lemma": "bilig",
+    "slot": "N.GEN",
+    "gloss": "knowledge (genitive)",
+    "segmentation": "bilig-iŋ",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00382",
+    "form": "bitimiš",
+    "lemma": "biti",
+    "slot": "V.EVID",
+    "gloss": "write (evidential/perfect participle)",
+    "segmentation": "biti-miš",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00037",
+    "form": "erim",
+    "lemma": "er",
+    "slot": "N.POSS.1SG",
+    "gloss": "man; warrior (possessive 1sg, 'my')",
+    "segmentation": "er-im",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00375",
+    "form": "körmez",
+    "lemma": "kör",
+    "slot": "V.AOR.NEG",
+    "gloss": "see (negative aorist)",
+    "segmentation": "kör-mez",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00262",
+    "form": "közi",
+    "lemma": "köz",
+    "slot": "N.POSS.3SG",
+    "gloss": "eye (possessive 3sg, 'his/her/its')",
+    "segmentation": "köz-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00302",
+    "form": "küči",
+    "lemma": "küč",
+    "slot": "N.POSS.3SG",
+    "gloss": "strength (possessive 3sg, 'his/her/its')",
+    "segmentation": "küč-i",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00396",
+    "form": "olurmaz",
+    "lemma": "olur",
+    "slot": "V.AOR.NEG",
+    "gloss": "sit; dwell (negative aorist)",
+    "segmentation": "olur-maz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00313",
+    "form": "ordular",
+    "lemma": "ordu",
+    "slot": "N.PL",
+    "gloss": "camp; army (plural)",
+    "segmentation": "ordu-lar",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00320",
+    "form": "ordulug",
+    "lemma": "ordu",
+    "slot": "N.PROPR",
+    "gloss": "camp; army (proprietive, 'having')",
+    "segmentation": "ordu-lug",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00317",
+    "form": "ordum",
+    "lemma": "ordu",
+    "slot": "N.POSS.1SG",
+    "gloss": "camp; army (possessive 1sg, 'my')",
+    "segmentation": "ordu-m",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00315",
+    "form": "orduqa",
+    "lemma": "ordu",
+    "slot": "N.DAT",
+    "gloss": "camp; army (dative)",
+    "segmentation": "ordu-qa",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00023",
+    "form": "qansız",
+    "lemma": "qan",
+    "slot": "N.PRIV",
+    "gloss": "khan (privative, 'without')",
+    "segmentation": "qan-sız",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00269",
+    "form": "qulaqım",
+    "lemma": "qulaq",
+    "slot": "N.POSS.1SG",
+    "gloss": "ear (possessive 1sg, 'my')",
+    "segmentation": "qulaq-ım",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00140",
+    "form": "subda",
+    "lemma": "sub",
+    "slot": "N.LOC",
+    "gloss": "water (locative)",
+    "segmentation": "sub-da",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00111",
+    "form": "sözsüz",
+    "lemma": "söz",
+    "slot": "N.PRIV",
+    "gloss": "word (privative, 'without')",
+    "segmentation": "söz-süz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00147",
+    "form": "tağqa",
+    "lemma": "tağ",
+    "slot": "N.DAT",
+    "gloss": "mountain (dative)",
+    "segmentation": "tağ-qa",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00026",
+    "form": "teginiŋ",
+    "lemma": "tegin",
+    "slot": "N.GEN",
+    "gloss": "prince (genitive)",
+    "segmentation": "tegin-iŋ",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00025",
+    "form": "teginler",
+    "lemma": "tegin",
+    "slot": "N.PL",
+    "gloss": "prince (plural)",
+    "segmentation": "tegin-ler",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00031",
+    "form": "teginsiz",
+    "lemma": "tegin",
+    "slot": "N.PRIV",
+    "gloss": "prince (privative, 'without')",
+    "segmentation": "tegin-siz",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00353",
+    "form": "teŋriler",
+    "lemma": "teŋri",
+    "slot": "N.PL",
+    "gloss": "heaven; deity (plural)",
+    "segmentation": "teŋri-ler",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00101",
+    "form": "tilim",
+    "lemma": "til",
+    "slot": "N.POSS.1SG",
+    "gloss": "language (possessive 1sg, 'my')",
+    "segmentation": "til-im",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00210",
+    "form": "tünüŋ",
+    "lemma": "tün",
+    "slot": "N.GEN",
+    "gloss": "night (genitive)",
+    "segmentation": "tün-üŋ",
+    "reason": "random_new_item"
+   },
+   {
+    "id": "otk:F00154",
+    "form": "yıšıŋ",
+    "lemma": "yıš",
+    "slot": "N.GEN",
+    "gloss": "forest; wooded mountain (genitive)",
+    "segmentation": "yıš-ıŋ",
+    "reason": "random_new_item"
+   }
+  ]
+ }
+}

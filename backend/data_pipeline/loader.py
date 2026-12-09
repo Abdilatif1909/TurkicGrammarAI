@@ -32,7 +32,7 @@ class RawLexeme:
     pos: str
     ipa: str
     meaning: str
-    frequency: int
+    frequency: int | None
     source: str
     notes: str
     source_file: str
@@ -48,7 +48,6 @@ class RawLexeme:
         required_fields = (
             "word",
             "pos",
-            "frequency",
         )
         missing = [
             field
@@ -67,7 +66,7 @@ class RawLexeme:
             pos=str(record["pos"]),
             ipa="" if record.get("ipa") is None else str(record.get("ipa", "")),
             meaning="" if record.get("meaning") is None else str(record.get("meaning", "")),
-            frequency=int(record["frequency"]),
+            frequency=None if record.get("frequency") is None else int(record["frequency"]),
             source="" if record.get("source") is None else str(record.get("source", "")),
             notes="" if record.get("notes") is None else str(record.get("notes", "")),
             source_file=source_file,

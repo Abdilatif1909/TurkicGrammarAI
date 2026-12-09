@@ -1,0 +1,1176 @@
+[
+ {
+  "form": "bodun",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:001",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "beg",
+  "pos": "noun",
+  "gloss": "lord; chief",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:002",
+  "concept_ids": [
+   "LORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qan",
+  "pos": "noun",
+  "gloss": "khan",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:003",
+  "concept_ids": [
+   "KHAN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tegin",
+  "pos": "noun",
+  "gloss": "prince",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:004",
+  "concept_ids": [
+   "PRINCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "er",
+  "pos": "noun",
+  "gloss": "man; warrior",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:005",
+  "concept_ids": [
+   "MAN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kiši",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:006",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oğul",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:007",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qız",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:008",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ata",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ana",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ini",
+  "pos": "noun",
+  "gloss": "younger brother",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:011",
+  "concept_ids": [
+   "YOUNGER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "eči",
+  "pos": "noun",
+  "gloss": "elder kinsman",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:012",
+  "concept_ids": [
+   "ELDER_KINSMAN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "til",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:013",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "söz",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:014",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bitig",
+  "pos": "noun",
+  "gloss": "writing; book",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:015",
+  "concept_ids": [
+   "WRITING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tamga",
+  "pos": "noun",
+  "gloss": "mark; seal",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:016",
+  "concept_ids": [
+   "MARK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yer",
+  "pos": "noun",
+  "gloss": "earth; land",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:017",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sub",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:018",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tağ",
+  "pos": "noun",
+  "gloss": "mountain",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:019",
+  "concept_ids": [
+   "MOUNTAIN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yıš",
+  "pos": "noun",
+  "gloss": "forest; wooded mountain",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 20,
+   "status": "needs_correction",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon",
+   "corrected_from": {
+    "form": "orman",
+    "gloss": "forest"
+   },
+   "reviewer_comment": "DTS (1969) va Clauson (1972) bo‘yicha qadimgi turkiy (runik) yozuvlarda 'o‘rmon' ma'nosida 'yış' (yoki 'arığ') ishlatilgan; 'orman' keyingi davr so‘zi."
+  },
+  "lemma_id": "otk:020",
+  "concept_ids": [
+   "FOREST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yol",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:021",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "eb",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:022",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ot",
+  "pos": "noun",
+  "gloss": "fire; grass",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:023",
+  "concept_ids": [
+   "FIRE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kün",
+  "pos": "noun",
+  "gloss": "sun; day",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:024",
+  "concept_ids": [
+   "SUN",
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ay",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:025",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yultuz",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:026",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tün",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:027",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yıl",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:028",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öd",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:029",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "baš",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:030",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "el",
+  "pos": "noun",
+  "gloss": "hand; realm",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:031",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "adak",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:032",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "köz",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:033",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qulaq",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:034",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yürek",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:035",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ög",
+  "pos": "noun",
+  "gloss": "mind; intellect",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 36,
+   "status": "needs_correction",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon",
+   "corrected_from": {
+    "form": "ağıl",
+    "gloss": "mind"
+   },
+   "reviewer_comment": "DTS (1969) va Clauson (1972) bo‘yicha OT 'ağıl' = 'qo‘ra (sheepfold)' ma'nosini bildiradi. 'Aql / tafakkur' uchun qadimgi turkiyda 'ög' (shuningdek 'köŋül') ishlatilgan."
+  },
+  "lemma_id": "otk:036",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilig",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:037",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "küč",
+  "pos": "noun",
+  "gloss": "strength",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:038",
+  "concept_ids": [
+   "STRENGTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qağan",
+  "pos": "noun",
+  "gloss": "khagan",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:039",
+  "concept_ids": [
+   "KHAGAN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ordu",
+  "pos": "noun",
+  "gloss": "camp; army",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:040",
+  "concept_ids": [
+   "CAMP"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sü",
+  "pos": "noun",
+  "gloss": "army",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:041",
+  "concept_ids": [
+   "ARMY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yağı",
+  "pos": "noun",
+  "gloss": "enemy",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:042",
+  "concept_ids": [
+   "ENEMY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "törü",
+  "pos": "noun",
+  "gloss": "law; custom",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:043",
+  "concept_ids": [
+   "LAW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qut",
+  "pos": "noun",
+  "gloss": "fortune; sacred power",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:044",
+  "concept_ids": [
+   "FORTUNE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "teŋri",
+  "pos": "noun",
+  "gloss": "heaven; deity",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:045",
+  "concept_ids": [
+   "HEAVEN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "alp",
+  "pos": "adjective",
+  "gloss": "brave",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:046",
+  "concept_ids": [
+   "BRAVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "edgü",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:047",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yabız",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:048",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uluğ",
+  "pos": "adjective",
+  "gloss": "great",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:049",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kičig",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:050",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaŋı",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:051",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "eski",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:052",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aq",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:053",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qara",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:054",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qızıl",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:055",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kök",
+  "pos": "adjective",
+  "gloss": "blue; sky-colored",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:056",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bar",
+  "pos": "verb",
+  "gloss": "go; exist",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:057",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kel",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:058",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "al",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:059",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ber",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:060",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kör",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:061",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bil",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:062",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qıl",
+  "pos": "verb",
+  "gloss": "do; make",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:063",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "biti",
+  "pos": "verb",
+  "gloss": "write",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:064",
+  "concept_ids": [
+   "WRITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oqı",
+  "pos": "verb",
+  "gloss": "read; call",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:065",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tap",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:066",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tur",
+  "pos": "verb",
+  "gloss": "stand",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:067",
+  "concept_ids": [
+   "STAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "olur",
+  "pos": "verb",
+  "gloss": "sit; dwell",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:068",
+  "concept_ids": [
+   "SIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ögren",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:069",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uq",
+  "pos": "verb",
+  "gloss": "understand; comprehend",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 70,
+   "status": "needs_correction",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon",
+   "corrected_from": {
+    "form": "tüşün",
+    "gloss": "understand"
+   },
+   "reviewer_comment": "DTS (1969) va Clauson (1972) bo‘yicha qadimgi turkiyda 'tushunmoq' fe'li 'uq-' shaklida qo‘llangan; 'tüşün' keyingi davr shakli bo‘lib, transliteratsiyada ham 'ş' o‘rniga 'š' yozilishi kerak."
+  },
+  "lemma_id": "otk:070",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yarat",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon"
+  },
+  "lemma_id": "otk:071",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "saqla",
+  "pos": "verb",
+  "gloss": "keep; preserve",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 72,
+   "status": "needs_correction",
+   "dictionary": "DTS (1969) via https://altaica.ru ; Clauson (1972) ; https://turk-tili.com/lexicon",
+   "source_note": "DTS (1969: 487) s.v. SAQLA- I 'сохранять' (QBN 25; ЛОК 23); SAQLAN- refl. of saqla- (DTS 1969: 487; MK II 247; QBN 187; KP 17). OT saq is an adjective/interjection 'alert, be vigilant' (DTS 1969: 486; MK I 333), not a verb.",
+   "corrected_from": {
+    "form": "saq",
+    "gloss": "keep; guard"
+   },
+   "reviewer_comment": "DTS (1969) va Clauson (1972) bo‘yicha 'saq' sifat/ot ('hushyor, uyg‘oq'), fe'l emas. 'Saqlamoq, qo‘riqlamoq' ma'nosidagi fe'l 'saqla-' (yoki 'küzet-') bo‘ladi."
+  },
+  "lemma_id": "otk:072",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

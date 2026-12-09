@@ -1,0 +1,1554 @@
+[
+ {
+  "form": "kitab",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "məktəb",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ev",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "iş",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "insan",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uşaq",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qız",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oğul",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ata",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ana",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qardaş",
+  "pos": "noun",
+  "gloss": "brother",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:011",
+  "concept_ids": [
+   "BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bacı",
+  "pos": "noun",
+  "gloss": "sister",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:012",
+  "concept_ids": [
+   "SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dost",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:013",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "xalq",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:014",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dil",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:015",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "söz",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:016",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dərs",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:017",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "elm",
+  "pos": "noun",
+  "gloss": "science",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:018",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tələbə",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:019",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "müəllim",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:020",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "universitet",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:021",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "şəhər",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:022",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kənd",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:023",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yol",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:024",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "su",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:025",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çörək",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:026",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yemək",
+  "pos": "noun",
+  "gloss": "food",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:027",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ət",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:028",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "süd",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:029",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "meyvə",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:030",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ağac",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:031",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gül",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:032",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yer",
+  "pos": "noun",
+  "gloss": "earth; place",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:033",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "göy",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:034",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "günəş",
+  "pos": "noun",
+  "gloss": "sun",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:035",
+  "concept_ids": [
+   "SUN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ay",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:036",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ulduz",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:037",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gün",
+  "pos": "noun",
+  "gloss": "day",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:038",
+  "concept_ids": [
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gecə",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:039",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "vaxt",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:040",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "il",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:041",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bahar",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:042",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yay",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:043",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "payız",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:044",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qış",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:045",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "baş",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:046",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "əl",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:047",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ayaq",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:048",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "göz",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:049",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qulaq",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:050",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ürək",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:051",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ağıl",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:052",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "fikir",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:053",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilik",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:054",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sual",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:055",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "cavab",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:056",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "məqsəd",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:057",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "nəticə",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:058",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sistem",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:059",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "proqram",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:060",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kompüter",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:061",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "internet",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:062",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "məlumat",
+  "pos": "noun",
+  "gloss": "information",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:063",
+  "concept_ids": [
+   "INFORMATION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "say",
+  "pos": "noun",
+  "gloss": "number",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:064",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "model",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:065",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "alqoritm",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:066",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "texnologiya",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:067",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaxşı",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:068",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "pis",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:069",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "böyük",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:070",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kiçik",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:071",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yeni",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:072",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "köhnə",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:073",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sürətli",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:074",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yavaş",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:075",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uzaq",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:076",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaxın",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:077",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ağ",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:078",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qara",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:079",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qırmızı",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:080",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "mavi",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:081",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "get",
+  "pos": "verb",
+  "gloss": "go",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:082",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gəl",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:083",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "al",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:084",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ver",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:085",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gör",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:086",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bil",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:087",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "et",
+  "pos": "verb",
+  "gloss": "do",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:088",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaz",
+  "pos": "verb",
+  "gloss": "write",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:089",
+  "concept_ids": [
+   "WRITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oxu",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:090",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "de",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:091",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tap",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:092",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "işlə",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:093",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öyrən",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:094",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "anla",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:095",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yarat",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 96,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:096",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "saxla",
+  "pos": "verb",
+  "gloss": "save; keep",
+  "verification": {
+   "reviewer": "Shaxboz Eshqobilov",
+   "sheet_row_id": 97,
+   "status": "correct",
+   "dictionary": "https://obastan.com ; https://korpus.azerbaycandili.az"
+  },
+  "lemma_id": "az:097",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

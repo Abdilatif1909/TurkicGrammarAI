@@ -1,0 +1,1539 @@
+[
+ {
+  "form": "kitap",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "mekdep",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öý",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "iş",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "adam",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çaga",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gyz",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ogul",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ata",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ene",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aga",
+  "pos": "noun",
+  "gloss": "older brother",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:011",
+  "concept_ids": [
+   "OLDER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ini",
+  "pos": "noun",
+  "gloss": "younger brother",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:012",
+  "concept_ids": [
+   "YOUNGER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uýa",
+  "pos": "noun",
+  "gloss": "sister",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:013",
+  "concept_ids": [
+   "SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dost",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:014",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "halk",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:015",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dil",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:016",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "söz",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:017",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sapak",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:018",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ylym",
+  "pos": "noun",
+  "gloss": "science",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:019",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "talyp",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:020",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "mugallym",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:021",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uniwersitet",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:022",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "şäher",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:023",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oba",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:024",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýol",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:025",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "suw",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:026",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çörek",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:027",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "nahar",
+  "pos": "noun",
+  "gloss": "food",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:028",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "et",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:029",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "süýt",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:030",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "miwe",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:031",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "agaç",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:032",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gül",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:033",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýer",
+  "pos": "noun",
+  "gloss": "earth; place",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:034",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "asman",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:035",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gün",
+  "pos": "noun",
+  "gloss": "sun; day",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:036",
+  "concept_ids": [
+   "SUN",
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aý",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:037",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýyldyz",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:038",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gije",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:039",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "wagt",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:040",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýyl",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:041",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bahar",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:042",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tomus",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:043",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "güýz",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:044",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gyş",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:045",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "baş",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:046",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "el",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:047",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aýak",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:048",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "göz",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:049",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gulak",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:050",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýürek",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:051",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "akyl",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:052",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "pikir",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:053",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilim",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:054",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sorag",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:055",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "jogap",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:056",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "maksat",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:057",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "netije",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:058",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ulgam",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:059",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "programma",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:060",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kompýuter",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:061",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "internet",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:062",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "maglumat",
+  "pos": "noun",
+  "gloss": "information",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:063",
+  "concept_ids": [
+   "INFORMATION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "san",
+  "pos": "noun",
+  "gloss": "number",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:064",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "nusga",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:065",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "algoritm",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:066",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tehnologiýa",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:067",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gowy",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:068",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "erbet",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:069",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uly",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:070",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kiçi",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:071",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "täze",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:072",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "köne",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:073",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çalt",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:074",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "haýal",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:075",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uzak",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:076",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýakyn",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:077",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ak",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:078",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gara",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:079",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gyzyl",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:080",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gök",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:081",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bar",
+  "pos": "verb",
+  "gloss": "go; exist",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:082",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gel",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:083",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "al",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:084",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ber",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:085",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gör",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:086",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bil",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:087",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ýaz",
+  "pos": "verb",
+  "gloss": "write",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:088",
+  "concept_ids": [
+   "WRITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oka",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:089",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aýt",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:090",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tap",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:091",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "işle",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:092",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öwren",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:093",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "düşün",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:094",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "döret",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:095",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sakla",
+  "pos": "verb",
+  "gloss": "save; keep",
+  "verification": {
+   "reviewer": "Farrukh Ishkobilov",
+   "sheet_row_id": 96,
+   "status": "correct",
+   "dictionary": "https://enedilim.com/sozluk"
+  },
+  "lemma_id": "tk:096",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

@@ -1,0 +1,1522 @@
+[
+ {
+  "form": "kitap",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "okul",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ev",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "iş",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "insan",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çocuk",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kız",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oğul",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "baba",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "anne",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kardeş",
+  "pos": "noun",
+  "gloss": "sibling",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:011",
+  "concept_ids": [
+   "SIBLING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "arkadaş",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:012",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "halk",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:013",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dil",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:014",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "söz",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:015",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ders",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:016",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilim",
+  "pos": "noun",
+  "gloss": "science",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:017",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öğrenci",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:018",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öğretmen",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:019",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "üniversite",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:020",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "şehir",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:021",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "köy",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:022",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yol",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:023",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "su",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:024",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ekmek",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:025",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yemek",
+  "pos": "noun",
+  "gloss": "food",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:026",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "et",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:027",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "süt",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:028",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "meyve",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:029",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ağaç",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:030",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çiçek",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:031",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yer",
+  "pos": "noun",
+  "gloss": "earth; place",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:032",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gök",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:033",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "güneş",
+  "pos": "noun",
+  "gloss": "sun",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:034",
+  "concept_ids": [
+   "SUN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ay",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:035",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yıldız",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:036",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gün",
+  "pos": "noun",
+  "gloss": "day",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:037",
+  "concept_ids": [
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gece",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:038",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "zaman",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:039",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yıl",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:040",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bahar",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:041",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaz",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:042",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sonbahar",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:043",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kış",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:044",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "baş",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:045",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "el",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:046",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ayak",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:047",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "göz",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:048",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kulak",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:049",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yürek",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:050",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "akıl",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:051",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "fikir",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:052",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilgi",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:053",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "soru",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:054",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "cevap",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:055",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "amaç",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:056",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sonuç",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:057",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sistem",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:058",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "program",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:059",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilgisayar",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:060",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "internet",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:061",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "veri",
+  "pos": "noun",
+  "gloss": "data",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:062",
+  "concept_ids": [
+   "DATA"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sayı",
+  "pos": "noun",
+  "gloss": "number",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:063",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "model",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:064",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "algoritma",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:065",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "teknoloji",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:066",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "iyi",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:067",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kötü",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:068",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "büyük",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:069",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "küçük",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:070",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yeni",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:071",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "eski",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:072",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "hızlı",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:073",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yavaş",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:074",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uzak",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:075",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yakın",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:076",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ak",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:077",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kara",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:078",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kırmızı",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:079",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "mavi",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:080",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "git",
+  "pos": "verb",
+  "gloss": "go",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:081",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gel",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:082",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "al",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:083",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ver",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:084",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gör",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:085",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bil",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:086",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yap",
+  "pos": "verb",
+  "gloss": "do",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:087",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oku",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:088",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "söyle",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:089",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bul",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:090",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "çalış",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:091",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "öğren",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:092",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "anla",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:093",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yarat",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:094",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sakla",
+  "pos": "verb",
+  "gloss": "hide; keep",
+  "verification": {
+   "reviewer": "Abdilatif Meyliyev",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://sozluk.gov.tr"
+  },
+  "lemma_id": "tr:095",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

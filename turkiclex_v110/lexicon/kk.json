@@ -1,0 +1,1539 @@
+[
+ {
+  "form": "кітап",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "мектеп",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үй",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жұмыс",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "адам",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бала",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қыз",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ұл",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "әке",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ана",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "аға",
+  "pos": "noun",
+  "gloss": "older brother",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:011",
+  "concept_ids": [
+   "OLDER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "іні",
+  "pos": "noun",
+  "gloss": "younger brother",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:012",
+  "concept_ids": [
+   "YOUNGER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "әпке",
+  "pos": "noun",
+  "gloss": "older sister",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:013",
+  "concept_ids": [
+   "OLDER_SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "дос",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:014",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "халық",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:015",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тіл",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:016",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сөз",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:017",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сабақ",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:018",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ғылым",
+  "pos": "noun",
+  "gloss": "science",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:019",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "студент",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:020",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "мұғалім",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:021",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "университет",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:022",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қала",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:023",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ауыл",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:024",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жол",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:025",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "су",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:026",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "нан",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:027",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ас",
+  "pos": "noun",
+  "gloss": "food",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:028",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ет",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:029",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сүт",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:030",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жеміс",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:031",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ағаш",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:032",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "гүл",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:033",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жер",
+  "pos": "noun",
+  "gloss": "earth",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:034",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "аспан",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:035",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "күн",
+  "pos": "noun",
+  "gloss": "sun; day",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:036",
+  "concept_ids": [
+   "SUN",
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ай",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:037",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жұлдыз",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:038",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "түн",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:039",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "уақыт",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:040",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жыл",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:041",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көктем",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:042",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаз",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:043",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "күз",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:044",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қыс",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:045",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бас",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:046",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қол",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:047",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "аяқ",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:048",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көз",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:049",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "құлақ",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:050",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жүрек",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:051",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ақыл",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:052",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ой",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:053",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "білім",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:054",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сұрақ",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:055",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жауап",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:056",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "мақсат",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:057",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "нәтиже",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:058",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жүйе",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:059",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бағдарлама",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:060",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "компьютер",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:061",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "интернет",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:062",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "дерек",
+  "pos": "noun",
+  "gloss": "data",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:063",
+  "concept_ids": [
+   "DATA"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сан",
+  "pos": "noun",
+  "gloss": "number",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:064",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үлгі",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:065",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "алгоритм",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:066",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "технология",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:067",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жақсы",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:068",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаман",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:069",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үлкен",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:070",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кіші",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:071",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаңа",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:072",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ескі",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:073",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тез",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:074",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "баяу",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:075",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "алыс",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:076",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жақын",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:077",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ақ",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:078",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қара",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:079",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "қызыл",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:080",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көк",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:081",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бар",
+  "pos": "verb",
+  "gloss": "go; exist",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:082",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кел",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:083",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ал",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:084",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бер",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:085",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көр",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:086",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "біл",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:087",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаса",
+  "pos": "verb",
+  "gloss": "do; make",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:088",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "оқы",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:089",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "айт",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:090",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тап",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:091",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "істе",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:092",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үйрен",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:093",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "түсін",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:094",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "құр",
+  "pos": "verb",
+  "gloss": "build",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:095",
+  "concept_ids": [
+   "BUILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сақта",
+  "pos": "verb",
+  "gloss": "save; keep",
+  "verification": {
+   "reviewer": "Mironshoh Ortikov",
+   "sheet_row_id": 96,
+   "status": "correct",
+   "dictionary": "https://sozdikqor.kz"
+  },
+  "lemma_id": "kk:096",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

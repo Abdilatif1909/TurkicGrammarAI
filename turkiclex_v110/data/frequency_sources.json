@@ -1,0 +1,30 @@
+{
+ "uz": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/uz"
+ },
+ "tr": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/tr"
+ },
+ "az": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/az"
+ },
+ "kk": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/kk"
+ },
+ "ky": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/ky"
+ },
+ "tk": {
+  "corpus": null,
+  "note": "no corpus file provided under corpora/tk"
+ },
+ "otk": {
+  "corpus": null,
+  "note": "no corpus of this kind exists for Old Turkic"
+ }
+}

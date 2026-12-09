@@ -1,0 +1,450 @@
+{
+ "per_language": {
+  "uz": {
+   "base_lexemes": 98,
+   "base_active": 98,
+   "base_pending": 0,
+   "generated_forms": 1075,
+   "total_records": 1173,
+   "unique_surface_forms": 1173,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "A.COMP": 14,
+    "N.ABL": 69,
+    "N.ACC": 69,
+    "N.DAT": 69,
+    "N.GEN": 69,
+    "N.LOC": 69,
+    "N.PL": 69,
+    "N.POSS.1PL": 69,
+    "N.POSS.1SG": 69,
+    "N.POSS.2PL": 69,
+    "N.POSS.2SG": 69,
+    "N.POSS.3SG": 69,
+    "N.PRIV": 69,
+    "N.PROPR": 69,
+    "V.CVB": 15,
+    "V.EVID": 15,
+    "V.INF": 15,
+    "V.NEG.IMP.2SG": 15,
+    "V.PRS.3SG": 15,
+    "V.PST.1PL": 15,
+    "V.PST.1SG": 15,
+    "V.PST.3SG": 15,
+    "V.PTCP.PST": 15,
+    "V.VN": 15
+   }
+  },
+  "tr": {
+   "base_lexemes": 95,
+   "base_active": 95,
+   "base_pending": 0,
+   "generated_forms": 1022,
+   "total_records": 1117,
+   "unique_surface_forms": 1009,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "N.ABL": 66,
+    "N.ACC": 66,
+    "N.DAT": 66,
+    "N.GEN": 66,
+    "N.LOC": 66,
+    "N.PL": 66,
+    "N.POSS.1PL": 66,
+    "N.POSS.1SG": 66,
+    "N.POSS.2PL": 66,
+    "N.POSS.2SG": 66,
+    "N.POSS.3SG": 66,
+    "N.PRIV": 66,
+    "N.PROPR": 66,
+    "V.AOR.NEG": 15,
+    "V.CVB": 15,
+    "V.EVID": 15,
+    "V.FUT": 15,
+    "V.INF": 15,
+    "V.NEG.IMP.2SG": 15,
+    "V.PRS.3SG": 15,
+    "V.PST.1PL": 15,
+    "V.PST.1SG": 15,
+    "V.PST.3SG": 15
+   }
+  },
+  "az": {
+   "base_lexemes": 97,
+   "base_active": 97,
+   "base_pending": 0,
+   "generated_forms": 1059,
+   "total_records": 1156,
+   "unique_surface_forms": 1038,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "A.COMP": 14,
+    "N.ABL": 67,
+    "N.ACC": 67,
+    "N.DAT": 67,
+    "N.GEN": 67,
+    "N.LOC": 67,
+    "N.PL": 67,
+    "N.POSS.1PL": 67,
+    "N.POSS.1SG": 67,
+    "N.POSS.2PL": 67,
+    "N.POSS.2SG": 67,
+    "N.POSS.3SG": 67,
+    "N.PRIV": 67,
+    "N.PROPR": 67,
+    "V.AOR.NEG": 16,
+    "V.CVB": 16,
+    "V.EVID": 16,
+    "V.FUT": 16,
+    "V.INF": 16,
+    "V.NEG.IMP.2SG": 16,
+    "V.PRS.3SG": 16,
+    "V.PST.1PL": 16,
+    "V.PST.1SG": 16,
+    "V.PST.3SG": 16
+   }
+  },
+  "kk": {
+   "base_lexemes": 96,
+   "base_active": 96,
+   "base_pending": 0,
+   "generated_forms": 952,
+   "total_records": 1048,
+   "unique_surface_forms": 999,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "A.COMP": 14,
+    "N.ABL": 67,
+    "N.ACC": 67,
+    "N.DAT": 67,
+    "N.GEN": 67,
+    "N.LOC": 67,
+    "N.PL": 67,
+    "N.POSS.1PL": 67,
+    "N.POSS.1SG": 67,
+    "N.POSS.2SG": 67,
+    "N.POSS.3SG": 67,
+    "N.PRIV": 67,
+    "N.PROPR": 67,
+    "V.CVB": 15,
+    "V.INF": 15,
+    "V.NEG.IMP.2SG": 15,
+    "V.PRS.3SG": 15,
+    "V.PST.1PL": 15,
+    "V.PST.1SG": 15,
+    "V.PST.3SG": 15,
+    "V.PTCP.PST": 15
+   }
+  },
+  "ky": {
+   "base_lexemes": 96,
+   "base_active": 96,
+   "base_pending": 0,
+   "generated_forms": 952,
+   "total_records": 1048,
+   "unique_surface_forms": 1046,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "A.COMP": 14,
+    "N.ABL": 67,
+    "N.ACC": 67,
+    "N.DAT": 67,
+    "N.GEN": 67,
+    "N.LOC": 67,
+    "N.PL": 67,
+    "N.POSS.1PL": 67,
+    "N.POSS.1SG": 67,
+    "N.POSS.2SG": 67,
+    "N.POSS.3SG": 67,
+    "N.PRIV": 67,
+    "N.PROPR": 67,
+    "V.CVB": 15,
+    "V.INF": 15,
+    "V.NEG.IMP.2SG": 15,
+    "V.PRS.3SG": 15,
+    "V.PST.1PL": 15,
+    "V.PST.1SG": 15,
+    "V.PST.3SG": 15,
+    "V.PTCP.PST": 15
+   }
+  },
+  "tk": {
+   "base_lexemes": 96,
+   "base_active": 96,
+   "base_pending": 0,
+   "generated_forms": 899,
+   "total_records": 995,
+   "unique_surface_forms": 887,
+   "forms_flagged_for_review": 9,
+   "forms_reproducing_verified_items": 40,
+   "slots": {
+    "A.ABSTR": 14,
+    "A.COMP": 14,
+    "N.ABL": 67,
+    "N.ACC": 67,
+    "N.DAT": 59,
+    "N.GEN": 67,
+    "N.LOC": 67,
+    "N.PL": 67,
+    "N.POSS.1PL": 67,
+    "N.POSS.1SG": 67,
+    "N.POSS.2SG": 67,
+    "N.POSS.3SG": 67,
+    "N.PRIV": 67,
+    "N.PROPR": 67,
+    "V.INF": 15,
+    "V.NEG.IMP.2SG": 15,
+    "V.PST.1PL": 15,
+    "V.PST.1SG": 15,
+    "V.PST.3SG": 15
+   }
+  },
+  "otk": {
+   "base_lexemes": 72,
+   "base_active": 72,
+   "base_pending": 0,
+   "generated_forms": 408,
+   "total_records": 480,
+   "unique_surface_forms": 480,
+   "forms_flagged_for_review": 0,
+   "forms_reproducing_verified_items": 39,
+   "slots": {
+    "N.DAT": 45,
+    "N.GEN": 45,
+    "N.LOC": 45,
+    "N.PL": 45,
+    "N.POSS.1SG": 45,
+    "N.POSS.3SG": 45,
+    "N.PRIV": 45,
+    "N.PROPR": 45,
+    "V.AOR.NEG": 16,
+    "V.CVB": 16,
+    "V.EVID": 16
+   }
+  }
+ },
+ "per_slot": {
+  "N.PL": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.ACC": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67
+  },
+  "N.GEN": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.DAT": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 59,
+   "otk": 45
+  },
+  "N.LOC": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.ABL": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67
+  },
+  "N.POSS.1SG": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.POSS.2SG": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67
+  },
+  "N.POSS.3SG": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.POSS.1PL": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67
+  },
+  "N.POSS.2PL": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67
+  },
+  "N.PRIV": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "N.PROPR": {
+   "uz": 69,
+   "tr": 66,
+   "az": 67,
+   "kk": 67,
+   "ky": 67,
+   "tk": 67,
+   "otk": 45
+  },
+  "A.COMP": {
+   "uz": 14,
+   "az": 14,
+   "kk": 14,
+   "ky": 14,
+   "tk": 14
+  },
+  "A.ABSTR": {
+   "uz": 14,
+   "tr": 14,
+   "az": 14,
+   "kk": 14,
+   "ky": 14,
+   "tk": 14
+  },
+  "V.INF": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "tk": 15
+  },
+  "V.VN": {
+   "uz": 15
+  },
+  "V.PST.1SG": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "tk": 15
+  },
+  "V.PST.3SG": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "tk": 15
+  },
+  "V.PST.1PL": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "tk": 15
+  },
+  "V.PRS.3SG": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15
+  },
+  "V.PTCP.PST": {
+   "uz": 15,
+   "kk": 15,
+   "ky": 15
+  },
+  "V.CVB": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "otk": 16
+  },
+  "V.EVID": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "otk": 16
+  },
+  "V.NEG.IMP.2SG": {
+   "uz": 15,
+   "tr": 15,
+   "az": 16,
+   "kk": 15,
+   "ky": 15,
+   "tk": 15
+  },
+  "V.FUT": {
+   "tr": 15,
+   "az": 16
+  },
+  "V.AOR.NEG": {
+   "tr": 15,
+   "az": 16,
+   "otk": 16
+  }
+ },
+ "totals": {
+  "base_lexemes": 650,
+  "base_active": 650,
+  "base_pending": 0,
+  "generated_forms": 6367,
+  "total_records": 7017,
+  "forms_flagged_for_review": 9,
+  "forms_reproducing_verified_items": 279,
+  "unique_surface_forms_all_languages": 6632
+ }
+}

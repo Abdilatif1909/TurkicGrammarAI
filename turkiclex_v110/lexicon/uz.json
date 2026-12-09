@@ -1,0 +1,1570 @@
+[
+ {
+  "form": "kitob",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "maktab",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uy",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ish",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "odam",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bola",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qiz",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "o‘g‘il",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ota",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ona",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aka",
+  "pos": "noun",
+  "gloss": "older brother",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:011",
+  "concept_ids": [
+   "OLDER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uka",
+  "pos": "noun",
+  "gloss": "younger brother",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:012",
+  "concept_ids": [
+   "YOUNGER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "opa",
+  "pos": "noun",
+  "gloss": "older sister",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:013",
+  "concept_ids": [
+   "OLDER_SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "singil",
+  "pos": "noun",
+  "gloss": "younger sister",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:014",
+  "concept_ids": [
+   "YOUNGER_SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "do‘st",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:015",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "xalq",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:016",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "til",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:017",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "so‘z",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:018",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dars",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:019",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "fan",
+  "pos": "noun",
+  "gloss": "science; subject",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:020",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "talaba",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:021",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "o‘qituvchi",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:022",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "universitet",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:023",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "shahar",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:024",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qishloq",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:025",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yo‘l",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:026",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "suv",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:027",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "non",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:028",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "osh",
+  "pos": "noun",
+  "gloss": "pilaf; food",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:029",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "go‘sht",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:030",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sut",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:031",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "meva",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:032",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "daraxt",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:033",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "gul",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:034",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yer",
+  "pos": "noun",
+  "gloss": "earth; land",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:035",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "osmon",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:036",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "quyosh",
+  "pos": "noun",
+  "gloss": "sun",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:037",
+  "concept_ids": [
+   "SUN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oy",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:038",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yulduz",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:039",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kun",
+  "pos": "noun",
+  "gloss": "day",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:040",
+  "concept_ids": [
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tun",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:041",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "vaqt",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 42,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:042",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yil",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:043",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bahor",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:044",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yoz",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:045",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kuz",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:046",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qish",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:047",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bosh",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:048",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qo‘l",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:049",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oyoq",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:050",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ko‘z",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:051",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "quloq",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:052",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yurak",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:053",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "aql",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:054",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "fikr",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:055",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bilim",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:056",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "savol",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:057",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "javob",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:058",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "maqsad",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:059",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "natija",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:060",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tizim",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:061",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "dastur",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:062",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kompyuter",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:063",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "internet",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:064",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ma’lumot",
+  "pos": "noun",
+  "gloss": "information",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:065",
+  "concept_ids": [
+   "INFORMATION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "raqam",
+  "pos": "noun",
+  "gloss": "number; digit",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:066",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "model",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:067",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "algoritm",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:068",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "texnologiya",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:069",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaxshi",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:070",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yomon",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:071",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "katta",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:072",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kichik",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:073",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yangi",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:074",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "eski",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:075",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tez",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:076",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "sekin",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:077",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "uzoq",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:078",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yaqin",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:079",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "oq",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:080",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qora",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:081",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qizil",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:082",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ko‘k",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:083",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bor",
+  "pos": "verb",
+  "gloss": "go; exist",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:084",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "kel",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:085",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ol",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:086",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ber",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:087",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ko‘r",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:088",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "bil",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:089",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "qil",
+  "pos": "verb",
+  "gloss": "do",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:090",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "o‘qi",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:091",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ayt",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:092",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "top",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:093",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ishla",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:094",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "o‘rgan",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:095",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "tushun",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 96,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:096",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "yarat",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 97,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:097",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "saqla",
+  "pos": "verb",
+  "gloss": "save; keep",
+  "verification": {
+   "reviewer": "Zebo Yakhshieva",
+   "sheet_row_id": 98,
+   "status": "correct",
+   "dictionary": "https://izoh.uz"
+  },
+  "lemma_id": "uz:098",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ }
+]

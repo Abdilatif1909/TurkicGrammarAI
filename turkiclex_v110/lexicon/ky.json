@@ -1,0 +1,1542 @@
+[
+ {
+  "form": "китеп",
+  "pos": "noun",
+  "gloss": "book",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 1,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:001",
+  "concept_ids": [
+   "BOOK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "мектеп",
+  "pos": "noun",
+  "gloss": "school",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 2,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:002",
+  "concept_ids": [
+   "SCHOOL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үй",
+  "pos": "noun",
+  "gloss": "house",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 3,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:003",
+  "concept_ids": [
+   "HOUSE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "иш",
+  "pos": "noun",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 4,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:004",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "адам",
+  "pos": "noun",
+  "gloss": "person",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 5,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:005",
+  "concept_ids": [
+   "PERSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бала",
+  "pos": "noun",
+  "gloss": "child",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 6,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:006",
+  "concept_ids": [
+   "CHILD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кыз",
+  "pos": "noun",
+  "gloss": "girl",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 7,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:007",
+  "concept_ids": [
+   "GIRL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "уул",
+  "pos": "noun",
+  "gloss": "son",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 8,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:008",
+  "concept_ids": [
+   "SON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ата",
+  "pos": "noun",
+  "gloss": "father",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 9,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:009",
+  "concept_ids": [
+   "FATHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "эне",
+  "pos": "noun",
+  "gloss": "mother",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 10,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:010",
+  "concept_ids": [
+   "MOTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ага",
+  "pos": "noun",
+  "gloss": "older brother",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 11,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:011",
+  "concept_ids": [
+   "OLDER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ини",
+  "pos": "noun",
+  "gloss": "younger brother",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 12,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:012",
+  "concept_ids": [
+   "YOUNGER_BROTHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "эже",
+  "pos": "noun",
+  "gloss": "older sister",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 13,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:013",
+  "concept_ids": [
+   "OLDER_SISTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "дос",
+  "pos": "noun",
+  "gloss": "friend",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 14,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:014",
+  "concept_ids": [
+   "FRIEND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "эл",
+  "pos": "noun",
+  "gloss": "people",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 15,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:015",
+  "concept_ids": [
+   "PEOPLE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тил",
+  "pos": "noun",
+  "gloss": "language",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 16,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:016",
+  "concept_ids": [
+   "LANGUAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сөз",
+  "pos": "noun",
+  "gloss": "word",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 17,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:017",
+  "concept_ids": [
+   "WORD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сабак",
+  "pos": "noun",
+  "gloss": "lesson",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 18,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:018",
+  "concept_ids": [
+   "LESSON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "илим",
+  "pos": "noun",
+  "gloss": "science",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 19,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:019",
+  "concept_ids": [
+   "SCIENCE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "студент",
+  "pos": "noun",
+  "gloss": "student",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 20,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:020",
+  "concept_ids": [
+   "STUDENT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "мугалим",
+  "pos": "noun",
+  "gloss": "teacher",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 21,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:021",
+  "concept_ids": [
+   "TEACHER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "университет",
+  "pos": "noun",
+  "gloss": "university",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 22,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:022",
+  "concept_ids": [
+   "UNIVERSITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "шаар",
+  "pos": "noun",
+  "gloss": "city",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 23,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:023",
+  "concept_ids": [
+   "CITY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "айыл",
+  "pos": "noun",
+  "gloss": "village",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 24,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:024",
+  "concept_ids": [
+   "VILLAGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жол",
+  "pos": "noun",
+  "gloss": "road",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 25,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:025",
+  "concept_ids": [
+   "ROAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "суу",
+  "pos": "noun",
+  "gloss": "water",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 26,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:026",
+  "concept_ids": [
+   "WATER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "нан",
+  "pos": "noun",
+  "gloss": "bread",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 27,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:027",
+  "concept_ids": [
+   "BREAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тамак",
+  "pos": "noun",
+  "gloss": "food",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 28,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:028",
+  "concept_ids": [
+   "FOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "эт",
+  "pos": "noun",
+  "gloss": "meat",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 29,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:029",
+  "concept_ids": [
+   "MEAT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сүт",
+  "pos": "noun",
+  "gloss": "milk",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 30,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:030",
+  "concept_ids": [
+   "MILK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жемиш",
+  "pos": "noun",
+  "gloss": "fruit",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 31,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:031",
+  "concept_ids": [
+   "FRUIT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "дарак",
+  "pos": "noun",
+  "gloss": "tree",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 32,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:032",
+  "concept_ids": [
+   "TREE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "гүл",
+  "pos": "noun",
+  "gloss": "flower",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 33,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:033",
+  "concept_ids": [
+   "FLOWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жер",
+  "pos": "noun",
+  "gloss": "earth",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 34,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:034",
+  "concept_ids": [
+   "EARTH"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "асман",
+  "pos": "noun",
+  "gloss": "sky",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 35,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:035",
+  "concept_ids": [
+   "SKY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "күн",
+  "pos": "noun",
+  "gloss": "sun; day",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 36,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:036",
+  "concept_ids": [
+   "SUN",
+   "DAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ай",
+  "pos": "noun",
+  "gloss": "moon; month",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 37,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:037",
+  "concept_ids": [
+   "MOON"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жылдыз",
+  "pos": "noun",
+  "gloss": "star",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 38,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:038",
+  "concept_ids": [
+   "STAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "түн",
+  "pos": "noun",
+  "gloss": "night",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 39,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:039",
+  "concept_ids": [
+   "NIGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "убакыт",
+  "pos": "noun",
+  "gloss": "time",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 40,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:040",
+  "concept_ids": [
+   "TIME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жыл",
+  "pos": "noun",
+  "gloss": "year",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 41,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:041",
+  "concept_ids": [
+   "YEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаз",
+  "pos": "noun",
+  "gloss": "spring",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 42,
+   "status": "needs_correction",
+   "dictionary": "https://el-sozduk.kg",
+   "corrected_from": {
+    "form": "жаз",
+    "gloss": "summer"
+   },
+   "reviewer_comment": "Qirg‘iz tilida 'жаз' bahor (spring) ma'nosini bildiradi; yoz (summer) esa 'жай' bo‘ladi."
+  },
+  "lemma_id": "ky:042",
+  "concept_ids": [
+   "SPRING"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "күз",
+  "pos": "noun",
+  "gloss": "autumn",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 43,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:043",
+  "concept_ids": [
+   "AUTUMN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кыш",
+  "pos": "noun",
+  "gloss": "winter",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 44,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:044",
+  "concept_ids": [
+   "WINTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "баш",
+  "pos": "noun",
+  "gloss": "head",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 45,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:045",
+  "concept_ids": [
+   "HEAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кол",
+  "pos": "noun",
+  "gloss": "hand",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 46,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:046",
+  "concept_ids": [
+   "HAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бут",
+  "pos": "noun",
+  "gloss": "foot",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 47,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:047",
+  "concept_ids": [
+   "FOOT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көз",
+  "pos": "noun",
+  "gloss": "eye",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 48,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:048",
+  "concept_ids": [
+   "EYE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кулак",
+  "pos": "noun",
+  "gloss": "ear",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 49,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:049",
+  "concept_ids": [
+   "EAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жүрөк",
+  "pos": "noun",
+  "gloss": "heart",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 50,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:050",
+  "concept_ids": [
+   "HEART"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "акыл",
+  "pos": "noun",
+  "gloss": "mind",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 51,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:051",
+  "concept_ids": [
+   "MIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ой",
+  "pos": "noun",
+  "gloss": "thought",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 52,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:052",
+  "concept_ids": [
+   "THOUGHT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "билим",
+  "pos": "noun",
+  "gloss": "knowledge",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 53,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:053",
+  "concept_ids": [
+   "KNOWLEDGE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "суроо",
+  "pos": "noun",
+  "gloss": "question",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 54,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:054",
+  "concept_ids": [
+   "QUESTION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жооп",
+  "pos": "noun",
+  "gloss": "answer",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 55,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:055",
+  "concept_ids": [
+   "ANSWER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "максат",
+  "pos": "noun",
+  "gloss": "goal",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 56,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:056",
+  "concept_ids": [
+   "GOAL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "натыйжа",
+  "pos": "noun",
+  "gloss": "result",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 57,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:057",
+  "concept_ids": [
+   "RESULT"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тутум",
+  "pos": "noun",
+  "gloss": "system",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 58,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:058",
+  "concept_ids": [
+   "SYSTEM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "программа",
+  "pos": "noun",
+  "gloss": "program",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 59,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:059",
+  "concept_ids": [
+   "PROGRAM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "компьютер",
+  "pos": "noun",
+  "gloss": "computer",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 60,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:060",
+  "concept_ids": [
+   "COMPUTER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "интернет",
+  "pos": "noun",
+  "gloss": "internet",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 61,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:061",
+  "concept_ids": [
+   "INTERNET"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "маалымат",
+  "pos": "noun",
+  "gloss": "information",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 62,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:062",
+  "concept_ids": [
+   "INFORMATION"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сан",
+  "pos": "noun",
+  "gloss": "number",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 63,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:063",
+  "concept_ids": [
+   "NUMBER"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үлгү",
+  "pos": "noun",
+  "gloss": "model",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 64,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:064",
+  "concept_ids": [
+   "MODEL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "алгоритм",
+  "pos": "noun",
+  "gloss": "algorithm",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 65,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:065",
+  "concept_ids": [
+   "ALGORITHM"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "технология",
+  "pos": "noun",
+  "gloss": "technology",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 66,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:066",
+  "concept_ids": [
+   "TECHNOLOGY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жакшы",
+  "pos": "adjective",
+  "gloss": "good",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 67,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:067",
+  "concept_ids": [
+   "GOOD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаман",
+  "pos": "adjective",
+  "gloss": "bad",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 68,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:068",
+  "concept_ids": [
+   "BAD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "чоң",
+  "pos": "adjective",
+  "gloss": "big",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 69,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:069",
+  "concept_ids": [
+   "BIG"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кичине",
+  "pos": "adjective",
+  "gloss": "small",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 70,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:070",
+  "concept_ids": [
+   "SMALL"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаңы",
+  "pos": "adjective",
+  "gloss": "new",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 71,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:071",
+  "concept_ids": [
+   "NEW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "эски",
+  "pos": "adjective",
+  "gloss": "old",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 72,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:072",
+  "concept_ids": [
+   "OLD"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тез",
+  "pos": "adjective",
+  "gloss": "fast",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 73,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:073",
+  "concept_ids": [
+   "FAST"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жай",
+  "pos": "adjective",
+  "gloss": "slow",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 74,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:074",
+  "concept_ids": [
+   "SLOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "алыс",
+  "pos": "adjective",
+  "gloss": "far",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 75,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:075",
+  "concept_ids": [
+   "FAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жакын",
+  "pos": "adjective",
+  "gloss": "near",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 76,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:076",
+  "concept_ids": [
+   "NEAR"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ак",
+  "pos": "adjective",
+  "gloss": "white",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 77,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:077",
+  "concept_ids": [
+   "WHITE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кара",
+  "pos": "adjective",
+  "gloss": "black",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 78,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:078",
+  "concept_ids": [
+   "BLACK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кызыл",
+  "pos": "adjective",
+  "gloss": "red",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 79,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:079",
+  "concept_ids": [
+   "RED"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көк",
+  "pos": "adjective",
+  "gloss": "blue",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 80,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:080",
+  "concept_ids": [
+   "BLUE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бар",
+  "pos": "verb",
+  "gloss": "go; exist",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 81,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:081",
+  "concept_ids": [
+   "GO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "кел",
+  "pos": "verb",
+  "gloss": "come",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 82,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:082",
+  "concept_ids": [
+   "COME"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "ал",
+  "pos": "verb",
+  "gloss": "take",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 83,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:083",
+  "concept_ids": [
+   "TAKE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бер",
+  "pos": "verb",
+  "gloss": "give",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 84,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:084",
+  "concept_ids": [
+   "GIVE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "көр",
+  "pos": "verb",
+  "gloss": "see",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 85,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:085",
+  "concept_ids": [
+   "SEE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "бил",
+  "pos": "verb",
+  "gloss": "know",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 86,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:086",
+  "concept_ids": [
+   "KNOW"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жаса",
+  "pos": "verb",
+  "gloss": "do; make",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 87,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:087",
+  "concept_ids": [
+   "DO"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "оку",
+  "pos": "verb",
+  "gloss": "read; study",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 88,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:088",
+  "concept_ids": [
+   "READ"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "айт",
+  "pos": "verb",
+  "gloss": "say",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 89,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:089",
+  "concept_ids": [
+   "SAY"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "тап",
+  "pos": "verb",
+  "gloss": "find",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 90,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:090",
+  "concept_ids": [
+   "FIND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "иште",
+  "pos": "verb",
+  "gloss": "work",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 91,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:091",
+  "concept_ids": [
+   "WORK"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "үйрөн",
+  "pos": "verb",
+  "gloss": "learn",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 92,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:092",
+  "concept_ids": [
+   "LEARN"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "түшүн",
+  "pos": "verb",
+  "gloss": "understand",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 93,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:093",
+  "concept_ids": [
+   "UNDERSTAND"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "түз",
+  "pos": "verb",
+  "gloss": "create",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 94,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:094",
+  "concept_ids": [
+   "CREATE"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "сакта",
+  "pos": "verb",
+  "gloss": "save; keep",
+  "verification": {
+   "reviewer": "Gulmera Pardayeva",
+   "sheet_row_id": 95,
+   "status": "correct",
+   "dictionary": "https://el-sozduk.kg"
+  },
+  "lemma_id": "ky:095",
+  "concept_ids": [
+   "KEEP"
+  ],
+  "status": "active"
+ },
+ {
+  "form": "жай",
+  "pos": "noun",
+  "gloss": "summer",
+  "verification": {
+   "status": "added",
+   "note": "added 2026-12-04: Kyrgyz 'summer' = жай (жаз = spring), decision by A. Meyliyev after review by G. Pardayeva"
+  },
+  "lemma_id": "ky:096",
+  "concept_ids": [
+   "SUMMER"
+  ],
+  "status": "active"
+ }
+]
